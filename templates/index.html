@@ -1,0 +1,397 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Commute Calc: towns near Mahwah, NJ</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <style>
+    :root { font-family: system-ui, sans-serif; color: #1d1d1f; }
+    body { margin: 0; padding: 24px; background: #f6f7f9; }
+    h1 { margin: 0 0 4px; font-size: 22px; }
+    h2 { margin: 0 0 12px; font-size: 15px; }
+    .sub { color: #555; margin: 0 0 16px; }
+    .panel { background: #fff; border-radius: 10px; padding: 16px; box-shadow: 0 1px 3px rgba(0,0,0,.08); margin-bottom: 16px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px 24px; }
+    label.slider { display: block; font-size: 14px; }
+    label.slider span.val { float: right; color: #555; font-variant-numeric: tabular-nums; }
+    input[type=range] { width: 100%; }
+    .factor { font-size: 14px; }
+    .factor .name { font-weight: 600; margin-bottom: 6px; }
+    .factor .row { display: flex; gap: 8px; align-items: center; margin-bottom: 6px; }
+    .factor input[type=number] { width: 80px; padding: 5px 6px; font-size: 14px; }
+    .factor .hint { color: #777; font-size: 12px; margin-bottom: 4px; }
+    .banner { padding: 10px 14px; border-radius: 8px; background: #fff7e0; color: #5b4500; margin-bottom: 16px; font-size: 14px; }
+    .banner.error { background: #fde8e8; color: #7a1010; }
+    .banner.ok { background: #e8f7ee; color: #1d5b33; }
+    table { width: 100%; border-collapse: collapse; background: #fff; font-size: 14px; }
+    th, td { padding: 8px 10px; border-bottom: 1px solid #eceef1; text-align: right; }
+    th:nth-child(-n+3), td:nth-child(-n+3), td.left, th.left { text-align: left; }
+    th { background: #fafbfc; position: sticky; top: 0; font-weight: 600; }
+    th[data-key] { cursor: pointer; user-select: none; }
+    th[data-key]:hover { background: #eef1f5; }
+    th.sorted { color: #0a4fb3; }
+    td.estimated { color: #9a6700; }
+    td.out { background: #fdecec; color: #8a1c1c; }
+    .muted { color: #666; font-size: 13px; }
+    .score { font-weight: 600; }
+    .strict { font-size: 14px; margin-top: 12px; display: block; }
+    #map { height: 420px; border-radius: 10px; margin-bottom: 16px; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+    .legend { font-size: 12px; color: #555; margin: -10px 0 16px; }
+    .legend .dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; vertical-align: middle; margin: 0 4px 0 10px; }
+  </style>
+</head>
+<body>
+  <h1>Commute Calc</h1>
+  <p class="sub">Places within a rush-hour drive of Mahwah, NJ. Set the weather and train-access ranges you want; the ranking follows them.</p>
+
+  <div class="panel">
+    <h2>Commute</h2>
+    <div class="grid">
+      <label class="slider">
+        Max rush-hour drive <span class="val" id="maxVal"></span>
+        <input type="range" id="max" min="5" max="{{ cap }}" value="60">
+      </label>
+      <label class="slider">
+        Rush-hour importance <span class="val" id="rushVal"></span>
+        <input type="range" class="weight" data-key="rush" min="0" max="100" value="{{ rush_weight|int }}">
+      </label>
+      <label class="slider">
+        Off-peak importance <span class="val" id="offpeakVal"></span>
+        <input type="range" class="weight" data-key="offpeak" min="0" max="100" value="{{ offpeak_weight|int }}">
+      </label>
+    </div>
+  </div>
+
+  <div class="panel">
+    <h2>States</h2>
+    <div class="grid">
+      {% for code in states %}
+      <label class="strict"><input type="checkbox" class="state-box" value="{{ code }}" checked> {{ code }}</label>
+      {% endfor %}
+    </div>
+  </div>
+
+  {% for group in groups %}
+  <div class="panel">
+    <h2>{{ group.title }}: your preferred ranges (leave a box empty for no limit)</h2>
+    <div class="grid">
+      {% for f in group.factors %}
+      <div class="factor" data-key="{{ f.key }}">
+        <div class="name">{{ f.label }}</div>
+        <div class="hint" id="{{ f.key }}Hint"></div>
+        <div class="row">
+          <input type="number" step="any" id="{{ f.key }}_min" placeholder="min">
+          <span>to</span>
+          <input type="number" step="any" id="{{ f.key }}_max" placeholder="max">
+        </div>
+        <label class="slider">
+          Importance <span class="val" id="{{ f.key }}Val"></span>
+          <input type="range" class="weight" data-key="{{ f.key }}" min="0" max="100" value="{{ f.weight|int }}">
+        </label>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+  {% endfor %}
+  <div class="panel">
+    <label class="strict">
+      <input type="checkbox" id="strict"> Strict: hide places outside any range I set
+    </label>
+  </div>
+
+  <div id="map"></div>
+  <p class="legend">
+    Dot color = total score:
+    <span class="dot" style="background:#1a9641"></span>high
+    <span class="dot" style="background:#fdae61"></span>middle
+    <span class="dot" style="background:#d7191c"></span>low.
+    Star = Mahwah workplace. White squares = commuter rail and Amtrak stations. Only places that pass the current slider and strict settings are shown.
+  </p>
+
+  <div id="banner" class="banner" hidden></div>
+  <p class="muted" id="summary"></p>
+
+  <div class="panel" style="padding:0; overflow:auto; max-height: 70vh;">
+    <table>
+      <thead>
+        <tr>
+          <th data-key="rank" data-type="num">#<span class="arrow"></span></th>
+          <th data-key="name" data-type="text">Place<span class="arrow"></span></th>
+          <th data-key="state" data-type="text">State<span class="arrow"></span></th>
+          <th data-key="county" data-type="text">County<span class="arrow"></span></th>
+          <th data-key="rush_min" data-type="num">Rush (min)<span class="arrow"></span></th>
+          <th data-key="offpeak_min" data-type="num">Off-peak (min)<span class="arrow"></span></th>
+          <th data-key="winter_low_f" data-type="num">Winter low (°F)<span class="arrow"></span></th>
+          <th data-key="summer_high_f" data-type="num">Summer high (°F)<span class="arrow"></span></th>
+          <th data-key="annual_snow_in" data-type="num">Snowfall (in/yr)<span class="arrow"></span></th>
+          <th data-key="summer_rain_days" data-type="num">Summer rain days<span class="arrow"></span></th>
+          <th data-key="nearest_miles" data-type="num">Nearest train (mi)<span class="arrow"></span></th>
+          <th data-key="nearest_station" data-type="text">Nearest train<span class="arrow"></span></th>
+          <th data-key="total_score" data-type="num">Score<span class="arrow"></span></th>
+        </tr>
+      </thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+          integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script>
+    const RANGE_KEYS = {{ range_keys | tojson }};
+    const maxInput = document.getElementById("max");
+    const maxVal = document.getElementById("maxVal");
+    const weightInputs = Array.from(document.querySelectorAll("input.weight"));
+    const strictBox = document.getElementById("strict");
+    const stateBoxes = Array.from(document.querySelectorAll("input.state-box"));
+    const banner = document.getElementById("banner");
+    const summary = document.getElementById("summary");
+    const rows = document.getElementById("rows");
+    let timer = null;
+    let boundsShown = false;
+
+    const map = L.map("map").setView([41.0893, -74.1438], 9);
+    L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+      maxZoom: 18,
+      attribution: "&copy; OpenStreetMap contributors",
+    }).addTo(map);
+    const placeLayer = L.layerGroup().addTo(map);
+    let workplaceMarker = null;
+
+    function scoreColor(score) {
+      // Red (low) -> amber -> green (high) on a 0-100 score.
+      const t = Math.max(0, Math.min(100, score)) / 100;
+      const hue = 0 + t * 120; // 0 = red, 120 = green
+      return "hsl(" + hue + ", 70%, 45%)";
+    }
+
+    const stationLayer = L.layerGroup().addTo(map);
+    let stationsLoaded = false;
+
+    async function loadStations() {
+      if (stationsLoaded) return;
+      stationsLoaded = true;
+      const response = await fetch("/api/stations");
+      const body = await response.json();
+      for (const station of body.stations) {
+        const marker = L.circleMarker([station.lat, station.lon], {
+          radius: 3, color: "#333", weight: 1, fillColor: "#fff", fillOpacity: 1,
+        });
+        marker.bindTooltip(station.name + " (" + station.operator + ")");
+        marker.addTo(stationLayer);
+      }
+    }
+
+    function drawMap(data) {
+      loadStations();
+      placeLayer.clearLayers();
+      if (!workplaceMarker && data.workplace) {
+        workplaceMarker = L.marker([data.workplace.lat, data.workplace.lon], {
+          title: data.workplace.name,
+          icon: L.divIcon({ className: "", html: "<div style='font-size:22px;color:#1d1d1f'>&#9733;</div>", iconSize: [22, 22], iconAnchor: [11, 11] }),
+        }).bindPopup("<b>Workplace</b><br>" + data.workplace.name).addTo(map);
+      }
+      const points = [];
+      for (const place of data.places) {
+        const marker = L.circleMarker([place.lat, place.lon], {
+          radius: 6,
+          color: "#fff",
+          weight: 1,
+          fillColor: scoreColor(place.total_score),
+          fillOpacity: 0.9,
+        });
+        const popup = document.createElement("div");
+        const title = document.createElement("b");
+        title.textContent = place.name + ", " + place.state;
+        popup.append(title);
+        for (const line of [
+          "Score " + place.total_score.toFixed(1) + " (rank " + place.rank + ")",
+          "Rush " + place.rush_min.toFixed(0) + " min, off-peak " + place.offpeak_min.toFixed(0) + " min",
+          "Winter low " + place.winter_low_f.toFixed(1) + "°F, summer high " + place.summer_high_f.toFixed(1) + "°F",
+          "Snow " + place.annual_snow_in.toFixed(1) + " in/yr, rain days " + place.summer_rain_days.toFixed(0),
+          "Nearest train: " + (place.nearest_station || "none") + " (" + (place.nearest_operator || "") + "), " + place.nearest_miles.toFixed(1) + " mi",
+        ]) {
+          const div = document.createElement("div");
+          div.textContent = line;
+          popup.append(div);
+        }
+        marker.bindPopup(popup);
+        marker.bindTooltip(place.name + ", " + place.state, { direction: "top" });
+        marker.addTo(placeLayer);
+        points.push([place.lat, place.lon]);
+      }
+      if (points.length) {
+        map.fitBounds(points.concat([[data.workplace.lat, data.workplace.lon]]), { padding: [20, 20], maxZoom: 11 });
+      }
+    }
+
+    function cell(text, className) {
+      const td = document.createElement("td");
+      td.textContent = text;
+      if (className) td.className = className;
+      return td;
+    }
+
+    function setBanner(text, kind) {
+      banner.textContent = text;
+      banner.className = "banner " + (kind || "");
+      banner.hidden = !text;
+    }
+
+    function showBounds(bounds) {
+      if (boundsShown || !bounds) return;
+      boundsShown = true;
+      for (const key of RANGE_KEYS) {
+        const b = bounds[key];
+        if (!b) continue;
+        document.getElementById(key + "Hint").textContent = "Places range from " + b.min + " to " + b.max;
+        document.getElementById(key + "_min").placeholder = "min " + b.min;
+        document.getElementById(key + "_max").placeholder = "max " + b.max;
+      }
+    }
+
+    let lastPlaces = [];
+    let sortKey = "rank";
+    let sortDir = 1;
+
+    const SORT_KEYS = {
+      nearest_station: (p) => p.nearest_station || "",
+    };
+
+    function sortValue(place, key) {
+      return key in SORT_KEYS ? SORT_KEYS[key](place) : place[key];
+    }
+
+    function sortPlaces(places) {
+      const numeric = document.querySelector('thead th[data-key="' + sortKey + '"]').dataset.type === "num";
+      return [...places].sort((a, b) => {
+        const x = sortValue(a, sortKey);
+        const y = sortValue(b, sortKey);
+        const cmp = numeric ? x - y : String(x).localeCompare(String(y), undefined, { sensitivity: "base" });
+        return cmp * sortDir || a.rank - b.rank;
+      });
+    }
+
+    function updateHeaders() {
+      for (const th of document.querySelectorAll("thead th[data-key]")) {
+        const active = th.dataset.key === sortKey;
+        th.querySelector(".arrow").textContent = active ? (sortDir === 1 ? " ▲" : " ▼") : "";
+        th.classList.toggle("sorted", active);
+      }
+    }
+
+    function setSort(key) {
+      if (sortKey === key) {
+        sortDir = -sortDir;
+      } else {
+        sortKey = key;
+        sortDir = key === "total_score" ? -1 : 1; // score starts highest first
+      }
+      updateHeaders();
+      renderRows();
+    }
+
+    for (const th of document.querySelectorAll("thead th[data-key]")) {
+      th.addEventListener("click", () => setSort(th.dataset.key));
+    }
+
+    function render(data) {
+      rows.replaceChildren();
+      if (data.error) {
+        setBanner(data.error, "error");
+        summary.textContent = "";
+        return;
+      }
+      drawMap(data);
+      showBounds(data.bounds);
+      setBanner(data.banner, data.banner_kind === "google" ? "ok" : "");
+      summary.textContent =
+        data.count + " places within " + data.max_minutes + " min" +
+        (data.skipped_no_climate ? " (" + data.skipped_no_climate + " skipped: no climate data)" : "") +
+        (data.empty_reason ? ". " + data.empty_reason : "");
+
+      lastPlaces = data.places;
+      renderRows();
+    }
+
+    function renderRows() {
+      rows.replaceChildren();
+      for (const place of sortPlaces(lastPlaces)) {
+        const out = new Set(place.out_of_range);
+        const tr = document.createElement("tr");
+        tr.append(
+          cell(place.rank),
+          cell(place.name),
+          cell(place.state),
+          cell(place.county),
+          cell(place.rush_min.toFixed(0), place.drive_source === "estimated" ? "estimated" : ""),
+          cell(place.offpeak_min.toFixed(0)),
+          cell(place.winter_low_f.toFixed(1), out.has("winter_low") ? "out" : ""),
+          cell(place.summer_high_f.toFixed(1), out.has("summer_high") ? "out" : ""),
+          cell(place.annual_snow_in.toFixed(1), out.has("snow") ? "out" : ""),
+          cell(place.summer_rain_days.toFixed(0), out.has("rain_days") ? "out" : ""),
+          cell(place.nearest_miles.toFixed(1), out.has("rail") ? "out" : ""),
+          cell(place.nearest_station ? place.nearest_station + " (" + place.nearest_operator + ")" : "", "left"),
+          cell(place.total_score.toFixed(1), "score"),
+        );
+        rows.append(tr);
+      }
+    }
+
+
+    let latestRequest = 0;
+
+    async function refresh() {
+      const requestId = ++latestRequest;
+      summary.textContent = "Updating...";
+      const params = new URLSearchParams({ max_minutes: maxInput.value });
+      for (const input of weightInputs) {
+        params.set("w_" + input.dataset.key, input.value);
+      }
+      for (const key of RANGE_KEYS) {
+        for (const side of ["min", "max"]) {
+          const value = document.getElementById(key + "_" + side).value;
+          if (value !== "") params.set(key + "_" + side, value);
+        }
+      }
+      if (strictBox.checked) params.set("strict", "1");
+      const checkedStates = stateBoxes.filter((box) => box.checked).map((box) => box.value);
+      if (checkedStates.length < stateBoxes.length) params.set("states", checkedStates.join(","));
+      let data;
+      try {
+        const response = await fetch("/api/rank?" + params.toString());
+        data = await response.json();
+      } catch (error) {
+        if (requestId === latestRequest) {
+          setBanner("Could not reach the server. Is it still running?", "error");
+          summary.textContent = "";
+        }
+        return;
+      }
+      // A newer request started while this one was running; ignore this older answer.
+      if (requestId !== latestRequest) return;
+      render(data);
+    }
+
+    function scheduleRefresh() {
+      clearTimeout(timer);
+      timer = setTimeout(refresh, 200);
+    }
+
+    function updateLabels() {
+      maxVal.textContent = maxInput.value + " min";
+      for (const input of weightInputs) {
+        document.getElementById(input.dataset.key + "Val").textContent = input.value;
+      }
+    }
+
+    for (const input of document.querySelectorAll("input")) {
+      input.addEventListener("input", () => { updateLabels(); scheduleRefresh(); });
+    }
+    updateLabels();
+    updateHeaders();
+    refresh();
+  </script>
+</body>
+</html>

@@ -1,0 +1,2185 @@
+place_key,name,state,county,lat,lon,miles,rush_min,offpeak_min
+5100776,Mahwah,NJ,Bergen County,41.08871,-74.14376,0.04,0.1,0.1
+5097000,Cragmere Park,NJ,Bergen County,41.09454,-74.13598,0.54,1.2,0.9
+5100937,Masonicus,NJ,Bergen County,41.08287,-74.12625,1.02,2.2,1.7
+5106277,West Mahwah,NJ,Bergen County,41.10287,-74.15153,1.02,2.2,1.7
+5106817,Airmont,NY,Rockland County,41.10093,-74.11625,1.64,3.5,2.7
+5140072,Suffern,NY,Rockland County,41.11482,-74.14959,1.79,3.8,3.0
+5140074,Suffern Park,NY,Rockland County,41.11037,-74.12153,1.86,4.0,3.1
+5097129,Darlington,NJ,Bergen County,41.08037,-74.18209,2.09,4.5,3.5
+5103086,Ramsey,NJ,Bergen County,41.05732,-74.14098,2.21,4.7,3.7
+5107251,Antrim,NY,Rockland County,41.12398,-74.14126,2.40,5.1,4.0
+5120794,Hillburn,NY,Rockland County,41.12398,-74.16931,2.74,5.9,4.6
+5140462,Tallman,NY,Rockland County,41.11121,-74.09986,2.74,5.9,4.6
+5105733,Upper Saddle River,NJ,Bergen County,41.05843,-74.09848,3.18,6.8,5.3
+5095124,Allendale,NJ,Bergen County,41.04149,-74.12903,3.39,7.3,5.7
+5127335,Montebello,NY,Rockland County,41.13593,-74.11848,3.48,7.5,5.8
+5097840,Fardale,NJ,Bergen County,41.04093,-74.17653,3.75,8.0,6.3
+5133371,Ramapo,NY,Rockland County,41.14121,-74.16848,3.81,8.2,6.3
+7199969,Bogerts Ranch Estates,NJ,Bergen County,41.03528,-74.17861,4.15,8.9,6.9
+5127315,Monsey,NY,Rockland County,41.11121,-74.06848,4.20,9.0,7.0
+5103010,Pulis Mills,NJ,Bergen County,41.03037,-74.17626,4.41,9.4,7.3
+5095091,Ackermans Mills,NJ,Bergen County,41.02732,-74.16876,4.48,9.6,7.5
+5103635,Saddle River,NJ,Bergen County,41.03176,-74.10209,4.53,9.7,7.6
+5139650,Sterlington,NY,Rockland County,41.14537,-74.18876,4.53,9.7,7.5
+5096534,Chestnut Ridge,NJ,Bergen County,41.05704,-74.06764,4.55,9.8,7.6
+5123109,Kaser,NY,Rockland County,41.12121,-74.06709,4.56,9.8,7.6
+5142362,Viola,NY,Rockland County,41.13648,-74.08236,4.57,9.8,7.6
+5112493,Chestnut Ridge,NY,Rockland County,41.08426,-74.05570,4.60,9.9,7.7
+5097873,Ferdinands Mills,NJ,Bergen County,41.02565,-74.19265,5.08,10.9,8.5
+5105725,Upper Montvale,NJ,Bergen County,41.06065,-74.05209,5.17,11.1,8.6
+5138414,Sloatsburg,NY,Rockland County,41.15454,-74.19292,5.18,11.1,8.6
+5101536,Mount Pleasant,NJ,Bergen County,41.02787,-74.08514,5.23,11.2,8.7
+5096252,Campgaw,NJ,Bergen County,41.02399,-74.20098,5.41,11.6,9.0
+5139301,Spring Valley,NY,Rockland County,41.11315,-74.04375,5.46,11.7,9.1
+5104704,Skylands,NJ,Passaic County,41.12704,-74.23681,5.50,11.8,9.2
+5103286,Ringwood,NJ,Passaic County,41.11343,-74.24543,5.55,11.9,9.2
+5105957,Waldwick,NJ,Bergen County,41.01065,-74.11792,5.60,12.0,9.3
+5105840,Villa Marie Claire,NJ,Bergen County,41.01371,-74.10153,5.67,12.1,9.4
+5097704,Erskine Lakes,NJ,Passaic County,41.10565,-74.25098,5.69,12.2,9.5
+5106615,Wyckoff,NJ,Bergen County,41.00954,-74.17292,5.72,12.2,9.5
+5097702,Erskine,NJ,Passaic County,41.09093,-74.25820,5.96,12.8,9.9
+5098242,Franklin Lakes,NJ,Bergen County,41.01676,-74.20570,5.96,12.8,9.9
+5120797,Hillcrest,NY,Rockland County,41.12787,-74.04097,5.98,12.8,10.0
+5097079,Crystal Lake,NJ,Bergen County,41.01899,-74.21237,6.03,12.9,10.1
+5106548,Woodcliff Lake,NJ,Bergen County,41.02343,-74.06653,6.08,13.0,10.1
+5143610,Wesley Hills,NY,Rockland County,41.15926,-74.06986,6.18,13.2,10.3
+5115667,Eagle Valley,NY,Orange County,41.15482,-74.22681,6.26,13.4,10.4
+5106602,Wortendyke,NJ,Bergen County,40.99760,-74.15014,6.34,13.6,10.6
+5102400,Park Ridge,NJ,Bergen County,41.03760,-74.04070,6.45,13.8,10.8
+5131895,Pomona Heights,NY,Rockland County,41.16621,-74.06875,6.60,14.1,11.0
+5130780,Pearl River,NY,Rockland County,41.05899,-74.02181,6.69,14.3,11.2
+5099129,Ho-Ho-Kus,NJ,Bergen County,40.99649,-74.10125,6.79,14.5,11.3
+5128266,Nanuet,NY,Rockland County,41.08871,-74.01347,6.79,14.5,11.3
+5101178,Midland Park,NJ,Bergen County,40.98926,-74.14070,6.91,14.8,11.5
+5128568,New Square,NY,Rockland County,41.13956,-74.02942,6.89,14.8,11.5
+5101361,Montvale,NJ,Bergen County,41.04676,-74.02292,6.95,14.9,11.6
+5128500,New Hampstead,NY,Rockland County,41.15010,-74.03625,7.00,15.0,11.7
+5140176,Summit Park,NY,Rockland County,41.15648,-74.04347,6.99,15.0,11.6
+5120479,New Hempstead,NY,Rockland County,41.14982,-74.03375,7.09,15.2,11.8
+5129539,Oakbrook,NY,Rockland County,41.11204,-74.01042,7.12,15.3,11.9
+5119965,Happy Valley,NY,Rockland County,41.16926,-74.04736,7.46,16.0,12.4
+5099128,Hillsdale Manor,NJ,Bergen County,41.01176,-74.04208,7.54,16.1,12.6
+5131894,Pomona,NY,Rockland County,41.16704,-74.04320,7.50,16.1,12.5
+5103269,Ridgewood,NJ,Bergen County,40.97926,-74.11653,7.73,16.6,12.9
+5107893,Bardonia,NY,Rockland County,41.10954,-73.99625,7.81,16.7,13.0
+5123728,Ladentown,NY,Rockland County,41.18593,-74.06736,7.77,16.7,13.0
+5106023,Wanaque-Midvale,NJ,Passaic County,41.05149,-74.28876,7.99,17.1,13.3
+5128483,New City Park,NY,Rockland County,41.13343,-74.00208,7.98,17.1,13.3
+5099087,Hillsdale,NJ,Bergen County,41.00260,-74.04042,8.06,17.3,13.4
+5118460,Germonds,NY,Rockland County,41.12037,-73.99319,8.13,17.4,13.5
+7259146,Washington Township,NJ,Bergen County,40.98832,-74.06358,8.13,17.4,13.6
+5111243,Camp Hill,NY,Rockland County,41.18648,-74.05375,8.19,17.5,13.6
+5102118,Oakland,NJ,Bergen County,41.01315,-74.26431,8.19,17.6,13.7
+5128349,Nauraushaun,NY,Rockland County,41.05704,-73.99236,8.20,17.6,13.7
+5103272,Ridgewood Junction,NJ,Bergen County,40.96954,-74.12653,8.32,17.8,13.9
+5105064,Stonetown,NJ,Passaic County,41.09510,-74.30348,8.32,17.8,13.9
+5101298,Monks (historical),NJ,Passaic County,41.12287,-74.29959,8.44,18.1,14.1
+5141653,Tuxedo Park,NY,Orange County,41.20100,-74.21000,8.45,18.1,14.1
+6332653,Durant,NY,Rockland County,41.13556,-73.99139,8.55,18.3,14.3
+5106014,Wanaque,NJ,Passaic County,41.03815,-74.29404,8.59,18.4,14.3
+5098436,Glen Rock,NJ,Bergen County,40.96288,-74.13292,8.75,18.8,14.6
+7199976,Quaker Park,NY,Rockland County,41.19056,-74.04250,8.76,18.8,14.6
+5103339,Rivervale,NJ,Bergen County,41.00954,-74.01125,8.84,18.9,14.7
+5127741,Mount Ivy,NY,Rockland County,41.18676,-74.03486,8.80,18.9,14.7
+7258555,River Vale,NJ,Bergen County,41.01364,-74.00793,8.80,18.9,14.7
+7199973,Mazzaleone Park,NY,Rockland County,41.18639,-74.03306,8.84,19.0,14.7
+7199975,Parkway Mobile Home Park,NY,Rockland County,41.18750,-74.03389,8.87,19.0,14.8
+5106351,Westwood,NJ,Bergen County,40.99121,-74.03264,8.92,19.1,14.9
+5143946,West Nyack,NY,Rockland County,41.09649,-73.97292,8.91,19.1,14.9
+5098885,Haskell,NJ,Passaic County,41.02843,-74.29598,8.97,19.2,15.0
+5128481,New City,NY,Rockland County,41.14760,-73.98931,8.99,19.3,15.0
+5102704,Pines Lake,NJ,Passaic County,40.99176,-74.26209,9.13,19.6,15.2
+5099011,Hewitt,NJ,Passaic County,41.14176,-74.31071,9.41,20.2,15.7
+5103310,River Vale,NJ,Bergen County,40.99538,-74.01208,9.45,20.2,15.7
+5101922,North Haledon,NJ,Passaic County,40.95510,-74.18598,9.53,20.4,15.9
+5102190,Old Tappan,NJ,Bergen County,41.01065,-73.99125,9.63,20.6,16.0
+5102825,Pompton Lakes,NJ,Passaic County,41.00538,-74.29070,9.60,20.6,16.0
+5110445,Brownsell Corner,NY,Rockland County,41.16371,-73.98820,9.59,20.6,16.0
+5123927,Lakeville,NY,Orange County,41.19732,-74.26043,9.62,20.6,16.0
+5098909,Hawthorne,NJ,Passaic County,40.94926,-74.15375,9.69,20.8,16.1
+5102822,Pompton,NJ,Passaic County,40.99149,-74.27959,9.79,21.0,16.3
+5109479,Blauvelt,NY,Rockland County,41.06343,-73.95764,9.86,21.1,16.4
+5097649,Emerson,NJ,Bergen County,40.97621,-74.02625,9.93,21.3,16.5
+5142101,Valley Cottage,NY,Rockland County,41.11815,-73.95542,10.01,21.4,16.7
+5102823,Pompton Junction,NJ,Passaic County,41.00371,-74.30015,10.07,21.6,16.8
+5112084,Central Nyack,NY,Rockland County,41.09399,-73.95014,10.09,21.6,16.8
+5103050,Radburn,NJ,Bergen County,40.94260,-74.11653,10.24,21.9,17.1
+5123814,Lake Lucille,NY,Rockland County,41.18621,-73.99458,10.25,22.0,17.1
+5097773,Fair Lawn,NJ,Bergen County,40.94038,-74.13181,10.31,22.1,17.2
+5116996,Felters Corners,NY,Rockland County,41.19871,-74.00931,10.30,22.1,17.2
+7199972,Fountain Head Mobile Home Park,NY,Rockland County,41.22000,-74.04500,10.39,22.3,17.3
+6332652,Brookside Park,NY,Rockland County,41.16722,-73.97167,10.45,22.4,17.4
+7189274,Laurel Ridge,NY,Orange County,41.23361,-74.20500,10.47,22.4,17.4
+5144638,Willow Grove,NY,Rockland County,41.21898,-74.03848,10.50,22.5,17.5
+5129923,Orangeburg,NY,Rockland County,41.04649,-73.94958,10.54,22.6,17.6
+5102208,Oradell,NJ,Bergen County,40.95871,-74.03681,10.61,22.7,17.7
+5103313,Riverdale,NJ,Morris County,40.99399,-74.30348,10.61,22.7,17.7
+5102387,Paramus,NJ,Bergen County,40.94454,-74.07542,10.62,22.8,17.7
+5102973,Prospect Park,NJ,Passaic County,40.93704,-74.17431,10.64,22.8,17.7
+5103321,Riverside,NJ,Passaic County,40.93565,-74.15153,10.62,22.8,17.7
+5140789,Thiells,NY,Rockland County,41.21065,-74.01764,10.65,22.8,17.7
+5098794,Haledon,NJ,Passaic County,40.93565,-74.18626,10.84,23.2,18.1
+5139050,Southfields,NY,Orange County,41.24482,-74.17542,10.87,23.3,18.1
+5103332,Riverside Terrace,NJ,Passaic County,40.93149,-74.14348,10.90,23.4,18.2
+5106297,West Norwood,NJ,Bergen County,41.00454,-73.96708,10.91,23.4,18.2
+7189275,Clinton Woods,NY,Orange County,41.24139,-74.20278,10.95,23.5,18.2
+5095338,Awosting,NJ,Passaic County,41.15454,-74.33654,11.00,23.6,18.3
+5118277,Garnerville,NY,Rockland County,41.20176,-73.99431,10.99,23.6,18.3
+5096929,Cooper,NJ,Passaic County,41.16287,-74.33210,11.04,23.7,18.4
+5112002,Centenary,NY,Rockland County,41.17787,-73.96569,11.11,23.8,18.5
+7259148,Wayne,NJ,Passaic County,40.94815,-74.24503,11.09,23.8,18.5
+5113500,Congers,NY,Rockland County,41.15065,-73.94542,11.16,23.9,18.6
+5139641,Sterling Forest,NY,Orange County,41.18259,-74.31876,11.16,23.9,18.6
+5098842,Harrington Park,NJ,Bergen County,40.98371,-73.97986,11.24,24.1,18.7
+5140532,Tappan,NY,Rockland County,41.02204,-73.94736,11.24,24.1,18.7
+5095786,Bloomingdale,NJ,Passaic County,41.00204,-74.32654,11.27,24.2,18.8
+5134192,Rockland Lake,NY,Rockland County,41.13843,-73.93708,11.28,24.2,18.8
+5101978,Norwood,NJ,Bergen County,40.99815,-73.96180,11.38,24.4,19.0
+5106048,Warren Point,NJ,Bergen County,40.92704,-74.10792,11.37,24.4,18.9
+5102831,Pompton Plains,NJ,Morris County,40.96815,-74.29570,11.52,24.7,19.2
+5095239,Arcola,NJ,Bergen County,40.92593,-74.08931,11.64,24.9,19.4
+5096026,Browns,NJ,Passaic County,41.15676,-74.34821,11.62,24.9,19.4
+5101967,Northvale,NJ,Bergen County,41.00649,-73.94903,11.65,25.0,19.4
+5138940,South Nyack,NY,Rockland County,41.08315,-73.92014,11.66,25.0,19.4
+5102350,Packanack Lake,NJ,Passaic County,40.94260,-74.25626,11.71,25.1,19.5
+5142011,Upper Nyack,NY,Rockland County,41.10704,-73.92014,11.71,25.1,19.5
+5143830,West Haverstraw,NY,Rockland County,41.20954,-73.98542,11.70,25.1,19.5
+5119026,Grand View-on-Hudson,NY,Rockland County,41.06399,-73.92041,11.77,25.2,19.6
+5129433,Nyack,NY,Rockland County,41.09065,-73.91791,11.76,25.2,19.6
+5102897,Preakness,NJ,Passaic County,40.93038,-74.22765,11.82,25.3,19.7
+5100274,Lakeside,NJ,Passaic County,41.18176,-74.33599,11.87,25.4,19.8
+5096100,Butler,NJ,Morris County,41.00371,-74.34154,11.88,25.5,19.8
+5121857,Indian Hill,NY,Orange County,41.26009,-74.17376,11.90,25.5,19.8
+5098904,Haworth,NJ,Bergen County,40.96093,-73.99014,11.95,25.6,19.9
+5120238,Haverstraw,NY,Rockland County,41.19759,-73.96458,11.96,25.6,19.9
+5102466,Paterson,NJ,Passaic County,40.91677,-74.17181,12.01,25.7,20.0
+5106279,West Milford,NJ,Passaic County,41.13121,-74.36737,11.99,25.7,20.0
+5136170,Samsondale,NY,Rockland County,41.20871,-73.97708,11.97,25.7,20.0
+5139097,Sparkill,NY,Rockland County,41.03121,-73.92708,11.98,25.7,20.0
+5121890,Indian Park,NY,Orange County,41.20843,-74.31210,12.02,25.8,20.0
+5119432,Greenwood Lake,NY,Orange County,41.22259,-74.29432,12.09,25.9,20.1
+5111907,Cedar Flats,NY,Rockland County,41.24093,-74.02403,12.19,26.1,20.3
+5131248,Piermont,NY,Rockland County,41.04204,-73.91819,12.20,26.1,20.3
+7199974,Mountain View Mobile Home Park,NY,Rockland County,41.22472,-73.99167,12.25,26.3,20.4
+5103992,Saint Josephs Village,NJ,Bergen County,41.00593,-73.93486,12.32,26.4,20.5
+5103301,River Edge,NJ,Bergen County,40.92871,-74.03986,12.35,26.5,20.6
+5096742,Closter,NJ,Bergen County,40.97315,-73.96153,12.44,26.6,20.7
+5095231,Apshawa,NJ,Passaic County,41.01760,-74.36293,12.45,26.7,20.7
+5101766,New Milford,NJ,Bergen County,40.93510,-74.01903,12.48,26.7,20.8
+5102557,Pequannock,NJ,Morris County,40.95232,-74.29876,12.44,26.7,20.7
+5105718,Upper Macopin,NJ,Passaic County,41.08510,-74.38571,12.60,27.0,21.0
+5139927,Stony Point,NY,Rockland County,41.22954,-73.98708,12.66,27.1,21.1
+5103414,Rockleigh,NJ,Bergen County,41.00038,-73.93041,12.70,27.2,21.2
+5107306,Arden,NY,Orange County,41.27454,-74.15292,12.81,27.4,21.3
+5097357,Dumont,NJ,Bergen County,40.94065,-73.99681,12.81,27.5,21.4
+5097627,Elmwood Park,NJ,Bergen County,40.90399,-74.11848,12.87,27.6,21.5
+5115568,Dutch Hollow,NY,Orange County,41.24843,-74.27348,12.90,27.6,21.5
+7259170,West Milford,NJ,Passaic County,41.10530,-74.39094,12.92,27.7,21.5
+5100739,Macopin,NJ,Passaic County,41.05232,-74.38876,13.01,27.9,21.7
+5104735,Smiths Mills,NJ,Passaic County,41.01454,-74.37293,13.01,27.9,21.7
+7258563,Rochelle Park,NJ,Bergen County,40.90719,-74.07941,13.02,27.9,21.7
+5102455,Passaic Junction,NJ,Bergen County,40.90232,-74.10403,13.08,28.0,21.8
+5103384,Rochelle Park,NJ,Bergen County,40.90732,-74.07514,13.07,28.0,21.8
+5097224,Demarest,NJ,Bergen County,40.95732,-73.96347,13.10,28.1,21.8
+5100062,Kinnelon,NJ,Morris County,41.00176,-74.36710,13.11,28.1,21.9
+7258592,Saddle Brook,NJ,Bergen County,40.90313,-74.09552,13.11,28.1,21.8
+5130407,Palisades,NY,Rockland County,41.01121,-73.91347,13.16,28.2,21.9
+5105455,Totowa,NJ,Passaic County,40.90510,-74.20987,13.19,28.3,22.0
+5097494,Echo Lake,NJ,Passaic County,41.05871,-74.39460,13.23,28.4,22.1
+5101921,North Hackensack,NJ,Bergen County,40.91482,-74.03847,13.25,28.4,22.1
+5106160,Wayne,NJ,Passaic County,40.92538,-74.27654,13.27,28.4,22.1
+7199977,Red Ridge Mobile Home Park,NY,Rockland County,41.24056,-73.98611,13.29,28.5,22.1
+5101714,New Bridge,NJ,Bergen County,40.91677,-74.02820,13.36,28.6,22.3
+5101594,Mountain View,NJ,Passaic County,40.91788,-74.26598,13.45,28.8,22.4
+5103637,Saddle Brook,NJ,Bergen County,40.89899,-74.09264,13.42,28.8,22.4
+5095611,Bergenfield,NJ,Bergen County,40.92760,-73.99736,13.53,29.0,22.6
+5099775,Jacksonville,NJ,Morris County,40.95260,-74.32987,13.54,29.0,22.6
+5110721,Bulsontown,NY,Rockland County,41.26037,-74.01653,13.55,29.0,22.6
+5097859,Fayson Lakes,NJ,Morris County,40.97593,-74.35710,13.60,29.1,22.7
+5100972,Maywood,NJ,Bergen County,40.90260,-74.06181,13.59,29.1,22.7
+5100254,Lake View,NJ,Passaic County,40.89204,-74.14653,13.63,29.2,22.7
+5101289,Moe,NJ,Passaic County,41.16232,-74.38654,13.60,29.2,22.7
+5095069,Albion Place,NJ,Passaic County,40.89121,-74.17570,13.79,29.5,23.0
+5105711,Upper Greenwood Lake,NJ,Passaic County,41.18176,-74.38210,13.95,29.9,23.2
+5097035,Cresskill,NJ,Bergen County,40.94149,-73.95930,14.03,30.1,23.4
+5106303,Woodland Park,NJ,Passaic County,40.88982,-74.19487,14.04,30.1,23.4
+5100477,Lincoln Park,NJ,Morris County,40.92427,-74.30209,14.08,30.2,23.5
+5108719,Bellvale,NY,Orange County,41.25037,-74.31071,14.11,30.2,23.5
+5102899,Postville,NJ,Passaic County,41.08843,-74.41543,14.15,30.3,23.6
+5141142,Tomkins Cove,NY,Rockland County,41.25704,-73.98347,14.28,30.6,23.8
+5128656,Newburgh Junction,NY,Orange County,41.29704,-74.13876,14.36,30.8,23.9
+6332654,Buckberg,NY,Rockland County,41.26250,-73.99083,14.37,30.8,24.0
+5095153,Alpine,NJ,Bergen County,40.95593,-73.93125,14.41,30.9,24.0
+5105741,Uttertown,NJ,Passaic County,41.12676,-74.41627,14.42,30.9,24.0
+5098343,Garfield,NJ,Bergen County,40.88149,-74.11320,14.45,31.0,24.1
+5095988,Brook Valley,NJ,Morris County,40.96454,-74.36793,14.52,31.1,24.2
+5131101,Philipse Manor,NY,Westchester County,41.09565,-73.86458,14.55,31.2,24.2
+5134239,Rocky Hill,NY,Orange County,41.22954,-74.35321,14.58,31.2,24.3
+5133923,Riveredge Trailer Park,NY,Westchester County,41.24871,-73.95875,14.63,31.3,24.4
+5100604,Lodi,NJ,Bergen County,40.88232,-74.08320,14.65,31.4,24.4
+5138375,Sleepy Hollow Manor,NY,Westchester County,41.10565,-73.86319,14.65,31.4,24.4
+7149675,Finns Trailer Court,NJ,Passaic County,40.89750,-74.26583,14.70,31.5,24.5
+7199980,Silver Maples,NY,Orange County,41.30194,-74.14778,14.69,31.5,24.5
+5105300,Tenafly,NJ,Bergen County,40.92538,-73.96292,14.74,31.6,24.6
+5122365,Irvington,NY,Westchester County,41.03922,-73.86823,14.77,31.6,24.6
+5142287,Verplanck,NY,Westchester County,41.25287,-73.95986,14.81,31.7,24.7
+5098625,Green Pond Junction,NJ,Morris County,41.02732,-74.41654,14.84,31.8,24.7
+5100043,Kings Woods,NJ,Bergen County,40.95177,-73.92541,14.83,31.8,24.7
+5105262,Teaneck,NJ,Bergen County,40.89760,-74.01597,14.83,31.8,24.7
+5138371,Sleepy Hollow,NY,Westchester County,41.08565,-73.85847,14.86,31.8,24.8
+5104679,Singac,NJ,Passaic County,40.88677,-74.24098,14.88,31.9,24.8
+5106249,West Englewood,NJ,Bergen County,40.90204,-74.00319,14.87,31.9,24.8
+5107303,Archville,NY,Westchester County,41.12176,-73.86125,14.88,31.9,24.8
+5140538,Tarrytown,NY,Westchester County,41.07621,-73.85875,14.87,31.9,24.8
+5104738,Smoke Rise,NJ,Morris County,40.99538,-74.40238,14.96,32.0,24.9
+5107317,Ardsley-on-Hudson,NY,Westchester County,41.02510,-73.87041,14.92,32.0,24.9
+7199970,Costa Mobile Home Park,NJ,Bergen County,40.87861,-74.07861,14.95,32.0,24.9
+5098706,Hackensack,NJ,Bergen County,40.88593,-74.04347,14.99,32.1,25.0
+5106461,Willow Brook,NJ,Sussex County,41.21065,-74.38376,15.04,32.2,25.1
+5115123,Dobbs Ferry,NY,Westchester County,41.01454,-73.87264,15.04,32.2,25.1
+5105595,Two Bridges,NJ,Essex County,40.89565,-74.27709,15.08,32.3,25.1
+5139105,Sparta,NY,Westchester County,41.14482,-73.86347,15.09,32.3,25.1
+5120062,Harriman,NY,Orange County,41.30843,-74.14459,15.14,32.4,25.2
+5096490,Charlotteburg,NJ,Passaic County,41.03038,-74.42377,15.14,32.5,25.2
+7189036,Homestead Village,NY,Orange County,41.25306,-74.33806,15.17,32.5,25.3
+7248508,Briggsville,NY,Westchester County,41.09028,-73.85278,15.15,32.5,25.3
+5098580,Great Notch,NJ,Passaic County,40.87454,-74.20765,15.21,32.6,25.3
+5114260,Crugers,NY,Westchester County,41.23343,-73.92264,15.22,32.6,25.4
+5136427,Scarborough,NY,Westchester County,41.13593,-73.85847,15.20,32.6,25.3
+7258879,Little Falls,NJ,Passaic County,40.87625,-74.21834,15.23,32.6,25.4
+5103240,Richfield,NJ,Passaic County,40.86899,-74.17264,15.30,32.8,25.5
+5120197,Hastings-on-Hudson,NY,Westchester County,40.99454,-73.87875,15.29,32.8,25.5
+5130024,Oscawana,NY,Westchester County,41.22787,-73.91403,15.31,32.8,25.5
+5095310,Athenia,NJ,Passaic County,40.86677,-74.15431,15.39,33.0,25.6
+5101822,Newfoundland,NJ,Passaic County,41.04649,-74.43515,15.46,33.1,25.8
+5107655,Baileytown,NY,Orange County,41.30815,-74.08125,15.47,33.1,25.8
+5105360,The Village at Little Falls,NJ,Passaic County,40.86843,-74.19626,15.50,33.2,25.8
+5114221,Croton-on-Hudson,NY,Westchester County,41.20843,-73.89125,15.50,33.2,25.8
+5125995,Mariandale,NY,Westchester County,41.17454,-73.86708,15.56,33.3,25.9
+5130045,Ossining,NY,Westchester County,41.16287,-73.86152,15.55,33.3,25.9
+5100540,Little Falls,NJ,Passaic County,40.86899,-74.20820,15.59,33.4,26.0
+5120044,Harmon,NY,Westchester County,41.20121,-73.88347,15.60,33.4,26.0
+5105462,Towaco,NJ,Morris County,40.92204,-74.34543,15.62,33.5,26.0
+5112530,Chimney Corners,NY,Westchester County,41.22982,-73.90819,15.64,33.5,26.1
+5115920,East Irvington,NY,Westchester County,41.04760,-73.84875,15.64,33.5,26.1
+5119459,Greystone,NY,Westchester County,40.97121,-73.88819,15.62,33.5,26.0
+7248485,Uniontown,NY,Westchester County,40.98444,-73.87667,15.69,33.6,26.2
+5144839,Wisner,NY,Orange County,41.27093,-74.32654,15.74,33.7,26.2
+5114225,Crotonville,NY,Westchester County,41.18759,-73.87014,15.78,33.8,26.3
+5127368,Montrose,NY,Westchester County,41.25232,-73.93153,15.77,33.8,26.3
+5095808,Bogota,NJ,Bergen County,40.87621,-74.02986,15.88,34.0,26.5
+5115539,Durland,NY,Orange County,41.28287,-74.30793,15.87,34.0,26.4
+5118702,Glenville,NY,Westchester County,41.06565,-73.84069,15.87,34.0,26.5
+5143168,Walton Park,NY,Orange County,41.30982,-74.22904,15.87,34.0,26.4
+7189141,Overlook Estates,NY,Orange County,41.31667,-74.19000,15.89,34.1,26.5
+7199979,Hillside Plaza,NY,Orange County,41.31861,-74.17417,15.92,34.1,26.5
+5101017,Meadow Village,NJ,Essex County,40.86871,-74.23515,15.97,34.2,26.6
+5127724,Mount Hope,NY,Westchester County,40.98899,-73.86791,15.96,34.2,26.6
+5096699,Clifton,NJ,Passaic County,40.85843,-74.16376,15.99,34.3,26.6
+5096710,Clinton,NJ,Passaic County,41.07149,-74.45043,16.02,34.3,26.7
+5110506,Buchanan,NY,Westchester County,41.26204,-73.93819,16.02,34.3,26.7
+5131810,Pocantico Hills,NY,Westchester County,41.09454,-73.83597,16.03,34.4,26.7
+5102443,Passaic,NJ,Passaic County,40.85677,-74.12848,16.09,34.5,26.8
+5143285,Warwick,NY,Orange County,41.25648,-74.35988,16.12,34.5,26.9
+5112355,Chauncey,NY,Westchester County,41.00260,-73.85652,16.12,34.6,26.9
+5118710,Glenwood,NY,Westchester County,40.94899,-73.89625,16.14,34.6,26.9
+5119347,Greenburgh,NY,Westchester County,41.03287,-73.84291,16.15,34.6,26.9
+5106153,Wawayanda,NJ,Sussex County,41.18787,-74.42571,16.17,34.7,27.0
+5097672,Englewood,NJ,Bergen County,40.89288,-73.97264,16.24,34.8,27.1
+5098878,Hasbrouck Heights,NJ,Bergen County,40.85816,-74.08070,16.31,34.9,27.2
+5101341,Montclair Heights,NJ,Essex County,40.85760,-74.20237,16.30,34.9,27.2
+5115209,Doodletown (historical),NY,Rockland County,41.29954,-74.00264,16.28,34.9,27.1
+7248582,Forest Park,NY,Westchester County,41.16944,-73.84917,16.30,34.9,27.2
+5112766,Claremont,NY,Westchester County,41.16954,-73.84847,16.34,35.0,27.2
+7249447,Kinross Heights,NY,Westchester County,40.95528,-73.88611,16.32,35.0,27.2
+5105974,Wallington,NJ,Bergen County,40.85316,-74.11375,16.39,35.1,27.3
+5116153,Eastview,NY,Westchester County,41.08149,-73.82930,16.39,35.1,27.3
+5127681,Mount Airy,NY,Westchester County,41.21787,-73.87903,16.39,35.1,27.3
+5104855,South Hackensack,NJ,Bergen County,40.86260,-74.04792,16.44,35.2,27.4
+5128427,Nepera Park,NY,Westchester County,40.97593,-73.86708,16.41,35.2,27.4
+5105333,Teterboro,NJ,Bergen County,40.85982,-74.05931,16.46,35.3,27.4
+5097778,Fairfield,NJ,Essex County,40.88371,-74.30598,16.53,35.4,27.6
+5107311,Ardsley,NY,Westchester County,41.01065,-73.84375,16.55,35.5,27.6
+5145108,Worthington,NY,Westchester County,41.03093,-73.83569,16.55,35.5,27.6
+7257859,Fairfield,NJ,Essex County,40.88255,-74.30402,16.55,35.5,27.6
+5101901,North Caldwell,NJ,Essex County,40.86482,-74.25820,16.62,35.6,27.7
+5106319,West View,NJ,Bergen County,40.86510,-74.02764,16.63,35.6,27.7
+5119456,Grey Oaks,NY,Westchester County,40.96621,-73.86958,16.63,35.6,27.7
+5145088,Woodybrook,NY,Westchester County,41.23509,-73.88903,16.65,35.7,27.7
+7258093,Cedar Grove,NJ,Essex County,40.85668,-74.22866,16.67,35.7,27.8
+5105260,Taylortown,NJ,Morris County,40.93788,-74.39460,16.75,35.9,27.9
+5122884,Jones Point,NY,Rockland County,41.28621,-73.95597,16.75,35.9,27.9
+5145046,Woodlands,NY,Westchester County,41.02371,-73.83458,16.74,35.9,27.9
+7248576,Fernbrook Park,NY,Westchester County,41.17472,-73.84278,16.74,35.9,27.9
+5112162,Central Valley,NY,Orange County,41.33176,-74.12098,16.79,36.0,28.0
+5139278,Spring Valley,NY,Westchester County,41.16871,-73.83875,16.80,36.0,28.0
+5096294,Carlton Hill,NJ,Bergen County,40.84649,-74.11070,16.87,36.1,28.1
+5125478,Ludlow,NY,Westchester County,40.92815,-73.90097,16.86,36.1,28.1
+5127302,Monroe,NY,Orange County,41.33065,-74.18681,16.83,36.1,28.0
+5145215,Yonkers,NY,Westchester County,40.93040,-73.89789,16.88,36.2,28.1
+5096371,Cedar Grove,NJ,Essex County,40.85177,-74.22903,17.00,36.4,28.3
+5096708,Clinton,NJ,Essex County,40.87927,-74.31487,17.04,36.5,28.4
+5116512,Elmsford,NY,Westchester County,41.05510,-73.82013,17.02,36.5,28.4
+5105722,Upper Montclair,NJ,Essex County,40.84621,-74.20126,17.06,36.6,28.4
+5106520,Wood-Ridge,NJ,Bergen County,40.84566,-74.08792,17.08,36.6,28.5
+5127682,Mount Airy,NY,Westchester County,41.22704,-73.87097,17.09,36.6,28.5
+5281186,Allwood,NJ,Passaic County,40.84260,-74.15876,17.06,36.6,28.4
+5099949,Kampe,NJ,Sussex County,41.16704,-74.45627,17.13,36.7,28.5
+5110108,Briarcliff Manor,NY,Westchester County,41.14565,-73.82375,17.11,36.7,28.5
+5100542,Little Ferry,NJ,Bergen County,40.85288,-74.04208,17.18,36.8,28.6
+5110594,Buckhout Corners,NY,Westchester County,41.13315,-73.81875,17.19,36.8,28.7
+5128429,Nepperhan,NY,Westchester County,40.95565,-73.86652,17.15,36.8,28.6
+7249072,Nepperhan Heights,NY,Westchester County,40.95194,-73.86889,17.19,36.8,28.6
+5118671,Glendale,NY,Westchester County,41.19704,-73.84514,17.23,36.9,28.7
+5097677,Englewood Cliffs,NJ,Bergen County,40.88538,-73.95236,17.27,37.0,28.8
+5103256,Ridgefield Park,NJ,Bergen County,40.85704,-74.02153,17.27,37.0,28.8
+5128532,New Milford,NY,Orange County,41.23454,-74.41377,17.26,37.0,28.8
+11397270,Maryknoll,NY,Westchester County,41.17835,-73.83379,17.27,37.0,28.8
+5099052,Highland Lake,NJ,Sussex County,41.17676,-74.45655,17.36,37.2,28.9
+5101365,Montville,NJ,Morris County,40.91482,-74.38376,17.38,37.2,29.0
+4833178,Marycrest,NY,Orange County,41.33648,-74.20904,17.41,37.3,29.0
+5096289,Carlstadt,NJ,Bergen County,40.84038,-74.09070,17.42,37.3,29.0
+5100679,Lower Montville,NJ,Morris County,40.90065,-74.36460,17.39,37.3,29.0
+5123533,Kiryas Joel,NY,Orange County,41.34204,-74.16792,17.51,37.5,29.2
+5130552,Park Hill,NY,Westchester County,40.92371,-73.89014,17.49,37.5,29.1
+5118995,Graham,NY,Westchester County,41.12371,-73.81013,17.53,37.6,29.2
+5110502,Bryn Mawr Park,NY,Westchester County,40.94621,-73.86458,17.60,37.7,29.3
+5125456,Lowerre,NY,Westchester County,40.91593,-73.89680,17.59,37.7,29.3
+5140099,Sugar Loaf,NY,Orange County,41.32093,-74.28543,17.62,37.7,29.4
+5100072,Kitchell,NJ,Morris County,41.00704,-74.46460,17.66,37.8,29.4
+5100399,Leonia,NJ,Bergen County,40.86149,-73.98819,17.71,38.0,29.5
+7199971,Metropolitan Mobile Home Park,NJ,Bergen County,40.83889,-74.06750,17.75,38.0,29.6
+5096049,Brookdale,NJ,Essex County,40.83371,-74.18292,17.78,38.1,29.6
+5117651,Fort Clinton,NY,Rockland County,41.31871,-73.98792,17.80,38.1,29.7
+5097459,East Rutherford,NJ,Bergen County,40.83399,-74.09709,17.81,38.2,29.7
+5110271,Bronxville Heights,NY,Westchester County,40.96621,-73.84291,17.84,38.2,29.7
+5120759,Highland Mills,NY,Orange County,41.34704,-74.12626,17.83,38.2,29.7
+7189148,Highland Lake Estates,NY,Orange County,41.34778,-74.13972,17.86,38.3,29.8
+5100716,Lyonsville,NJ,Morris County,40.95676,-74.43960,17.93,38.4,29.9
+5101376,Moonachie,NJ,Bergen County,40.84121,-74.04514,17.90,38.4,29.8
+7189149,Woodbury Meadows,NY,Orange County,41.34889,-74.14972,17.94,38.4,29.9
+5097209,Delawanna,NJ,Passaic County,40.82899,-74.14098,17.99,38.5,30.0
+5099055,Highland Lakes,NJ,Sussex County,41.17732,-74.46877,17.97,38.5,30.0
+5133917,Riverdale,NY,Bronx County,40.90056,-73.90639,17.98,38.5,30.0
+7199986,Vanguard Mobile Home Park,NJ,Bergen County,40.83667,-74.06333,17.95,38.5,29.9
+5138534,Smiths Clove,NY,Orange County,41.34620,-74.20070,17.99,38.6,30.0
+7199978,Lakeside Mobile Home Park,NY,Orange County,41.34944,-74.12111,18.01,38.6,30.0
+7248732,Gramatan Hills,NY,Westchester County,40.94222,-73.85806,18.03,38.6,30.1
+5102097,Oak Ridge,NJ,Passaic County,41.04621,-74.48599,18.07,38.7,30.1
+5118146,Furnace Woods,NY,Westchester County,41.26482,-73.88597,18.08,38.7,30.1
+7189152,Rock Terrace Mobile Home Park,NY,Orange County,41.32750,-74.00167,18.04,38.7,30.1
+5098622,Green Pond,NJ,Morris County,41.01732,-74.47766,18.09,38.8,30.2
+5100527,Linwood,NJ,Bergen County,40.86316,-73.96764,18.13,38.8,30.2
+5130831,Peekskill,NY,Westchester County,41.29009,-73.92042,18.09,38.8,30.2
+7249451,Knollwood Manor,NY,Westchester County,41.06889,-73.79694,18.12,38.8,30.2
+7251323,Yellowstone Park,NY,Westchester County,41.04444,-73.80167,18.09,38.8,30.2
+7307345,Dodgewood,NY,Bronx County,40.89361,-73.91333,18.09,38.8,30.2
+5113342,Colonial Heights,NY,Westchester County,40.95982,-73.84125,18.13,38.9,30.2
+5119405,Greenville,NY,Westchester County,40.99315,-73.81986,18.14,38.9,30.2
+5120284,Hawthorne,NY,Westchester County,41.10732,-73.79597,18.15,38.9,30.3
+5096988,Coytesville,NJ,Bergen County,40.86427,-73.96208,18.21,39.0,30.4
+5098211,Franklin,NJ,Essex County,40.85149,-74.29459,18.22,39.0,30.4
+5097157,DeKays,NJ,Sussex County,41.23037,-74.44043,18.25,39.1,30.4
+5103580,Rutherford,NJ,Bergen County,40.82649,-74.10681,18.26,39.1,30.4
+5127787,Mount Pleasant,NY,Westchester County,41.09621,-73.79347,18.25,39.1,30.4
+5115521,Dunwoodie Heights,NY,Westchester County,40.92538,-73.86791,18.31,39.2,30.5
+5127247,Mohegan Heights,NY,Westchester County,40.95315,-73.84291,18.29,39.2,30.5
+5131755,Pleasantside,NY,Westchester County,41.27759,-73.89597,18.31,39.2,30.5
+7244137,Cotswold,NY,Westchester County,40.98917,-73.81889,18.29,39.2,30.5
+5102369,Palisades Park,NJ,Bergen County,40.84816,-73.99764,18.32,39.3,30.5
+5115518,Dunwoodie,NY,Westchester County,40.92843,-73.86375,18.35,39.3,30.6
+5116820,Fairview,NY,Westchester County,41.04343,-73.79736,18.32,39.3,30.5
+6332682,Fieldston,NY,Bronx County,40.89444,-73.90333,18.40,39.4,30.7
+7188896,Points of View,NY,Orange County,41.26222,-74.41361,18.43,39.5,30.7
+7259118,Verona,NJ,Essex County,40.83300,-74.24338,18.46,39.5,30.8
+7259155,West Caldwell,NJ,Essex County,40.84852,-74.29695,18.46,39.5,30.8
+5097136,Davenport,NJ,Morris County,41.00426,-74.48016,18.49,39.6,30.8
+5102076,Nutley,NJ,Essex County,40.82232,-74.15987,18.47,39.6,30.8
+5108573,Beech Hill,NY,Westchester County,40.98649,-73.81652,18.48,39.6,30.8
+5130320,Oxford,NY,Orange County,41.35093,-74.21598,18.46,39.6,30.8
+7248482,Beverly Crest,NY,Westchester County,40.95500,-73.83722,18.48,39.6,30.8
+5098620,Green Lake,NJ,Morris County,41.00093,-74.47960,18.53,39.7,30.9
+5101334,Montclair,NJ,Essex County,40.82593,-74.20903,18.51,39.7,30.9
+5101443,Morsemere,NJ,Bergen County,40.84288,-74.00458,18.51,39.7,30.9
+5124102,Lawrence Park,NY,Westchester County,40.94038,-73.84847,18.52,39.7,30.9
+5131757,Pleasantville,NY,Westchester County,41.13287,-73.79263,18.53,39.7,30.9
+5096133,Caldwell,NJ,Essex County,40.83982,-74.27654,18.58,39.8,31.0
+5111930,Cedar Knolls,NY,Westchester County,40.94815,-73.84041,18.58,39.8,31.0
+5119661,Gunther Park,NY,Westchester County,40.93454,-73.85263,18.57,39.8,30.9
+7258296,Montclair,NJ,Essex County,40.82553,-74.21109,18.56,39.8,30.9
+5100865,Marcella,NJ,Morris County,40.98704,-74.47432,18.62,39.9,31.0
+5105809,Verona,NJ,Essex County,40.82982,-74.24015,18.62,39.9,31.0
+5117685,Fort Montgomery,NY,Orange County,41.33148,-73.98681,18.62,39.9,31.0
+5139356,Spuyten Duyvil,NY,Bronx County,40.88121,-73.91736,18.61,39.9,31.0
+5120141,Hartsdale,NY,Westchester County,41.01899,-73.79819,18.65,40.0,31.1
+5124443,Lincoln,NY,Westchester County,40.90871,-73.87736,18.67,40.0,31.1
+5127880,Mountain House,NY,Orange County,41.35843,-74.17459,18.66,40.0,31.1
+7258398,Nutley,NJ,Essex County,40.81924,-74.15719,18.67,40.0,31.1
+5111892,Cecil Park,NY,Westchester County,40.97510,-73.81847,18.70,40.1,31.2
+5124155,Lebanon,NY,Orange County,41.36009,-74.15820,18.72,40.1,31.2
+7248577,Finktown,NY,Westchester County,41.29222,-73.90556,18.71,40.1,31.2
+5102892,Boonton Township,NJ,Morris County,40.92149,-74.42682,18.77,40.2,31.3
+5106350,Westville,NJ,Essex County,40.84454,-74.29959,18.76,40.2,31.3
+7249504,Moorelands,NY,Westchester County,40.93889,-73.84472,18.74,40.2,31.2
+5098135,Fort Lee,NJ,Bergen County,40.85093,-73.97014,18.80,40.3,31.3
+5107225,Annsville,NY,Westchester County,41.30759,-73.92792,18.80,40.3,31.3
+5114103,Crestwood Gardens,NY,Westchester County,40.96815,-73.82041,18.82,40.3,31.4
+5095826,Boonton,NJ,Morris County,40.90260,-74.40710,18.84,40.4,31.4
+5102685,Pine Brook,NJ,Morris County,40.86038,-74.34043,18.85,40.4,31.4
+7248573,Empire Park,NY,Westchester County,40.92111,-73.85861,18.87,40.4,31.5
+5100155,Lake Hiawatha,NJ,Morris County,40.88260,-74.38154,18.91,40.5,31.5
+5114102,Crestwood,NY,Westchester County,40.96010,-73.82430,18.90,40.5,31.5
+5095337,Avondale,NJ,Essex County,40.81482,-74.15014,18.97,40.6,31.6
+5116221,Edenville,NY,Orange County,41.27593,-74.41099,18.96,40.6,31.6
+5103254,Ridgefield,NJ,Bergen County,40.83427,-74.00875,18.98,40.7,31.6
+5121635,Huntersville (historical),NY,Westchester County,41.23759,-73.83680,18.97,40.7,31.6
+5105604,Undercliff Junction,NJ,Bergen County,40.82871,-74.02403,19.06,40.8,31.8
+5101108,Meriden,NJ,Morris County,40.94732,-74.45765,19.08,40.9,31.8
+5141528,Tuckahoe,NY,Westchester County,40.95038,-73.82736,19.09,40.9,31.8
+5122280,Inwood,NY,New York County,40.86566,-73.92680,19.15,41.0,31.9
+5123443,Kings Bridge,NY,Bronx County,40.87871,-73.90514,19.15,41.0,31.9
+5140895,Thornwood,NY,Westchester County,41.12343,-73.77902,19.14,41.0,31.9
+5144948,Woodbury,NY,Orange County,41.36454,-74.10598,19.12,41.0,31.9
+7249499,Lincoln Heights,NY,Westchester County,40.92556,-73.84833,19.11,41.0,31.9
+5100706,Lyndhurst,NJ,Bergen County,40.81204,-74.12431,19.18,41.1,32.0
+5105803,Vernon,NJ,Sussex County,41.19843,-74.48321,19.20,41.1,32.0
+7189119,Worley Heights,NY,Orange County,41.36528,-74.18222,19.17,41.1,32.0
+5103404,Rockaway Valley,NJ,Morris County,40.92815,-74.44432,19.22,41.2,32.0
+5142090,Valhalla,NY,Westchester County,41.07482,-73.77513,19.23,41.2,32.0
+7248532,Battle Hill,NY,Westchester County,41.02972,-73.78333,19.23,41.2,32.0
+7248540,Dixie,NY,Westchester County,41.25750,-73.84944,19.22,41.2,32.0
+5117821,Fox Meadow,NY,Westchester County,41.00176,-73.79263,19.27,41.3,32.1
+5125784,Manitou,NY,Putnam County,41.33315,-73.96375,19.27,41.3,32.1
+5110269,Bronxville,NY,Westchester County,40.93815,-73.83208,19.32,41.4,32.2
+5110671,Bull Mine,NY,Orange County,41.36620,-74.19570,19.32,41.4,32.2
+8436467,Fort George,NY,New York County,40.85900,-73.93316,19.34,41.4,32.2
+11811570,Cortlandt Manor,NY,Westchester County,41.28000,-73.87164,19.34,41.4,32.2
+5127092,Millwood,NY,Westchester County,41.19232,-73.79736,19.38,41.5,32.3
+5137952,Sherman Park,NY,Westchester County,41.12676,-73.77513,19.37,41.5,32.3
+5141103,Toddville,NY,Westchester County,41.29371,-73.88847,19.38,41.5,32.3
+7248737,Greenacres,NY,Westchester County,41.01139,-73.78694,19.36,41.5,32.3
+7249503,McLean Heights,NY,Westchester County,40.90472,-73.86417,19.37,41.5,32.3
+5105045,Stockholm,NJ,Sussex County,41.08954,-74.51710,19.44,41.7,32.4
+6332549,Dyckman Houses,NY,New York County,40.86139,-73.92278,19.52,41.8,32.5
+7189153,Hudson View Terrace Mobile Home Park,NY,Orange County,41.34111,-73.97472,19.49,41.8,32.5
+5143436,Waverly,NY,Westchester County,40.95593,-73.81319,19.54,41.9,32.6
+5145005,Woodlawn,NY,Bronx County,40.89816,-73.86736,19.55,41.9,32.6
+5100045,Kingsland,NJ,Bergen County,40.80649,-74.11098,19.62,42.0,32.7
+5115802,East Chester,NY,Orange County,41.35454,-74.27709,19.59,42.0,32.7
+5128194,Murray Hill,NY,Westchester County,40.99899,-73.78735,19.60,42.0,32.7
+5136433,Scarsdale,NY,Westchester County,41.00510,-73.78458,19.60,42.0,32.7
+5095779,Bloomfield,NJ,Essex County,40.80677,-74.18542,19.64,42.1,32.7
+5117399,Fleetwood,NY,Westchester County,40.92510,-73.83597,19.66,42.1,32.8
+5123444,Kings Bridge Heights,NY,Bronx County,40.87232,-73.90069,19.64,42.1,32.7
+7189020,Hempstead Acres,NY,Orange County,41.32917,-74.34750,19.67,42.1,32.8
+5097718,Essex Fells,NJ,Essex County,40.82454,-74.28459,19.71,42.2,32.9
+5116118,Eastchester,NY,Westchester County,40.95833,-73.80861,19.68,42.2,32.8
+5136439,Scarsdale Park,NY,Westchester County,40.98343,-73.79319,19.68,42.2,32.8
+5143936,West Mount Vernon,NY,Westchester County,40.91232,-73.84791,19.69,42.2,32.8
+7123765,South Blooming Grove,NY,Orange County,41.37337,-74.17843,19.71,42.2,32.8
+5119457,Greycourt,NY,Orange County,41.36204,-74.25543,19.72,42.3,32.9
+5129260,North White Plains,NY,Westchester County,41.05510,-73.76680,19.78,42.4,33.0
+5143307,Washington Heights,NY,New York County,40.85010,-73.93541,19.78,42.4,33.0
+6332637,Fordham Hill,NY,Bronx County,40.86472,-73.90806,19.80,42.4,33.0
+7248739,Green Farms,NY,Westchester County,41.01139,-73.77806,19.80,42.4,33.0
+7189021,Cedarcrest,NY,Orange County,41.32583,-74.35944,19.82,42.5,33.0
+5098430,Glen Ridge,NJ,Essex County,40.80538,-74.20376,19.87,42.6,33.1
+5098556,Grantwood,NJ,Bergen County,40.82677,-73.98708,19.90,42.6,33.2
+5107407,Arthur Manor,NY,Westchester County,40.97676,-73.79291,19.87,42.6,33.1
+7199981,Westpoint Mobile Home Park,NY,Orange County,41.34639,-73.97083,19.91,42.7,33.2
+5099177,Holland,NJ,Morris County,41.06649,-74.52627,19.98,42.8,33.3
+5140211,Sunny Brae,NY,Westchester County,40.93093,-73.82374,19.95,42.8,33.3
+5142151,Van Cortlandtville,NY,Westchester County,41.31482,-73.90375,19.96,42.8,33.3
+7315300,Vernon Center,NJ,Sussex County,41.18879,-74.50405,19.97,42.8,33.3
+5112470,Chester,NY,Orange County,41.36259,-74.27126,20.01,42.9,33.4
+5141963,University Heights,NY,Bronx County,40.86010,-73.90930,20.01,42.9,33.4
+5117451,Florida,NY,Orange County,41.33176,-74.35682,20.08,43.0,33.5
+5141151,Tompkins Corners,NY,Westchester County,41.19121,-73.78263,20.07,43.0,33.4
+5097575,Edgewater,NJ,Bergen County,40.82704,-73.97569,20.13,43.1,33.6
+5127835,Mount Vernon,NY,Westchester County,40.91260,-73.83708,20.12,43.1,33.5
+5103497,Roseland,NJ,Essex County,40.82066,-74.29376,20.14,43.2,33.6
+5116515,Elmsmere,NY,Westchester County,40.92843,-73.82069,20.18,43.2,33.6
+5143056,Wakefield,NY,Bronx County,40.89788,-73.85236,20.15,43.2,33.6
+5096686,Cliffside Park,NJ,Bergen County,40.82149,-73.98764,20.22,43.3,33.7
+5101585,Mountain Lakes,NJ,Morris County,40.89482,-74.43293,20.20,43.3,33.7
+5102764,Pleasantdale,NJ,Essex County,40.81038,-74.26042,20.21,43.3,33.7
+5118205,Gallows Hill,NY,Westchester County,41.32148,-73.90792,20.19,43.3,33.7
+5134252,Roe Park,NY,Westchester County,41.30648,-73.88347,20.21,43.3,33.7
+5136437,Scarsdale Downs,NY,Westchester County,40.98399,-73.78235,20.19,43.3,33.7
+5144336,White Plains,NY,Westchester County,41.03399,-73.76291,20.21,43.3,33.7
+5104359,Sand Hills,NJ,Sussex County,41.19204,-74.50877,20.27,43.4,33.8
+5108546,Bedford Park,NY,Bronx County,40.87010,-73.88569,20.26,43.4,33.8
+5127536,Morris Heights,NY,Bronx County,40.84982,-73.91986,20.26,43.4,33.8
+5112259,Chappaqua,NY,Westchester County,41.15954,-73.76485,20.31,43.5,33.9
+5112474,Chester Hill Park,NY,Westchester County,40.92343,-73.82236,20.30,43.5,33.8
+7258899,Lyndhurst,NJ,Bergen County,40.79659,-74.11018,20.30,43.5,33.8
+5095346,Babbitt,NJ,Hudson County,40.80982,-74.01986,20.36,43.6,33.9
+5107134,Amity,NY,Orange County,41.26815,-74.45488,20.36,43.6,33.9
+7189033,Valley View At Chester,NY,Orange County,41.36833,-74.26944,20.35,43.6,33.9
+7257997,Belleville,NJ,Essex County,40.79493,-74.16188,20.36,43.6,33.9
+5117549,Fordham,NY,Bronx County,40.85927,-73.89847,20.41,43.7,34.0
+5144686,Wilmot Woods,NY,Westchester County,40.98010,-73.78041,20.39,43.7,34.0
+6332691,Sedgwick Houses,NY,Bronx County,40.84639,-73.92250,20.37,43.7,34.0
+7189032,Renee Gardens,NY,Orange County,41.37028,-74.26278,20.37,43.7,34.0
+5095549,Belleville,NJ,Essex County,40.79371,-74.15014,20.43,43.8,34.0
+5125932,Maplewood,NY,Westchester County,40.96343,-73.78874,20.45,43.8,34.1
+5133243,Quarry Heights,NY,Westchester County,41.06926,-73.75097,20.51,43.9,34.2
+5133403,Randelville,NY,Orange County,41.34287,-74.34849,20.50,43.9,34.2
+5103567,Russia,NJ,Morris County,41.04065,-74.53266,20.53,44.0,34.2
+5142328,Victory Park,NY,Westchester County,40.95260,-73.79402,20.53,44.0,34.2
+5097801,Fairview,NJ,Bergen County,40.81260,-73.99903,20.56,44.1,34.3
+5102599,Petersburg,NJ,Morris County,41.00815,-74.52405,20.59,44.1,34.3
+5105867,Vernon Valley,NJ,Sussex County,41.23676,-74.48710,20.56,44.1,34.3
+5120368,Heathcote,NY,Westchester County,40.98454,-73.77458,20.56,44.1,34.3
+5131306,Pinckney Heights,NY,Westchester County,40.91954,-73.81986,20.56,44.1,34.3
+5144567,Williams Bridge,NY,Bronx County,40.87732,-73.86625,20.59,44.1,34.3
+7255437,Carmansville (historical),NY,New York County,40.83000,-73.94944,20.59,44.1,34.3
+5100246,Lake Telemark,NJ,Morris County,40.95677,-74.49793,20.61,44.2,34.3
+5114128,Crompond,NY,Westchester County,41.28800,-73.84800,20.62,44.2,34.4
+5133224,Quaker Ridge,NY,Westchester County,40.97093,-73.78013,20.64,44.2,34.4
+5144281,White Birches,NY,Westchester County,40.96788,-73.78263,20.61,44.2,34.4
+5106298,West Orange,NJ,Essex County,40.79871,-74.23904,20.68,44.3,34.5
+5109741,Bonnie Crest,NY,Westchester County,40.95982,-73.78597,20.69,44.3,34.5
+5123544,Kitchawan,NY,Westchester County,41.21898,-73.78597,20.66,44.3,34.4
+5127890,Mountain Lodge Park,NY,Orange County,41.38843,-74.14181,20.67,44.3,34.4
+5145142,Wykagyl,NY,Westchester County,40.94149,-73.79902,20.67,44.3,34.5
+6332642,Gun Hill Houses,NY,Bronx County,40.87583,-73.86583,20.68,44.3,34.5
+5133853,Ridgeway,NY,Westchester County,41.00288,-73.76291,20.73,44.4,34.5
+5141342,Tremont,NY,Bronx County,40.84954,-73.90569,20.71,44.4,34.5
+6332547,Colonial Park Houses,NY,New York County,40.83361,-73.93639,20.72,44.4,34.5
+6332685,Highbridge Houses,NY,Bronx County,40.83722,-73.92917,20.71,44.4,34.5
+5099012,Hibernia,NJ,Morris County,40.94399,-74.49266,20.77,44.5,34.6
+5096755,Cobbs Corner,NJ,Morris County,40.87065,-74.41876,20.83,44.6,34.7
+5099364,Hudson Heights,NJ,Hudson County,40.80705,-74.00375,20.83,44.6,34.7
+5101873,North Arlington,NJ,Bergen County,40.78843,-74.13320,20.80,44.6,34.7
+5120367,Heath Ridge,NY,Westchester County,40.97760,-73.77319,20.80,44.6,34.7
+5120675,High Bridge,NY,Bronx County,40.83677,-73.92680,20.80,44.6,34.7
+5124910,Little York,NY,Orange County,41.28621,-74.44710,20.83,44.6,34.7
+5098807,Hanover Neck,NJ,Morris County,40.83177,-74.35293,20.87,44.7,34.8
+5101879,North Bergen,NJ,Hudson County,40.80427,-74.01208,20.86,44.7,34.8
+5105561,Troy Hills,NJ,Morris County,40.85288,-74.39210,20.85,44.7,34.7
+6332553,Polo Grounds Houses,NY,New York County,40.83083,-73.93806,20.84,44.7,34.7
+5116104,East White Plains,NY,Westchester County,41.03899,-73.74763,20.93,44.8,34.9
+6332424,Hamilton Heights,NY,New York County,40.82444,-73.95000,20.91,44.8,34.8
+6332666,Parkside Houses,NY,Bronx County,40.86889,-73.86861,20.93,44.8,34.9
+7250947,Sugar Hill,NY,New York County,40.82750,-73.94333,20.90,44.8,34.8
+5101250,Milton,NJ,Morris County,41.02149,-74.53571,20.95,44.9,34.9
+5106596,Woodstock,NJ,Morris County,40.99538,-74.52599,20.95,44.9,34.9
+5109091,Big Island,NY,Orange County,41.32065,-74.40432,20.95,44.9,34.9
+6332661,Edenwald Houses,NY,Bronx County,40.88500,-73.84639,20.97,44.9,35.0
+5095475,Beach Glen,NJ,Morris County,40.92982,-74.48627,20.98,45.0,35.0
+5137573,Secor Gardens,NY,Westchester County,40.99454,-73.76097,21.00,45.0,35.0
+6332681,Belmont,NY,Bronx County,40.85528,-73.88639,21.02,45.0,35.0
+5131504,Pinebrook,NY,Westchester County,40.96288,-73.77624,21.06,45.1,35.1
+5142273,Vernon Park,NY,Westchester County,40.90982,-73.81819,21.03,45.1,35.0
+5095501,Beaufort,NJ,Essex County,40.81788,-74.32959,21.11,45.2,35.2
+5113976,Craigville,NY,Orange County,41.38593,-74.23876,21.08,45.2,35.1
+5112481,Chester Heights,NY,Westchester County,40.92565,-73.80152,21.13,45.3,35.2
+6332552,Harlem River Houses,NY,New York County,40.82639,-73.93694,21.13,45.3,35.2
+6332645,Baychester Houses,NY,Bronx County,40.88361,-73.84389,21.13,45.3,35.2
+5098454,Glenwood,NJ,Sussex County,41.25121,-74.48960,21.18,45.4,35.3
+5104504,Secaucus,NJ,Hudson County,40.78955,-74.05653,21.21,45.4,35.3
+5129158,North Pelham,NY,Westchester County,40.91899,-73.80597,21.18,45.4,35.3
+8087161,Greens At Cherry Lawn,NY,Westchester County,40.96139,-73.77444,21.18,45.4,35.3
+6332423,Manhattanville,NY,New York County,40.81694,-73.95583,21.22,45.5,35.4
+6332683,Eastchester Heights,NY,Bronx County,40.87722,-73.84917,21.23,45.5,35.4
+5103552,Rudeville,NJ,Sussex County,41.14954,-74.54460,21.27,45.6,35.5
+5128686,Newport,NY,Orange County,41.27593,-74.46932,21.28,45.6,35.5
+5130602,Parkside,NY,Westchester County,40.89677,-73.82513,21.29,45.6,35.5
+5145144,Wykagyl Park,NY,Westchester County,40.94177,-73.78541,21.28,45.6,35.5
+6332551,Hamilton Houses,NY,New York County,40.82111,-73.94278,21.29,45.6,35.5
+5099313,Hopewell,NJ,Sussex County,41.04926,-74.54960,21.32,45.7,35.5
+5131505,Pinebrook Heights,NY,Westchester County,40.95315,-73.77680,21.32,45.7,35.5
+5095509,Beaver Lake,NJ,Sussex County,41.10760,-74.55349,21.37,45.8,35.6
+5113574,Continental Village,NY,Putnam County,41.34009,-73.90375,21.35,45.8,35.6
+6332550,Esplanade Gardens,NY,New York County,40.82278,-73.93639,21.36,45.8,35.6
+5098191,Fox Hill,NJ,Morris County,40.87760,-74.44404,21.43,45.9,35.7
+5116083,East Tremont,NY,Bronx County,40.84538,-73.89097,21.40,45.9,35.7
+5120752,Highland Falls,NY,Orange County,41.36926,-73.96625,21.43,45.9,35.7
+5130131,Otter Kill,NY,Orange County,41.37787,-74.29460,21.42,45.9,35.7
+6332602,Borgia Butler Houses,NY,Bronx County,40.83583,-73.90694,21.43,45.9,35.7
+5100581,Llewellyn Park,NJ,Essex County,40.78760,-74.24126,21.46,46.0,35.8
+5130854,Pelham,NY,Westchester County,40.90982,-73.80791,21.46,46.0,35.8
+6332641,Eastchester Houses,NY,Bronx County,40.87028,-73.85250,21.44,46.0,35.7
+5113337,Colonial Acres,NY,Westchester County,40.97538,-73.75985,21.50,46.1,35.8
+6332422,Morningside Heights,NY,New York County,40.81000,-73.96250,21.49,46.1,35.8
+5095249,Arlington,NJ,Hudson County,40.77760,-74.13820,21.54,46.2,35.9
+5100976,McAfee,NJ,Sussex County,41.17843,-74.54044,21.54,46.2,35.9
+5281218,Huguenot Park,NY,Westchester County,40.92288,-73.79430,21.55,46.2,35.9
+6332603,Daniel Webster Houses,NY,Bronx County,40.83278,-73.90861,21.56,46.2,35.9
+6332684,Gouverneur Morris Houses,NY,Bronx County,40.83417,-73.90528,21.58,46.2,36.0
+7247778,Forest Heights,NY,Westchester County,40.93417,-73.78528,21.55,46.2,35.9
+6332427,Lionel Hampton Houses,NY,New York County,40.81389,-73.94806,21.60,46.3,36.0
+6332668,Pelham Parkway Houses,NY,Bronx County,40.86194,-73.86000,21.59,46.3,36.0
+5108184,Bayberry Park,NY,Westchester County,40.94677,-73.77402,21.65,46.4,36.1
+5114212,Croton Heights,NY,Westchester County,41.24676,-73.78347,21.67,46.4,36.1
+5116119,Eastchester,NY,Bronx County,40.88601,-73.82804,21.65,46.4,36.1
+5125778,Manhattan Park,NY,Westchester County,41.23815,-73.77736,21.66,46.4,36.1
+5127250,Mohegan Lake,NY,Westchester County,41.31843,-73.85902,21.67,46.4,36.1
+5100136,Lake Arrowhead,NJ,Morris County,40.89454,-74.47043,21.71,46.5,36.2
+5108599,Beechmont,NY,Westchester County,40.93093,-73.78430,21.70,46.5,36.2
+6332548,Delano Village,NY,New York County,40.81667,-73.93722,21.70,46.5,36.2
+5102427,Parsippany,NJ,Morris County,40.85788,-74.42599,21.73,46.6,36.2
+5110268,Bronxdale,NY,Bronx County,40.85524,-73.86529,21.74,46.6,36.2
+5119182,Graymoor,NY,Putnam County,41.35454,-73.91930,21.73,46.6,36.2
+6332686,Concourse Village,NY,Bronx County,40.82361,-73.92111,21.73,46.6,36.2
+5098698,Guttenberg,NJ,Hudson County,40.79205,-74.00375,21.80,46.7,36.3
+5118666,Glenclyffe,NY,Putnam County,41.36815,-73.94847,21.78,46.7,36.3
+5123860,Lake Peekskill,NY,Putnam County,41.33482,-73.88097,21.78,46.7,36.3
+5127915,Mountainville,NY,Orange County,41.40093,-74.07848,21.80,46.7,36.3
+6332426,Riverbend Houses,NY,New York County,40.81583,-73.93500,21.81,46.7,36.4
+7249081,Oregon,NY,Westchester County,41.33111,-73.87417,21.81,46.7,36.3
+5101734,New Durham,NJ,Hudson County,40.78482,-74.03292,21.82,46.8,36.4
+5117584,Forest Knolls,NY,Westchester County,40.93871,-73.77569,21.83,46.8,36.4
+5127550,Morrisania,NY,Bronx County,40.82927,-73.90653,21.82,46.8,36.4
+5128171,Murdock Woods,NY,Westchester County,40.96315,-73.75958,21.84,46.8,36.4
+5131405,Pine Island,NY,Orange County,41.29787,-74.45932,21.84,46.8,36.4
+5097421,East Hanover,NJ,Morris County,40.82010,-74.36487,21.89,46.9,36.5
+5106292,West New York,NJ,Hudson County,40.78788,-74.01431,21.90,46.9,36.5
+6332688,Jackson Houses,NY,Bronx County,40.82250,-73.91833,21.87,46.9,36.4
+7248741,Halcyon Park,NY,Westchester County,40.92417,-73.78556,21.89,46.9,36.5
+10172908,Theatre District,NY,Bronx County,40.83398,-73.89486,21.91,46.9,36.5
+5112293,Charlotte Gardens,NY,Bronx County,40.83482,-73.89236,21.94,47.0,36.6
+5126553,Melrose Houses,NY,Bronx County,40.82093,-73.91875,21.95,47.0,36.6
+5131320,Pine Brook,NY,Westchester County,40.92454,-73.78458,21.92,47.0,36.5
+5134397,Rosedale,NY,Westchester County,40.99343,-73.74291,21.92,47.0,36.5
+6332690,Lambert Houses,NY,Bronx County,40.84278,-73.87889,21.94,47.0,36.6
+6615318,Upper Manhattan,NY,,40.80881,-73.94777,21.91,47.0,36.5
+7188732,Tappan Hill,NY,Orange County,41.40500,-74.18889,21.94,47.0,36.6
+5110266,The Bronx,NY,Bronx County,40.84985,-73.86641,21.98,47.1,36.6
+5126550,Melrose,NY,Bronx County,40.82455,-73.91041,21.98,47.1,36.6
+5138615,Snufftown,NY,Orange County,41.32315,-74.43016,21.97,47.1,36.6
+5108602,Beechmont Woods,NY,Westchester County,40.93454,-73.77402,22.05,47.2,36.7
+5116932,Farmingdale,NY,Orange County,41.40037,-74.23626,22.02,47.2,36.7
+5120034,Harlem,NY,New York County,40.80788,-73.94542,22.03,47.2,36.7
+5134084,Rochelle Heights,NY,Westchester County,40.92565,-73.78152,22.01,47.2,36.7
+7250810,Le Petit Senegal,NY,New York County,40.80444,-73.95528,22.00,47.2,36.7
+5097239,Denville,NJ,Morris County,40.89232,-74.47738,22.09,47.3,36.8
+5097616,Elm Park Village,NJ,Essex County,40.77455,-74.21848,22.09,47.3,36.8
+5108186,Baychester,NY,Bronx County,40.86928,-73.83645,22.09,47.3,36.8
+5115542,Durlandville,NY,Orange County,41.35065,-74.38821,22.08,47.3,36.8
+5130862,Pelham Manor,NY,Westchester County,40.89538,-73.80708,22.09,47.3,36.8
+5133176,Putnam Valley,NY,Putnam County,41.33593,-73.87403,22.07,47.3,36.8
+5099399,Hutton Park,NJ,Essex County,40.77927,-74.25042,22.13,47.4,36.9
+5123823,Lake Mohegan,NY,Westchester County,41.31787,-73.84625,22.11,47.4,36.8
+5131688,Plaza De Los Angeles,NY,Bronx County,40.82038,-73.91347,22.13,47.4,36.9
+5134085,Rochelle Park,NY,Westchester County,40.91788,-73.78569,22.11,47.4,36.9
+5143795,West Farms,NY,Bronx County,40.83982,-73.87764,22.14,47.4,36.9
+5097530,Edison,NJ,Sussex County,41.06399,-74.56766,22.15,47.5,36.9
+5099967,Kearny,NJ,Hudson County,40.76843,-74.14542,22.17,47.5,37.0
+5100572,Livingston,NJ,Essex County,40.79593,-74.31487,22.15,47.5,36.9
+5117142,Finnegans Corners,NY,Orange County,41.36621,-74.35988,22.18,47.5,37.0
+5124297,Lewis S Davidson Senior Houses,NY,Bronx County,40.82732,-73.89903,22.15,47.5,36.9
+5142182,Van Nest,NY,Bronx County,40.84843,-73.86375,22.15,47.5,36.9
+6332659,Co-Op City,NY,Bronx County,40.87389,-73.82944,22.14,47.5,36.9
+6332687,Forest Houses,NY,Bronx County,40.82500,-73.90361,22.15,47.5,36.9
+5100206,Lake Parsippany,NJ,Morris County,40.85010,-74.42876,22.23,47.6,37.0
+5130702,Patterson Houses,NY,Bronx County,40.81399,-73.92347,22.23,47.6,37.0
+7177511,Mount Morris Park Historic District,NY,New York County,40.80472,-73.94667,22.19,47.6,37.0
+8087162,Sarosca Farm Estates,NY,Westchester County,41.04500,-73.72167,22.20,47.6,37.0
+5109559,Blooming Grove,NY,Orange County,41.40926,-74.19515,22.27,47.7,37.1
+5117643,Forsonville,NY,Putnam County,41.36815,-73.92958,22.25,47.7,37.1
+8094320,Elmcroft Estates,NY,Westchester County,40.96444,-73.74972,22.28,47.7,37.1
+5105634,Union City,NJ,Hudson County,40.77955,-74.02375,22.30,47.8,37.2
+5105717,Upper Longwood,NJ,Morris County,40.97732,-74.54544,22.32,47.8,37.2
+5106379,White Meadow Lake,NJ,Morris County,40.92371,-74.51071,22.29,47.8,37.2
+5127542,Morris Park,NY,Bronx County,40.85232,-73.85347,22.30,47.8,37.2
+6332689,William McKinley Houses,NY,Bronx County,40.82194,-73.90417,22.31,47.8,37.2
+5098816,Hardistonville,NJ,Sussex County,41.13899,-74.56933,22.42,48.0,37.4
+6332638,Bronx River Houses,NY,Bronx County,40.83500,-73.87694,22.42,48.0,37.4
+5095179,Ampere,NJ,Essex County,40.76677,-74.19487,22.44,48.1,37.4
+6332419,Manhattan Valley,NY,New York County,40.79389,-73.96500,22.44,48.1,37.4
+5097441,East Orange,NJ,Essex County,40.76732,-74.20487,22.47,48.2,37.5
+5102213,Orange,NJ,Essex County,40.77066,-74.23265,22.50,48.2,37.5
+5128549,New Rochelle,NY,Westchester County,40.91149,-73.78235,22.50,48.2,37.5
+5107346,Armonk,NY,Westchester County,41.12648,-73.71402,22.52,48.3,37.5
+5122720,John Adams Houses,NY,Bronx County,40.81649,-73.90625,22.56,48.3,37.6
+5127670,Mott Haven,NY,Bronx County,40.80899,-73.92291,22.54,48.3,37.6
+5135584,Saint Mary's Park Houses,NY,Bronx County,40.81482,-73.90958,22.56,48.3,37.6
+5145252,Yorktown,NY,Westchester County,41.29565,-73.80819,22.53,48.3,37.6
+5133135,Purchase,NY,Westchester County,41.04093,-73.71457,22.61,48.4,37.7
+5140189,Sun Haven,NY,Westchester County,40.92399,-73.77013,22.58,48.4,37.6
+11523616,Longwood,NY,Bronx County,40.81722,-73.90344,22.60,48.4,37.7
+5131686,Plaza Borinquen,NY,Bronx County,40.80843,-73.92097,22.62,48.5,37.7
+4833054,Middletown,NJ,Morris County,40.91593,-74.51349,22.70,48.6,37.8
+5101389,Morehousetown,NJ,Essex County,40.79677,-74.34098,22.68,48.6,37.8
+5142036,Upper West Side,NY,New York County,40.78705,-73.97542,22.66,48.6,37.8
+5145068,Woodside,NY,Westchester County,40.89843,-73.78986,22.69,48.6,37.8
+7258421,Orange,NJ,Essex County,40.76821,-74.23491,22.69,48.6,37.8
+5103781,Saint Cloud,NJ,Essex County,40.77510,-74.27376,22.74,48.7,37.9
+5121175,Homestead Park,NY,Westchester County,40.91649,-73.77291,22.73,48.7,37.9
+5121427,Howell,NY,Orange County,41.38176,-74.34321,22.71,48.7,37.8
+5099457,Independence Corner,NJ,Sussex County,41.21010,-74.55127,22.78,48.8,38.0
+5130572,Parkchester,NY,Bronx County,40.83899,-73.86041,22.75,48.8,37.9
+6332430,James Weldon Johnson Houses,NY,New York County,40.79694,-73.94278,22.76,48.8,37.9
+6332431,Taino Towers,NY,New York County,40.80083,-73.93361,22.75,48.8,37.9
+5118289,Garrison,NY,Putnam County,41.38398,-73.94569,22.81,48.9,38.0
+5126919,Mill Brook Houses,NY,Bronx County,40.80593,-73.91903,22.82,48.9,38.0
+5134396,Rosedale,NY,Westchester County,40.89093,-73.79347,22.84,48.9,38.1
+5145253,Yorktown Heights,NY,Westchester County,41.27093,-73.77763,22.81,48.9,38.0
+5098214,Franklin,NJ,Sussex County,41.12204,-74.58044,22.84,49.0,38.1
+5098805,Hanover,NJ,Morris County,40.80454,-74.36682,22.86,49.0,38.1
+5116216,Eden,NY,Orange County,41.28871,-74.49433,22.85,49.0,38.1
+5133698,Residence Park,NY,Westchester County,40.90121,-73.78347,22.85,49.0,38.1
+5144486,Wilcox,NY,Orange County,41.30204,-74.48016,22.84,49.0,38.1
+6332428,East Harlem,NY,New York County,40.79472,-73.94250,22.91,49.1,38.2
+5098760,Hamburg,NJ,Sussex County,41.15343,-74.57627,22.94,49.2,38.2
+5106184,Weehawken,NJ,Hudson County,40.76955,-74.02042,23.01,49.3,38.4
+6332163,Harsenville (historical),NY,New York County,40.77972,-73.98056,23.02,49.3,38.4
+7248745,Harbor Heights,NY,Westchester County,40.96556,-73.73361,23.03,49.3,38.4
+5125771,Manhattan,NY,New York County,40.78343,-73.96625,23.08,49.4,38.5
+5143966,West Point,NY,Orange County,41.39148,-73.95597,23.05,49.4,38.4
+7188724,Brookview Acres Mobile Home Park,NY,Orange County,41.42278,-74.15639,23.05,49.4,38.4
+5105229,Tabor,NJ,Morris County,40.87121,-74.47988,23.12,49.5,38.5
+5127744,Mount Kisco,NY,Westchester County,41.20426,-73.72708,23.09,49.5,38.5
+5139463,Stanwood,NY,Westchester County,41.23898,-73.74652,23.11,49.5,38.5
+6332667,Pelham Bay,NY,Bronx County,40.85056,-73.83333,23.12,49.5,38.5
+7184843,Konaande Kongh (historical),NY,New York County,40.78840,-73.95120,23.09,49.5,38.5
+7258880,Livingston,NJ,Essex County,40.78565,-74.32912,23.10,49.5,38.5
+5144045,Westchester Square,NY,Bronx County,40.84056,-73.84613,23.16,49.6,38.6
+6332429,Franklin Houses,NY,New York County,40.79139,-73.94194,23.12,49.6,38.5
+6332672,Soundview Park Homes,NY,Bronx County,40.82056,-73.87833,23.17,49.6,38.6
+5106365,Whippany,NJ,Morris County,40.82454,-74.41710,23.20,49.7,38.7
+5103516,Roseville,NJ,Essex County,40.75510,-74.19070,23.22,49.8,38.7
+5117008,Fenmore Park,NY,Westchester County,40.98676,-73.71930,23.23,49.8,38.7
+6332655,Bronxdale Houses,NY,Bronx County,40.82639,-73.86667,23.22,49.8,38.7
+6332664,Lafayette Morrison Houses,NY,Bronx County,40.82111,-73.87472,23.25,49.8,38.7
+5103396,Rockaway,NJ,Morris County,40.90121,-74.51432,23.29,49.9,38.8
+5124017,Larchmont,NY,Westchester County,40.92788,-73.75180,23.28,49.9,38.8
+6332418,Phipps Houses,NY,New York County,40.77361,-73.98833,23.27,49.9,38.8
+6332635,Seneca Village (historical),NY,New York County,40.78111,-73.96333,23.28,49.9,38.8
+7249449,Kirbyville,NY,Westchester County,41.21028,-73.72611,23.28,49.9,38.8
+5102338,Owens,NJ,Sussex County,41.26371,-74.52794,23.33,50.0,38.9
+5132023,Port Morris,NY,Bronx County,40.80149,-73.90958,23.34,50.0,38.9
+7250946,Carnegie Hill,NY,New York County,40.78333,-73.95472,23.33,50.0,38.9
+5102153,Ogdensburg,NJ,Sussex County,41.08176,-74.59238,23.37,50.1,38.9
+6332639,Rosedale Houses,NY,Bronx County,40.82417,-73.86583,23.37,50.1,38.9
+6332657,Clason Point Gardens Houses,NY,Bronx County,40.82167,-73.86944,23.39,50.1,39.0
+5100784,Malapardis,NJ,Morris County,40.82954,-74.43182,23.41,50.2,39.0
+5121666,Hunts Point,NY,Bronx County,40.81260,-73.88402,23.44,50.2,39.1
+5129021,North Dock,NY,Orange County,41.39759,-73.95569,23.44,50.2,39.1
+5143344,Washingtonville,NY,Orange County,41.42787,-74.16598,23.42,50.2,39.0
+6332662,James Monroe Houses,NY,Bronx County,40.82222,-73.86528,23.49,50.3,39.1
+5096579,Christopher Columbus Homes,NJ,Essex County,40.74955,-74.17459,23.53,50.4,39.2
+5122411,Isle of San Souci,NY,Westchester County,40.90093,-73.76791,23.53,50.4,39.2
+5125738,Mamaroneck,NY,Westchester County,40.94871,-73.73263,23.53,50.4,39.2
+5138871,South Highland,NY,Putnam County,41.38148,-73.91236,23.50,50.4,39.2
+5097438,East Newark,NJ,Hudson County,40.74843,-74.16181,23.57,50.5,39.3
+5100678,Lower Longwood,NJ,Morris County,40.96482,-74.56460,23.56,50.5,39.3
+5104834,South Ogdensburg,NJ,Sussex County,41.07482,-74.59627,23.59,50.5,39.3
+5118920,Goshen,NY,Orange County,41.40204,-74.32432,23.56,50.5,39.3
+5138077,Shrub Oak,NY,Westchester County,41.32759,-73.81958,23.56,50.5,39.3
+6332640,Sack Wern Houses,NY,Bronx County,40.81944,-73.86806,23.55,50.5,39.3
+5136111,Salisbury Mills,NY,Orange County,41.43065,-74.11903,23.62,50.6,39.4
+6332420,Yorkville,NY,New York County,40.77889,-73.95417,23.62,50.6,39.4
+4839695,North Greenwich,CT,Western Connecticut Planning Region,41.09593,-73.68930,23.67,50.7,39.5
+5100773,Mahola,NJ,Sussex County,41.03565,-74.59238,23.66,50.7,39.4
+5101495,Mount Hope,NJ,Morris County,40.92621,-74.54266,23.65,50.7,39.4
+6332421,Stanley Isaacs Houses,NY,New York County,40.78139,-73.94500,23.67,50.7,39.5
+7248493,Brentwood Plaza,NY,Westchester County,40.97139,-73.71778,23.65,50.7,39.4
+5098863,Harrison,NJ,Hudson County,40.74649,-74.15626,23.70,50.8,39.5
+5101962,Northfield,NJ,Essex County,40.77427,-74.32459,23.72,50.8,39.5
+5106027,Wantage,NJ,Sussex County,41.24426,-74.55072,23.72,50.8,39.5
+5141930,Unionport,NY,Bronx County,40.82732,-73.85013,23.72,50.8,39.5
+6332665,Middletown,NY,Bronx County,40.83972,-73.83167,23.72,50.8,39.5
+6332671,Sound View Houses,NY,Bronx County,40.81639,-73.86778,23.73,50.8,39.5
+6615322,Upper East Side,NY,,40.77833,-73.95189,23.71,50.8,39.5
+5100568,Littleton,NJ,Morris County,40.84343,-74.46265,23.78,50.9,39.6
+5101829,Newstead North,NJ,Essex County,40.75955,-74.27237,23.75,50.9,39.6
+5107342,Armawalk,NY,Westchester County,41.28787,-73.77097,23.75,50.9,39.6
+5136174,San Juan Hill,NY,New York County,40.76732,-73.98431,23.75,50.9,39.6
+5120442,Hell's Kitchen,NY,New York County,40.76496,-73.99090,23.79,51.0,39.6
+5114121,Crofts Corners,NY,Putnam County,41.36482,-73.86708,23.86,51.1,39.8
+6332597,Spencer Estates,NY,Bronx County,40.84528,-73.82111,23.83,51.1,39.7
+7258782,Jefferson Valley-Yorktown,NY,Westchester County,41.31797,-73.80066,23.83,51.1,39.7
+5140262,Sunset Ridge,NY,Westchester County,40.97926,-73.70930,23.89,51.2,39.8
+5120095,Harrison,NY,Westchester County,40.96899,-73.71263,23.96,51.3,39.9
+5143758,West Cornwall,NY,Orange County,41.43093,-74.06848,23.93,51.3,39.9
+6332669,Schuylerville,NY,Bronx County,40.83437,-73.83274,23.95,51.3,39.9
+7188466,Downey Farms,NY,Orange County,41.43444,-74.09861,23.96,51.3,39.9
+5107095,Amawalk,NY,Westchester County,41.28843,-73.76624,23.97,51.4,40.0
+5138043,Shore Acres,NY,Westchester County,40.94704,-73.72402,23.99,51.4,40.0
+6332663,Jamie Towers,NY,Bronx County,40.81917,-73.85306,24.05,51.5,40.1
+7184846,Gracie Square,NY,New York County,40.77540,-73.94620,24.02,51.5,40.0
+5106199,Weldon,NJ,Morris County,40.99204,-74.58794,24.10,51.6,40.2
+5112853,Clason Point,NY,Bronx County,40.81363,-73.86179,24.07,51.6,40.1
+5129985,Orienta,NY,Westchester County,40.93732,-73.72846,24.07,51.6,40.1
+7188711,Woodfield,NY,Orange County,41.43722,-74.16444,24.06,51.6,40.1
+5106740,Adams Corners,NY,Putnam County,41.35343,-73.83958,24.15,51.7,40.2
+5099119,Hilltown,NJ,Morris County,40.92121,-74.55071,24.19,51.8,40.3
+6332656,Castle Hill Houses,NY,Bronx County,40.81861,-73.84972,24.19,51.8,40.3
+6332658,Country Club,NY,Bronx County,40.83917,-73.81972,24.18,51.8,40.3
+7249078,North Castle,NY,Westchester County,41.14000,-73.68389,24.20,51.8,40.3
+5102384,Papakating,NJ,Sussex County,41.19398,-74.58849,24.24,51.9,40.4
+5098213,Franklin,NJ,Morris County,40.87427,-74.51155,24.26,52.0,40.4
+5130007,Orrs Mill,NY,Orange County,41.43454,-74.05764,24.27,52.0,40.5
+7259012,South Orange,NJ,Essex County,40.74905,-74.26038,24.28,52.0,40.5
+5101828,Newstead,NJ,Essex County,40.75260,-74.27793,24.30,52.1,40.5
+5104836,South Orange,NJ,Essex County,40.74899,-74.26126,24.30,52.1,40.5
+5122601,Jefferson Village,NY,Westchester County,41.32648,-73.79875,24.30,52.1,40.5
+5096387,Cedar Knolls,NJ,Morris County,40.82204,-74.44876,24.38,52.2,40.6
+5098095,Florham Park,NJ,Morris County,40.78788,-74.38821,24.42,52.3,40.7
+5144775,Windmill Farm,NY,Westchester County,41.14760,-73.68096,24.43,52.3,40.7
+6930378,Times Square,NY,New York County,40.75636,-73.98644,24.43,52.3,40.7
+6930480,Midtown Manhattan,NY,New York County,40.75909,-73.97669,24.43,52.3,40.7
+7257988,Beaverdam Lake-Salisbury Mills,NY,Orange County,41.44162,-74.11629,24.39,52.3,40.6
+5134696,Rye Brook,NY,Westchester County,41.01926,-73.68346,24.47,52.4,40.8
+4841549,Riversville,CT,Western Connecticut Planning Region,41.06121,-73.67513,24.49,52.5,40.8
+5095711,Birch Hills,NJ,Morris County,40.80954,-74.43154,24.48,52.5,40.8
+5097072,Croxton,NJ,Hudson County,40.73982,-74.06292,24.51,52.5,40.9
+5100919,Martins,NJ,Sussex County,41.19371,-74.59405,24.51,52.5,40.9
+5101798,Newark,NJ,Essex County,40.73566,-74.17237,24.48,52.5,40.8
+5130878,Pellets Island,NY,Orange County,41.38065,-74.41238,24.49,52.5,40.8
+7248547,Dublin,NY,Westchester County,40.98139,-73.69583,24.51,52.5,40.8
+5099133,Hoboken,NJ,Hudson County,40.74399,-74.03236,24.56,52.6,40.9
+5123507,Kipps,NY,Orange County,41.42565,-74.29460,24.52,52.6,40.9
+6332660,Eastchester Bay,NY,Bronx County,40.83250,-73.81917,24.53,52.6,40.9
+6944378,Diamond District,NY,New York County,40.75660,-73.97860,24.55,52.6,40.9
+7188888,Breeze Hill Estates,NY,Orange County,41.35333,-74.45944,24.53,52.6,40.9
+5107464,Astoria,NY,Queens County,40.77205,-73.93014,24.59,52.7,41.0
+5101322,Monroe,NJ,Morris County,40.81288,-74.44238,24.65,52.8,41.1
+5119914,Hamptonburgh,NY,Orange County,41.43509,-74.26015,24.64,52.8,41.1
+5119372,Greenhaven,NY,Westchester County,40.95093,-73.70680,24.71,52.9,41.2
+6690901,Roosevelt Island,NY,New York County,40.76403,-73.94820,24.69,52.9,41.1
+7188717,Rural Ridge,NY,Orange County,41.44278,-74.21194,24.68,52.9,41.1
+7188718,Otter Kill Estates,NY,Orange County,41.44444,-74.19639,24.69,52.9,41.1
+5100874,Marion,NJ,Hudson County,40.73538,-74.07403,24.72,53.0,41.2
+5117208,Firthcliffe,NY,Orange County,41.43926,-74.04514,24.72,53.0,41.2
+8097231,Beaver Dam Lake,NY,Orange County,41.44743,-74.11463,24.79,53.1,41.3
+8410791,Koreatown,NY,New York County,40.75061,-73.98768,24.78,53.1,41.3
+5112388,Chelsea,NY,New York County,40.74649,-74.00153,24.82,53.2,41.4
+5126496,Meadowbrook,NY,Orange County,41.44537,-74.08098,24.82,53.2,41.4
+8436468,Sutton Place,NY,New York County,40.75762,-73.96176,24.81,53.2,41.3
+5113196,Cold Spring,NY,Putnam County,41.42009,-73.95458,24.88,53.3,41.5
+5118588,Girarde,NY,Orange County,41.44343,-74.22765,24.85,53.3,41.4
+5129605,Oceola Lake,NY,Westchester County,41.33870,-73.79819,24.89,53.3,41.5
+6332598,Throgs Neck Houses,NY,Bronx County,40.82194,-73.82389,24.90,53.4,41.5
+7188716,Hampton Trails,NY,Orange County,41.44472,-74.22361,24.90,53.4,41.5
+5130036,Oscawana Corners,NY,Putnam County,41.37843,-73.85597,24.96,53.5,41.6
+5095705,Big Springs,NJ,Sussex County,41.12787,-74.62183,25.03,53.6,41.7
+5105645,Union Hill,NJ,Morris County,40.86732,-74.52210,24.99,53.6,41.7
+5140945,Throgs Neck,NY,Bronx County,40.82260,-73.81958,25.02,53.6,41.7
+7188713,Kimberly Estates,NY,Orange County,41.44639,-74.22556,25.04,53.6,41.7
+5112735,City Island,NY,Bronx County,40.84732,-73.78652,25.04,53.7,41.7
+5118262,Gardnerville,NY,Orange County,41.34454,-74.48683,25.08,53.7,41.8
+5099390,Hurdtown,NJ,Morris County,40.97010,-74.59905,25.12,53.8,41.9
+5099724,Irvington,NJ,Essex County,40.73232,-74.23487,25.12,53.8,41.9
+5128195,Murray Hill,NY,New York County,40.74816,-73.97875,25.10,53.8,41.8
+5134693,Rye,NY,Westchester County,40.98065,-73.68374,25.13,53.8,41.9
+5139614,Steinway,NY,Queens County,40.77455,-73.90375,25.10,53.8,41.8
+8436471,Meatpacking District,NY,New York County,40.74104,-74.00772,25.09,53.8,41.8
+11838906,Astoria Heights,NY,Queens County,40.76700,-73.92100,25.12,53.8,41.9
+5095510,Beaver Run,NJ,Sussex County,41.15343,-74.61961,25.16,53.9,41.9
+5122599,Jefferson Valley,NY,Westchester County,41.33815,-73.79069,25.15,53.9,41.9
+6332498,Ravenswood Houses,NY,Queens County,40.76056,-73.93611,25.17,53.9,41.9
+5095594,Bergen,NJ,Hudson County,40.72927,-74.06570,25.21,54.0,42.0
+5099836,Jersey City,NJ,Hudson County,40.72816,-74.07764,25.19,54.0,42.0
+5117209,Firthcliffe Heights,NY,Orange County,41.44843,-74.05736,25.22,54.0,42.0
+5140216,Sunnybrook,NY,Putnam County,41.38509,-73.86041,25.19,54.0,42.0
+6332416,Tudor City,NY,New York County,40.74861,-73.97139,25.20,54.0,42.0
+7932601,Midtown East,NY,New York County,40.75090,-73.96442,25.19,54.0,42.0
+8436469,NoMad,NY,New York County,40.74409,-73.98776,25.20,54.0,42.0
+12218099,Ironbound,NJ,Essex County,40.72457,-74.15297,25.21,54.0,42.0
+5119048,Granite Springs,NY,Westchester County,41.31037,-73.75736,25.24,54.1,42.1
+7188715,Arbor Valley,NY,Orange County,41.44861,-74.23083,25.23,54.1,42.1
+11903495,South Kearny,NJ,Hudson County,40.72493,-74.11179,25.23,54.1,42.1
+5105416,Tierneys Corner,NJ,Morris County,40.95899,-74.59738,25.30,54.2,42.2
+6332485,Queensbridge Houses,NY,Queens County,40.75528,-73.94500,25.31,54.2,42.2
+5106579,Woodport,NJ,Morris County,40.98538,-74.61044,25.36,54.3,42.3
+5127100,Milton,NY,Westchester County,40.96204,-73.68818,25.32,54.3,42.2
+5128419,Nelson Corners,NY,Putnam County,41.41259,-73.91264,25.36,54.3,42.3
+5128425,Nelsonville,NY,Putnam County,41.42454,-73.94653,25.33,54.3,42.2
+5095053,Afton,NJ,Morris County,40.77260,-74.38960,25.37,54.4,42.3
+5108557,Bedford Four Corners,NY,Westchester County,41.19843,-73.67819,25.37,54.4,42.3
+5130571,Park of Edgewater,NY,Bronx County,40.82260,-73.80958,25.37,54.4,42.3
+5134383,Rose Hill,NY,New York County,40.74260,-73.98375,25.37,54.4,42.3
+8436476,Flatiron District,NY,New York County,40.74050,-73.99012,25.40,54.4,42.3
+5103032,Quarryville,NJ,Sussex County,41.25648,-74.57961,25.44,54.5,42.4
+5104630,Short Hills,NJ,Essex County,40.74788,-74.32543,25.42,54.5,42.4
+5113775,Cornwall,NY,Orange County,41.44482,-74.01570,25.45,54.5,42.4
+7249498,Limerick (historical),NY,Westchester County,40.98056,-73.67778,25.42,54.5,42.4
+4835032,Glenville,CT,Western Connecticut Planning Region,41.03538,-73.65985,25.49,54.6,42.5
+5100414,Lewisburg,NJ,Sussex County,41.19676,-74.61211,25.47,54.6,42.5
+5105831,Victory Gardens,NJ,Morris County,40.87593,-74.54238,25.49,54.6,42.5
+5108541,Bedford Hills,NY,Westchester County,41.23676,-73.69458,25.49,54.6,42.5
+5101417,Morris Plains,NJ,Morris County,40.82177,-74.48099,25.52,54.7,42.5
+5105164,Sussex,NJ,Sussex County,41.20982,-74.60766,25.53,54.7,42.5
+7258918,Maplewood,NJ,Essex County,40.73297,-74.27125,25.50,54.7,42.5
+4840504,Pemberwick,CT,Western Connecticut Planning Region,41.02565,-73.66068,25.55,54.8,42.6
+5101323,Monroe,NJ,Sussex County,41.11454,-74.63405,25.58,54.8,42.6
+5113772,Cornwall Landing,NY,Orange County,41.44343,-74.00042,25.58,54.8,42.6
+5133747,Rhinelander Gardens (historical),NY,New York County,40.73538,-73.99903,25.60,54.8,42.7
+6332479,West Village,NY,New York County,40.73361,-74.00917,25.56,54.8,42.6
+5110813,Burnside,NY,Orange County,41.45676,-74.20876,25.61,54.9,42.7
+5132002,Port Chester,NY,Westchester County,41.00176,-73.66568,25.64,54.9,42.7
+5142073,Vails Gate,NY,Orange County,41.45426,-74.05764,25.61,54.9,42.7
+7258771,Irvington,NJ,Essex County,40.72420,-74.23181,25.64,54.9,42.7
+5100854,Maplewood,NJ,Essex County,40.73121,-74.27348,25.65,55.0,42.8
+5104901,Spicertown,NJ,Morris County,40.91399,-74.57738,25.65,55.0,42.7
+5114890,Denton,NY,Orange County,41.40482,-74.40377,25.64,55.0,42.7
+5123508,Kips Bay,NY,New York County,40.73955,-73.97708,25.69,55.0,42.8
+7184841,Gramercy Park,NY,New York County,40.73750,-73.98611,25.66,55.0,42.8
+8436470,Union Square,NY,New York County,40.73624,-73.99027,25.68,55.0,42.8
+8436514,Hunters Point,NY,,40.74770,-73.95062,25.67,55.0,42.8
+5106382,White Oak Ridge,NJ,Essex County,40.74593,-74.33432,25.73,55.1,42.9
+5114881,Denniston,NY,Orange County,41.46009,-74.10570,25.70,55.1,42.8
+5118520,Gilbert Corners,NY,Putnam County,41.39898,-73.86958,25.71,55.1,42.8
+7310137,Garden Bay Manor,NY,Queens County,40.76950,-73.89270,25.69,55.1,42.8
+5095622,Berkshire Valley,NJ,Morris County,40.93010,-74.59071,25.77,55.2,42.9
+5133144,Purdys Grove,NY,Westchester County,40.99260,-73.66596,25.78,55.2,43.0
+5103496,Rosedale Village,NJ,Morris County,40.76816,-74.39543,25.79,55.3,43.0
+5105788,Van Syckles,NJ,Sussex County,41.27093,-74.57794,25.83,55.4,43.1
+5123748,Lagrange,NY,Orange County,41.44870,-74.28543,25.90,55.5,43.2
+5125125,Long Island City,NY,Queens County,40.74482,-73.94875,25.89,55.5,43.1
+7310138,Gashouse District,NY,New York County,40.73540,-73.98100,25.89,55.5,43.1
+5098838,Harmonyvale,NJ,Sussex County,41.14676,-74.63655,25.95,55.6,43.3
+5144378,Whitehall Corners,NY,Westchester County,41.27482,-73.71013,25.94,55.6,43.2
+7258283,Millburn,NJ,Essex County,40.73947,-74.32407,25.94,55.6,43.2
+5113302,College Point,NY,Queens County,40.78760,-73.84597,26.00,55.7,43.3
+5119418,Greenwich Village,NY,New York County,40.72844,-74.00292,26.00,55.7,43.3
+5125039,Locust Point,NY,Bronx County,40.81593,-73.80208,25.98,55.7,43.3
+5142074,Vails Gate Junction,NY,Orange County,41.46009,-74.06153,25.97,55.7,43.3
+6332483,Peter Cooper Village,NY,New York County,40.73472,-73.97750,25.99,55.7,43.3
+5097315,Dover,NJ,Morris County,40.88399,-74.56210,26.02,55.8,43.4
+5098797,Hanford,NJ,Sussex County,41.29537,-74.56294,26.03,55.8,43.4
+5101807,Newark Heights,NJ,Essex County,40.72260,-74.25792,26.03,55.8,43.4
+5102094,Oak Island Junction,NJ,Essex County,40.71232,-74.14598,26.05,55.8,43.4
+5104882,Sparta,NJ,Sussex County,41.03343,-74.63849,26.06,55.8,43.4
+5106625,Wyoming,NJ,Essex County,40.72927,-74.29126,26.04,55.8,43.4
+5111356,Campbell Hall,NY,Orange County,41.45537,-74.26265,26.04,55.8,43.4
+6332670,Silver Beach,NY,Bronx County,40.81167,-73.80639,26.04,55.8,43.4
+8521641,Hudson Square,NY,New York County,40.72657,-74.00770,26.05,55.8,43.4
+4833525,East Port Chester (historical),CT,Western Connecticut Planning Region,41.00871,-73.65429,26.11,55.9,43.5
+5128501,New Hampton,NY,Orange County,41.41093,-74.40710,26.09,55.9,43.5
+5133845,Ridgebury,NY,Orange County,41.38648,-74.45349,26.09,55.9,43.5
+6332476,Washington Square Village,NY,New York County,40.72806,-73.99778,26.10,55.9,43.5
+6332501,Woodside Houses,NY,Queens County,40.75611,-73.90972,26.06,55.9,43.4
+6332477,University Village,NY,New York County,40.72694,-73.99889,26.16,56.0,43.6
+5099322,Hopkins Corner,NJ,Sussex County,41.13565,-74.64322,26.19,56.1,43.7
+5106634,Yardley Village,NJ,Morris County,40.76982,-74.41293,26.17,56.1,43.6
+5116093,East Village,NY,New York County,40.72927,-73.98736,26.18,56.1,43.6
+5134161,Rock Tavern,NY,Orange County,41.46620,-74.19126,26.16,56.1,43.6
+6332482,Stuyvesant Town,NY,New York County,40.73167,-73.97833,26.18,56.1,43.6
+4841610,Rock Ridge,CT,Western Connecticut Planning Region,41.03510,-73.64596,26.20,56.2,43.7
+5106229,West Bergen,NJ,Hudson County,40.71260,-74.08320,26.22,56.2,43.7
+5141934,Unionville,NY,Orange County,41.30204,-74.56155,26.23,56.2,43.7
+5283149,Byram,CT,Western Connecticut Planning Region,41.00426,-73.65374,26.20,56.2,43.7
+7255507,Charlotteville (historical),NY,Queens County,40.75583,-73.90333,26.24,56.2,43.7
+8410792,NoHo,NY,New York County,40.72726,-73.99374,26.21,56.2,43.7
+5095892,Brady Park,NJ,Morris County,40.96065,-74.61849,26.29,56.3,43.8
+7188479,Butter Hill Estates,NY,Orange County,41.46111,-74.03722,26.28,56.3,43.8
+5103253,Ridgedale Park,NJ,Morris County,40.76677,-74.41182,26.31,56.4,43.9
+5121368,Horton Estates,NY,Westchester County,41.32398,-73.74513,26.31,56.4,43.9
+5111354,Campbell Hall Junction,NY,Orange County,41.46037,-74.26098,26.35,56.5,43.9
+5128920,North Beach,NY,Queens County,40.76593,-73.87597,26.36,56.5,43.9
+6332484,Sunnyside Gardens,NY,Queens County,40.74778,-73.91833,26.37,56.5,44.0
+5100983,McCoys Corner,NJ,Sussex County,41.19787,-74.63016,26.39,56.6,44.0
+5104615,Shongum,NJ,Morris County,40.84427,-74.53293,26.43,56.6,44.1
+8436464,Bowery,NY,New York County,40.72521,-73.99040,26.40,56.6,44.0
+5100085,Knollwood,NJ,Morris County,40.76038,-74.40404,26.48,56.7,44.1
+5125691,Malba,NY,Queens County,40.79066,-73.82680,26.45,56.7,44.1
+5138691,SoHo,NY,New York County,40.72241,-73.99961,26.44,56.7,44.1
+7188477,Paradise Mobile Home Park,NY,Orange County,41.46083,-74.02000,26.46,56.7,44.1
+8436472,NoLIta,NY,New York County,40.72296,-73.99555,26.47,56.7,44.1
+5100158,Lake Hopatcong,NJ,Morris County,40.94843,-74.61710,26.52,56.8,44.2
+5107857,Banksville,NY,Westchester County,41.14121,-73.63957,26.49,56.8,44.2
+5140221,Sunnyside,NY,Queens County,40.73982,-73.93542,26.49,56.8,44.1
+5144400,Whitestone,NY,Queens County,40.79455,-73.81847,26.52,56.8,44.2
+4840659,Pine Hill,CT,Western Connecticut Planning Region,41.08065,-73.63402,26.56,56.9,44.3
+5106361,Wharton,NJ,Morris County,40.89315,-74.58183,26.56,56.9,44.3
+5123118,Katonah,NY,Westchester County,41.25898,-73.68541,26.57,56.9,44.3
+5131119,Phillipsburg,NY,Orange County,41.43787,-74.35932,26.56,56.9,44.3
+6332745,Millburn,NJ,Essex County,40.72482,-74.30404,26.54,56.9,44.2
+6615325,Lower Manhattan,NY,,40.72124,-73.99764,26.55,56.9,44.3
+7188462,Canterbury Estates,NY,Orange County,41.47333,-74.14611,26.53,56.9,44.2
+11819914,Alphabet City,NY,New York County,40.72584,-73.97749,26.57,56.9,44.3
+5099337,Houses Corner,NJ,Sussex County,41.07093,-74.65377,26.59,57.0,44.3
+5101206,Mill Brook,NJ,Morris County,40.86454,-74.55738,26.58,57.0,44.3
+5124703,Little Italy,NY,New York County,40.72094,-73.99597,26.60,57.0,44.3
+5125061,Loisaida,NY,New York County,40.72510,-73.97958,26.59,57.0,44.3
+5096849,Communipaw,NJ,Hudson County,40.70871,-74.06097,26.65,57.1,44.4
+5102982,Prospect Point,NJ,Morris County,40.96315,-74.62711,26.66,57.1,44.4
+5106590,Woodruffs Gap,NJ,Sussex County,41.07149,-74.65516,26.66,57.1,44.4
+5142106,Valley Pond Estates,NY,Westchester County,41.30898,-73.72291,26.63,57.1,44.4
+5097819,Fairwoods,NJ,Morris County,40.76871,-74.42849,26.67,57.2,44.5
+5104566,Shady Lawn Manor,NJ,Morris County,40.77204,-74.43599,26.71,57.2,44.5
+5105801,Vauxhall,NJ,Essex County,40.71800,-74.28400,26.68,57.2,44.5
+5107781,Baldwin Place,NY,Putnam County,41.34759,-73.76208,26.68,57.2,44.5
+5122477,Jackson Heights,NY,Queens County,40.75566,-73.88541,26.71,57.2,44.5
+5139731,Stillwater,NY,Putnam County,41.35759,-73.77430,26.69,57.2,44.5
+5144121,Westtown,NY,Orange County,41.33676,-74.53988,26.76,57.3,44.6
+6332291,Midway Park,NY,Orange County,41.43583,-74.37389,26.76,57.3,44.6
+6332492,Blissville,NY,Queens County,40.73472,-73.93778,26.76,57.3,44.6
+5141365,Tribeca,NY,New York County,40.71538,-74.00931,26.77,57.4,44.6
+5143897,West Mahopac,NY,Putnam County,41.37093,-73.79013,26.77,57.4,44.6
+5100591,Loantaka Estates,NJ,Morris County,40.77232,-74.44015,26.81,57.5,44.7
+5101427,Morristown,NJ,Morris County,40.79677,-74.48154,26.82,57.5,44.7
+5108533,Bedford Center,NY,Westchester County,41.22010,-73.65818,26.83,57.5,44.7
+5126383,McKeel Corners,NY,Putnam County,41.43787,-73.91653,26.82,57.5,44.7
+5145067,Woodside,NY,Queens County,40.74538,-73.90541,26.83,57.5,44.7
+5095919,Brantwood,NJ,Essex County,40.72927,-74.33987,26.90,57.6,44.8
+5100748,Madison,NJ,Morris County,40.75982,-74.41710,26.87,57.6,44.8
+5101972,Northwood,NJ,Sussex County,40.97204,-74.63572,26.89,57.6,44.8
+5112540,Chinatown,NY,New York County,40.71649,-73.99625,26.89,57.6,44.8
+5122787,Johnson,NY,Orange County,41.36621,-74.50655,26.86,57.6,44.8
+5124581,Little Britain,NY,Orange County,41.47787,-74.12959,26.86,57.6,44.8
+5128581,New York City,NY,,40.71427,-74.00597,26.89,57.6,44.8
+11819610,Glasser,NJ,Sussex County,40.97145,-74.63533,26.88,57.6,44.8
+5108135,Battery Park City,NY,New York County,40.71149,-74.01625,26.94,57.7,44.9
+5115835,East Elmhurst,NY,Queens County,40.76121,-73.86514,26.94,57.7,44.9
+5137909,Shenorock,NY,Westchester County,41.33176,-73.73819,26.93,57.7,44.9
+5139903,Stony Ford,NY,Orange County,41.45954,-74.30487,26.91,57.7,44.9
+6332502,Hester - Allen Turnkey Housing,NY,New York County,40.71639,-73.99278,26.95,57.7,44.9
+5095375,Baltusrol,NJ,Essex County,40.72455,-74.32793,26.97,57.8,45.0
+5098645,Greenville,NJ,Hudson County,40.70038,-74.09431,27.00,57.8,45.0
+5109237,Bird Grove,NY,Nassau County,40.83232,-73.75513,26.95,57.8,44.9
+8436475,Civic Center,NY,New York County,40.71403,-74.00283,26.95,57.8,44.9
+5100167,Lake Junction,NJ,Morris County,40.90538,-74.60071,27.00,57.9,45.0
+4833240,Slate Hill,NY,Orange County,41.39093,-74.47655,27.08,58.0,45.1
+5125409,Lower East Side,NY,New York County,40.71594,-73.98681,27.07,58.0,45.1
+7188698,Windsor Crest,NY,Orange County,41.47444,-74.04611,27.09,58.0,45.1
+5096110,Butterworth Farms,NJ,Morris County,40.82149,-74.52321,27.10,58.1,45.2
+5096495,Chatham,NJ,Morris County,40.74093,-74.38376,27.14,58.1,45.2
+5106528,Woodbourne,NJ,Sussex County,41.20454,-74.64294,27.16,58.2,45.3
+5108598,Beechhurst,NY,Queens County,40.79149,-73.80458,27.15,58.2,45.2
+4835395,Greenwich,CT,Western Connecticut Planning Region,41.02649,-73.62846,27.20,58.3,45.3
+5099093,Hillside,NJ,Union County,40.70121,-74.23015,27.19,58.3,45.3
+5108531,Bedford,NY,Westchester County,41.20426,-73.64374,27.20,58.3,45.3
+5119383,Greenpoint,NY,Kings County,40.72371,-73.95097,27.19,58.3,45.3
+6332506,Amalgamated Dwellings,NY,New York County,40.71500,-73.98278,27.19,58.3,45.3
+5118945,Governor Alfred E Smith Houses,NY,New York County,40.71066,-73.99903,27.23,58.4,45.4
+5282517,Belle Haven,CT,Western Connecticut Planning Region,41.00899,-73.63152,27.26,58.4,45.4
+6332505,Hillman Housing,NY,New York County,40.71444,-73.98111,27.26,58.4,45.4
+8436474,Two Bridges,NY,New York County,40.71070,-73.99699,27.26,58.4,45.4
+5095035,Ackerson,NJ,Sussex County,41.08232,-74.66794,27.30,58.5,45.5
+5123594,Knickerbocker Village,NY,New York County,40.71056,-73.99583,27.29,58.5,45.5
+7188878,Canterbury Knolls,NY,Orange County,41.43556,-74.39694,27.30,58.5,45.5
+8436473,Financial District,NY,New York County,40.70789,-74.00857,27.28,58.5,45.5
+5100190,Lake Mohawk,NJ,Sussex County,41.01843,-74.66016,27.35,58.6,45.6
+5103551,Roys,NJ,Sussex County,41.17065,-74.65766,27.33,58.6,45.5
+5105719,Upper Mohawk,NJ,Sussex County,41.03121,-74.66322,27.36,58.6,45.6
+5114882,Dennytown,NY,Putnam County,41.42648,-73.86819,27.34,58.6,45.6
+6332504,East River Houses,NY,New York County,40.71333,-73.97917,27.36,58.6,45.6
+4843611,Stanwich,CT,Western Connecticut Planning Region,41.11954,-73.61929,27.39,58.7,45.6
+5124482,Lincolndale,NY,Westchester County,41.32287,-73.71819,27.38,58.7,45.6
+5101478,Mount Fern,NJ,Morris County,40.86565,-74.57849,27.44,58.8,45.7
+6332496,Linden Hill,NY,Queens County,40.77444,-73.82306,27.45,58.8,45.8
+5095816,Bonaparte Landing,NJ,Sussex County,40.95371,-74.63961,27.49,58.9,45.8
+5097048,Crestview,NJ,Morris County,40.74510,-74.40793,27.49,58.9,45.8
+5105662,Unionburg,NJ,Union County,40.70538,-74.28126,27.48,58.9,45.8
+5128577,New Windsor,NY,Orange County,41.47676,-74.02375,27.49,58.9,45.8
+7188705,Stewart Terrace,NY,Orange County,41.48667,-74.11389,27.50,58.9,45.8
+5098450,Glenfield,NJ,Morris County,40.74316,-74.40515,27.54,59.0,45.9
+5104886,Sparta Junction,NJ,Sussex County,41.06426,-74.67127,27.53,59.0,45.9
+5114320,Crystal Run,NY,Orange County,41.45954,-74.34071,27.55,59.0,45.9
+5123121,Katonah Ridge,NY,Westchester County,41.27148,-73.67291,27.53,59.0,45.9
+5126268,Maybrook,NY,Orange County,41.48398,-74.21765,27.54,59.0,45.9
+5126509,Mechanicstown,NY,Orange County,41.44287,-74.38849,27.54,59.0,45.9
+7258732,Hillside,NJ,Union County,40.69601,-74.22866,27.53,59.0,45.9
+5136245,Sands Point,NY,Nassau County,40.85177,-73.71874,27.59,59.1,46.0
+5100758,Madison Heights,NJ,Morris County,40.75371,-74.43182,27.64,59.2,46.1
+5101264,Mine Hill,NJ,Morris County,40.87788,-74.59377,27.64,59.2,46.1
+5119683,Haberman,NY,Queens County,40.72594,-73.91986,27.70,59.3,46.2
+7188701,Walters Trailer Village,NY,Orange County,41.48778,-74.08778,27.69,59.3,46.1
+11839049,North Corona,NY,Queens County,40.74992,-73.86255,27.67,59.3,46.1
+5128375,Neelytown,NY,Orange County,41.48370,-74.24376,27.74,59.4,46.2
+5143377,Waterloo Mills,NY,Orange County,41.32259,-74.57711,27.70,59.4,46.2
+5105608,Union,NJ,Union County,40.69760,-74.26320,27.77,59.5,46.3
+5110683,Bullet Hole,NY,Putnam County,41.39037,-73.78930,27.78,59.5,46.3
+5144580,Williamsburg,NY,Kings County,40.71427,-73.95347,27.75,59.5,46.3
+11838950,Willets Point,NY,Queens County,40.75844,-73.84189,27.77,59.5,46.3
+5141150,Tompkins Corners,NY,Putnam County,41.39898,-73.80208,27.80,59.6,46.3
+11838935,Fulton Ferry,NY,Kings County,40.70333,-73.99306,27.81,59.6,46.3
+5104900,Sperry Springs,NJ,Sussex County,40.95565,-74.64849,27.88,59.7,46.5
+5125659,Mahopac Falls,NY,Putnam County,41.37204,-73.76180,27.85,59.7,46.4
+5127086,Millsburg,NY,Orange County,41.37287,-74.52544,27.88,59.7,46.5
+5113779,Corona,NY,Queens County,40.74705,-73.86014,27.90,59.8,46.5
+5115966,East Middletown,NY,Orange County,41.44426,-74.39988,27.90,59.8,46.5
+8410793,Dumbo,NY,Kings County,40.70257,-73.99045,27.90,59.8,46.5
+5115585,Dutchess Junction,NY,Dutchess County,41.47454,-73.97875,27.96,59.9,46.6
+6332515,Vinegar Hill,NY,Kings County,40.70306,-73.98472,27.95,59.9,46.6
+5101459,Mount Arlington,NJ,Morris County,40.92593,-74.63488,27.98,60.0,46.6
+5106118,Washington Valley,NJ,Morris County,40.80566,-74.52710,28.00,60.0,46.7
+7259104,Union,NJ,Union County,40.69540,-74.26998,28.00,60.0,46.7
+5099020,Hickory Tree,NJ,Morris County,40.74649,-74.43210,28.06,60.1,46.8
+5104952,Springfield,NJ,Union County,40.70491,-74.31723,28.06,60.1,46.8
+5106649,Youngstown,NJ,Morris County,40.84204,-74.56988,28.04,60.1,46.7
+5116495,Elmhurst,NY,Queens County,40.73649,-73.87791,28.05,60.1,46.8
+5123812,Lake Lincolndale,NY,Westchester County,41.34176,-73.72180,28.02,60.1,46.7
+5126180,Maspeth,NY,Queens County,40.72316,-73.91264,28.03,60.1,46.7
+6332023,Jonathan Williams Houses,NY,Kings County,40.70778,-73.96000,28.05,60.1,46.8
+11838931,East Williamsburg,NY,Kings County,40.71400,-73.93900,28.05,60.1,46.8
+4833006,Pellettown,NJ,Sussex County,41.16148,-74.67461,28.07,60.2,46.8
+5103417,Rockport,NJ,Sussex County,41.30926,-74.59822,28.09,60.2,46.8
+5105170,Sussex Mills,NJ,Sussex County,41.05149,-74.68044,28.08,60.2,46.8
+5118781,Goldens Bridge,NY,Westchester County,41.29343,-73.67680,28.08,60.2,46.8
+5125813,Manorhaven,NY,Nassau County,40.84316,-73.71485,28.11,60.2,46.8
+7188867,Deer Run,NY,Orange County,41.42861,-74.44139,28.08,60.2,46.8
+7706373,Oak Meadows Mobile Home Park,NY,Dutchess County,41.47613,-73.97732,28.09,60.2,46.8
+5117472,Flushing,NY,Queens County,40.76538,-73.81736,28.13,60.3,46.9
+5102330,Overlook,NJ,Union County,40.71260,-74.35154,28.20,60.4,47.0
+5126731,Michigan Corners,NY,Orange County,41.46704,-74.34765,28.16,60.4,46.9
+5101247,Milltown,NJ,Union County,40.70205,-74.31654,28.24,60.5,47.1
+6332456,Williamsburg Houses,NY,Kings County,40.71000,-73.94361,28.22,60.5,47.0
+5105127,Summit,NJ,Union County,40.71562,-74.36468,28.28,60.6,47.1
+5124493,Linden Hill,NY,Queens County,40.71566,-73.92347,28.26,60.6,47.1
+5129085,North Highland,NY,Putnam County,41.46120,-73.91680,28.27,60.6,47.1
+7188747,Valley View Mobile Home Park,NY,Orange County,41.47833,-74.31250,28.27,60.6,47.1
+8469295,Randolph,NJ,Morris County,40.84829,-74.58148,28.26,60.6,47.1
+5097037,Crane Square,NJ,Union County,40.68205,-74.20820,28.34,60.7,47.2
+5110309,Brooklyn Heights,NY,Kings County,40.69538,-73.99375,28.32,60.7,47.2
+5123459,Kings Point,NY,Nassau County,40.81982,-73.73513,28.31,60.7,47.2
+5098084,Floral Hill,NJ,Morris County,40.72955,-74.40599,28.38,60.8,47.3
+5100115,Lafayette,NJ,Sussex County,41.09843,-74.68850,28.37,60.8,47.3
+5138802,South Centerville,NY,Orange County,41.38565,-74.52210,28.38,60.8,47.3
+7306642,Columbusville (historical),NY,Queens County,40.72500,-73.89361,28.36,60.8,47.3
+5096117,Byram Cove,NJ,Sussex County,40.95565,-74.65988,28.44,60.9,47.4
+8436478,Navy Yard,NY,Kings County,40.69891,-73.97114,28.44,60.9,47.4
+5124204,Lefrak City,NY,Queens County,40.73621,-73.86264,28.47,61.0,47.5
+5100436,Libertyville,NJ,Sussex County,41.23982,-74.65433,28.52,61.1,47.5
+6332497,Murray Hill,NY,Queens County,40.76000,-73.81306,28.56,61.2,47.6
+7259028,Springfield,NJ,Union County,40.69932,-74.32593,28.58,61.2,47.6
+8436479,Downtown Brooklyn,NY,Kings County,40.69371,-73.98596,28.55,61.2,47.6
+4831969,Cos Cob,CT,Western Connecticut Planning Region,41.03343,-73.59957,28.61,61.3,47.7
+5110921,Bushwick Junction,NY,Queens County,40.71538,-73.90819,28.62,61.3,47.7
+5126842,Middletown,NY,Orange County,41.44593,-74.42293,28.59,61.3,47.6
+5132030,Port Washington North,NY,Nassau County,40.84482,-73.70180,28.59,61.3,47.6
+13237047,Wallabout (historical),NY,Kings County,40.69613,-73.97344,28.59,61.3,47.6
+5100001,Kenvil,NJ,Morris County,40.87982,-74.61849,28.68,61.5,47.8
+5105494,Tremont Park,NJ,Union County,40.70510,-74.35348,28.72,61.5,47.9
+5095260,Armstrong,NJ,Sussex County,41.14954,-74.68989,28.73,61.6,47.9
+5101480,Mount Freedom,NJ,Morris County,40.82621,-74.57016,28.73,61.6,47.9
+5102710,Pinkneyville,NJ,Sussex County,41.04649,-74.69239,28.73,61.6,47.9
+8436480,Columbia Street Waterfront District,NY,Kings County,40.68729,-74.00220,28.74,61.6,47.9
+4839723,North Mianus,CT,Western Connecticut Planning Region,41.06676,-73.59207,28.78,61.7,48.0
+6332024,Bushwick Houses,NY,Kings County,40.70250,-73.93917,28.78,61.7,48.0
+6332516,Cobble Hill,NY,Kings County,40.68750,-73.99806,28.79,61.7,48.0
+5102780,Plumbsock,NJ,Sussex County,41.21871,-74.67072,28.83,61.8,48.1
+5117661,Fort Greene,NY,Kings County,40.69371,-73.96708,28.85,61.8,48.1
+4837950,Long Ridge,CT,Western Connecticut Planning Region,41.15565,-73.59624,28.87,61.9,48.1
+6332025,Marcy Houses,NY,Kings County,40.69722,-73.95139,28.89,61.9,48.2
+4838573,Mianus,CT,Western Connecticut Planning Region,41.04399,-73.59124,28.95,62.0,48.3
+5106030,Warbasse,NJ,Sussex County,41.08371,-74.69961,28.95,62.0,48.2
+5120550,Heritage Hills,NY,Westchester County,41.33954,-73.69735,28.94,62.0,48.2
+5123808,Lake Katonah,NY,Westchester County,41.28426,-73.65152,28.93,62.0,48.2
+5125657,Mahopac,NY,Putnam County,41.37232,-73.73346,28.93,62.0,48.2
+6332486,Walden Terrace,NY,Queens County,40.73083,-73.85778,28.92,62.0,48.2
+6332487,Old Germania Heights,NY,Queens County,40.70806,-73.91417,28.94,62.0,48.2
+5099289,Hopatcong,NJ,Sussex County,40.93288,-74.65933,28.97,62.1,48.3
+5127554,Morrison Heights,NY,Orange County,41.50620,-74.20626,28.99,62.1,48.3
+5138675,Somers,NY,Westchester County,41.32815,-73.68569,28.97,62.1,48.3
+7176855,Castle High Estates,NY,Orange County,41.37667,-74.54972,28.97,62.1,48.3
+4841522,Riverbank,CT,Western Connecticut Planning Region,41.10482,-73.58651,29.04,62.2,48.4
+5134816,Saddle Rock,NY,Nassau County,40.79427,-73.74847,29.00,62.2,48.3
+6332026,Tompkins Houses,NY,Kings County,40.69694,-73.94528,29.02,62.2,48.4
+5098633,Green Village,NJ,Morris County,40.73927,-74.45349,29.09,62.3,48.5
+5101555,Mount Salem,NJ,Sussex County,41.31454,-74.61599,29.06,62.3,48.4
+5138806,South Brooklyn,NY,Kings County,40.68399,-73.99542,29.06,62.3,48.4
+6332027,Sumner Houses,NY,Kings County,40.69722,-73.94111,29.09,62.3,48.5
+5095445,Bayonne,NJ,Hudson County,40.66871,-74.11431,29.10,62.4,48.5
+6332451,Clinton Hill,NY,Kings County,40.68972,-73.96528,29.14,62.4,48.6
+11838954,Queensboro Hill,NY,Queens County,40.74806,-73.81639,29.12,62.4,48.5
+5102797,Point Pleasant,NJ,Sussex County,40.92288,-74.65766,29.16,62.5,48.6
+5104669,Silver Springs,NJ,Morris County,40.91565,-74.65349,29.16,62.5,48.6
+5126827,Middle Village,NY,Queens County,40.71649,-73.88125,29.18,62.5,48.6
+8436483,Boerum Hill,NY,Kings County,40.68480,-73.98447,29.16,62.5,48.6
+9671800,Gowanus Houses,NY,Kings County,40.68361,-73.98861,29.18,62.5,48.6
+11838946,Wyckoff Heights,NY,Kings County,40.70300,-73.91900,29.16,62.5,48.6
+5096776,Colesville,NJ,Sussex County,41.27509,-74.64988,29.28,62.7,48.8
+5099292,Hopatcong Hills,NJ,Sussex County,40.94399,-74.67072,29.25,62.7,48.7
+5102727,Plains,NJ,Sussex County,41.14065,-74.70183,29.26,62.7,48.8
+5108174,Baxter Estates,NY,Nassau County,40.83482,-73.69541,29.27,62.7,48.8
+5115703,East Atlantic Beach,NY,Nassau County,40.78982,-73.74708,29.27,62.7,48.8
+5118006,Fresh Pond,NY,Queens County,40.70705,-73.90347,29.24,62.7,48.7
+5119974,Harbor Hills,NY,Nassau County,40.79093,-73.74652,29.24,62.7,48.7
+5125661,Mahopac Mines,NY,Putnam County,41.39815,-73.75902,29.24,62.7,48.7
+5134789,Saddle Rock Estates,NY,Nassau County,40.79371,-73.74180,29.28,62.7,48.8
+6332029,Lafayette Houses,NY,Kings County,40.68972,-73.95889,29.25,62.7,48.7
+11838907,Auburndale,NY,Queens County,40.76111,-73.79000,29.25,62.7,48.7
+5108193,Bayside,NY,Queens County,40.76844,-73.77708,29.29,62.8,48.8
+5133640,Rego Park,NY,Queens County,40.72649,-73.85264,29.32,62.8,48.9
+6332449,Wyckoff Gardens,NY,Kings County,40.68250,-73.98389,29.32,62.8,48.9
+8436482,Carroll Gardens,NY,Kings County,40.67949,-73.99916,29.31,62.8,48.8
+4839724,North Mianus,CT,Western Connecticut Planning Region,41.05815,-73.58151,29.37,62.9,48.9
+5137421,Scotchtown,NY,Orange County,41.48148,-74.36015,29.33,62.9,48.9
+5106571,Woodland Park,NJ,Union County,40.70288,-74.37876,29.38,63.0,49.0
+6332028,Eleanor Roosevelt Houses,NY,Kings County,40.69389,-73.93583,29.40,63.0,49.0
+8499113,Warren Street Houses,NY,Kings County,40.68167,-73.98250,29.40,63.0,49.0
+5104623,Shore Hills,NJ,Morris County,40.91093,-74.65627,29.43,63.1,49.0
+5119218,Great Neck,NY,Nassau County,40.80066,-73.72846,29.46,63.1,49.1
+5123836,Lake Purdy,NY,Westchester County,41.32509,-73.67207,29.44,63.1,49.1
+5125060,Logtown,NY,Orange County,41.34343,-74.59849,29.44,63.1,49.1
+5128654,Newburgh,NY,Orange County,41.50343,-74.01042,29.44,63.1,49.1
+5133547,Red Hook,NY,Kings County,40.67510,-74.00958,29.47,63.1,49.1
+6332511,Red Hook Houses,NY,Kings County,40.67528,-74.00472,29.51,63.2,49.2
+5100007,Kenilworth,NJ,Union County,40.67649,-74.29070,29.54,63.3,49.2
+5106623,Wykertown,NJ,Sussex County,41.17398,-74.70016,29.54,63.3,49.2
+5110916,Bushville,NY,Orange County,41.37259,-74.56988,29.55,63.3,49.3
+5132029,Port Washington,NY,Nassau County,40.82566,-73.69819,29.54,63.3,49.2
+6332201,Varick Homes,NY,Orange County,41.50472,-74.00750,29.56,63.3,49.3
+6332450,Atlantic Terminal Houses,NY,Kings County,40.68250,-73.97056,29.53,63.3,49.2
+5097598,Elizabeth,NJ,Union County,40.66399,-74.21070,29.59,63.4,49.3
+7201414,Cold Spring Mobile Home Park,NY,Putnam County,41.48056,-73.91333,29.56,63.4,49.3
+5102128,Oakwood Park,NJ,Union County,40.70955,-74.40682,29.62,63.5,49.4
+5133858,Ridgewood,NY,Queens County,40.70010,-73.90569,29.63,63.5,49.4
+5096129,Calais Crossroads,NJ,Morris County,40.82760,-74.59433,29.66,63.6,49.4
+5103548,Ross Corner,NJ,Sussex County,41.12010,-74.71266,29.69,63.6,49.5
+4841527,Riverside,CT,Western Connecticut Planning Region,41.03371,-73.57818,29.72,63.7,49.5
+5095532,Beemerville,NJ,Sussex County,41.21065,-74.69155,29.71,63.7,49.5
+5110918,Bushwick,NY,Kings County,40.69427,-73.91875,29.72,63.7,49.5
+5118013,Fresh Pond Junction,NY,Queens County,40.70399,-73.89153,29.70,63.7,49.5
+5118730,Glenwood Park,NY,Orange County,41.51343,-74.04986,29.71,63.7,49.5
+5115809,East Coldenham,NY,Orange County,41.51954,-74.10876,29.78,63.8,49.6
+5119223,Great Neck Gardens,NY,Nassau County,40.79722,-73.72389,29.79,63.8,49.7
+5119235,Great Neck Estates,NY,Nassau County,40.78705,-73.73680,29.79,63.8,49.6
+5123094,Kaisertown,NY,Orange County,41.50732,-74.28404,29.79,63.8,49.6
+6332030,Medgar Evers Houses,NY,Kings County,40.68667,-73.94028,29.78,63.8,49.6
+5097619,Elmora,NJ,Union County,40.66232,-74.22737,29.82,63.9,49.7
+8436484,Gowanus,NY,Kings County,40.67328,-73.99037,29.84,63.9,49.7
+4836464,Hunting Ridge,CT,Western Connecticut Planning Region,41.12399,-73.57207,29.86,64.0,49.8
+5143308,Washington Heights,NY,Orange County,41.47009,-74.41571,29.86,64.0,49.8
+5096674,Clearwater,NJ,Sussex County,41.02788,-74.71211,29.91,64.1,49.9
+5105653,Union Square,NJ,Union County,40.65871,-74.20237,29.91,64.1,49.8
+6696479,Prospect Heights,NY,Kings County,40.67751,-73.96769,29.90,64.1,49.8
+7250691,Kew Gardens Hills,NY,Queens County,40.73002,-73.82340,29.94,64.1,49.9
+5103517,Roseville,NJ,Sussex County,40.95760,-74.69155,29.97,64.2,49.9
+5108554,Bedford-Stuyvesant,NY,Kings County,40.68344,-73.94125,29.97,64.2,50.0
+5118630,Glen Cove Landing,NY,Nassau County,40.86288,-73.65402,29.96,64.2,49.9
+5118670,Glendale,NY,Queens County,40.70149,-73.88680,29.97,64.2,49.9
+5131644,Plandome Manor,NY,Nassau County,40.81621,-73.69735,29.98,64.2,50.0
+5100308,Landing,NJ,Morris County,40.90510,-74.66516,30.02,64.3,50.0
+5101964,Northrup,NJ,Sussex County,41.13621,-74.71711,30.02,64.3,50.0
+5103503,Roselle Park,NJ,Union County,40.66455,-74.26431,30.02,64.3,50.0
+5114184,Cross River,NY,Westchester County,41.26232,-73.61457,30.01,64.3,50.0
+5117575,Forest Hills,NY,Queens County,40.71621,-73.85014,30.00,64.3,50.0
+5130638,Parsons Beach,NY,Queens County,40.77205,-73.75124,30.01,64.3,50.0
+7188861,Keystone Park,NY,Orange County,41.47306,-74.41472,30.02,64.3,50.0
+5105113,Succasunna,NJ,Morris County,40.86843,-74.64044,30.07,64.4,50.1
+5123281,Kensington,NY,Nassau County,40.79343,-73.72208,30.04,64.4,50.1
+5131289,Pilgrim Corners,NY,Orange County,41.46148,-74.44349,30.06,64.4,50.1
+11838898,Pomonok,NY,Queens County,40.73333,-73.81250,30.07,64.4,50.1
+11838929,Electchester,NY,Queens County,40.73333,-73.81250,30.07,64.4,50.1
+5096004,Brookside,NJ,Morris County,40.79427,-74.56794,30.09,64.5,50.2
+5101785,New Vernon,NJ,Morris County,40.74586,-74.49919,30.12,64.5,50.2
+5108219,Beacon,NY,Dutchess County,41.50482,-73.96958,30.10,64.5,50.2
+5108837,Berea,NY,Orange County,41.52426,-74.17959,30.11,64.5,50.2
+5126421,McLaughlin Acres,NY,Putnam County,41.37176,-73.70235,30.12,64.5,50.2
+5130561,Park Slope,NY,Kings County,40.67010,-73.98597,30.11,64.5,50.2
+4840310,Palmers Hill,CT,Western Connecticut Planning Region,41.06371,-73.56596,30.15,64.6,50.2
+5113243,Coldenham,NY,Orange County,41.52565,-74.15292,30.15,64.6,50.3
+5131642,Plandome,NY,Nassau County,40.80677,-73.70346,30.15,64.6,50.3
+7626249,Stuyvesant Heights,NY,Kings County,40.68266,-73.93402,30.16,64.6,50.3
+5095070,Aldene,NJ,Union County,40.66344,-74.27292,30.19,64.7,50.3
+5099290,Hopatcong Heights,NJ,Sussex County,40.92065,-74.67822,30.20,64.7,50.3
+5101775,New Providence,NJ,Union County,40.69843,-74.40154,30.18,64.7,50.3
+5119226,Great Neck Plaza,NY,Nassau County,40.78677,-73.72652,30.19,64.7,50.3
+5133143,Purdys,NY,Westchester County,41.32593,-73.65513,30.21,64.7,50.3
+5102851,Port Johnson,NJ,Hudson County,40.65233,-74.11625,30.23,64.8,50.4
+7201415,Knolls Trailer Court,NY,Putnam County,41.39250,-73.72444,30.23,64.8,50.4
+5100622,Long Hill,NJ,Morris County,40.70788,-74.42960,30.29,64.9,50.5
+5102712,Pioneer Homes,NJ,Union County,40.65177,-74.18348,30.30,64.9,50.5
+5130629,Parkside,NY,Queens County,40.71066,-73.85097,30.30,64.9,50.5
+5131643,Plandome Heights,NY,Nassau County,40.80260,-73.70430,30.31,64.9,50.5
+5137448,Scotts Corner,NY,Orange County,41.52565,-74.20070,30.29,64.9,50.5
+5100369,Ledgewood,NJ,Morris County,40.88121,-74.65599,30.34,65.0,50.6
+5101633,Murray Hill,NJ,Union County,40.69538,-74.40098,30.35,65.0,50.6
+5115258,Douglaston,NY,Queens County,40.76871,-73.74708,30.32,65.0,50.5
+5126874,Milburn,NY,Orange County,41.50176,-74.34515,30.35,65.0,50.6
+6332488,Forest Hills Gardens,NY,Queens County,40.71472,-73.84028,30.35,65.0,50.6
+4841773,Roxbury,CT,Western Connecticut Planning Region,41.08926,-73.56040,30.38,65.1,50.6
+5104643,Shippenport,NJ,Morris County,40.89843,-74.66905,30.40,65.1,50.7
+5110948,Butlerville,NY,Westchester County,41.34926,-73.67235,30.38,65.1,50.6
+7199899,Brookside Senior Citizen Cooperative,NY,Putnam County,41.48972,-73.90222,30.38,65.1,50.6
+5097603,Elizabethport,NJ,Union County,40.65010,-74.18709,30.43,65.2,50.7
+5129556,Oakland Gardens,NY,Queens County,40.75399,-73.76597,30.43,65.2,50.7
+5100430,Liberty Square,NJ,Union County,40.65010,-74.19376,30.46,65.3,50.8
+5102768,Pleasantville,NJ,Morris County,40.73316,-74.48765,30.46,65.3,50.8
+4839983,Old Greenwich,CT,Western Connecticut Planning Region,41.02287,-73.56485,30.51,65.4,50.9
+5095605,Bergen Point,NJ,Hudson County,40.64760,-74.14125,30.52,65.4,50.9
+5097020,Cranford Junction,NJ,Union County,40.66205,-74.29126,30.51,65.4,50.8
+5134653,Russell Gardens,NY,Nassau County,40.78121,-73.72458,30.53,65.4,50.9
+6332031,Brevoort Houses,NY,Kings County,40.68028,-73.92389,30.51,65.4,50.8
+11838942,South Slope,NY,Kings County,40.66300,-73.99000,30.53,65.4,50.9
+5095321,Augusta,NJ,Sussex County,41.12899,-74.72822,30.55,65.5,50.9
+5098423,Glen Alpin,NJ,Morris County,40.75427,-74.52627,30.57,65.5,51.0
+5118005,Fresh Meadows,NY,Queens County,40.73482,-73.79347,30.57,65.5,50.9
+5123344,Kew Gardens,NY,Queens County,40.71427,-73.83097,30.63,65.6,51.1
+5136345,Sarles Corners,NY,Westchester County,41.18426,-73.56929,30.61,65.6,51.0
+4836075,High Ridge,CT,Western Connecticut Planning Region,41.16426,-73.56346,30.64,65.7,51.1
+4841478,Ridgeway,CT,Western Connecticut Planning Region,41.06676,-73.55568,30.67,65.7,51.1
+5105006,Staten Island Junction,NJ,Union County,40.65899,-74.28709,30.66,65.7,51.1
+5121319,Horseshoe Hill,NY,Westchester County,41.19621,-73.57207,30.65,65.7,51.1
+5127353,Montgomery,NY,Orange County,41.52759,-74.23682,30.67,65.7,51.1
+4836074,High Ridge,CT,Western Connecticut Planning Region,41.16898,-73.56374,30.69,65.8,51.1
+5125766,Manhasset,NY,Nassau County,40.79788,-73.69957,30.71,65.8,51.2
+5132152,Pound Ridge,NY,Westchester County,41.20871,-73.57485,30.73,65.8,51.2
+5140849,Thomaston,NY,Nassau County,40.78621,-73.71374,30.70,65.8,51.2
+7176891,Meadow Winds,NY,Orange County,41.53083,-74.07806,30.70,65.8,51.2
+11838936,Greenwood Heights,NY,Kings County,40.65875,-73.99964,30.69,65.8,51.1
+5134201,Rockville,NY,Orange County,41.48454,-74.41571,30.74,65.9,51.2
+6331907,Richmond Terrace Houses,NY,Richmond County,40.64611,-74.08750,30.76,65.9,51.3
+5101611,Mravlag Manor,NJ,Union County,40.64677,-74.21292,30.79,66.0,51.3
+5103500,Roselle,NJ,Union County,40.65223,-74.25882,30.79,66.0,51.3
+5114207,Croton Falls,NY,Westchester County,41.34732,-73.66096,30.78,66.0,51.3
+5141962,University Gardens,NY,Nassau County,40.77732,-73.72263,30.79,66.0,51.3
+5096772,Coleman Hollow,NJ,Morris County,40.81232,-74.60738,30.85,66.1,51.4
+5097017,Cranford,NJ,Union County,40.65844,-74.29959,30.86,66.1,51.4
+11838944,Weeksville,NY,Kings County,40.67472,-73.92583,30.83,66.1,51.4
+5101601,Mountainside,NJ,Union County,40.67232,-74.35737,30.90,66.2,51.5
+5118626,Glen Cove,NY,Nassau County,40.86232,-73.63374,30.89,66.2,51.5
+5119402,Greenville,NY,Orange County,41.36065,-74.61655,30.90,66.2,51.5
+5135152,Saint George,NY,Richmond County,40.64455,-74.08014,30.91,66.2,51.5
+5137484,Sea Cliff,NY,Nassau County,40.84899,-73.64485,30.88,66.2,51.5
+7187712,Ebbets Field Houses,NY,Kings County,40.66500,-73.95806,30.88,66.2,51.5
+8436485,Greenwood,NY,Kings County,40.65574,-73.99773,30.91,66.2,51.5
+8436493,Crown Heights,NY,Kings County,40.66797,-73.94480,30.91,66.2,51.5
+5102856,Port Morris,NJ,Morris County,40.90510,-74.68488,30.95,66.3,51.6
+5116130,Eastern Parkway,NY,Kings County,40.66917,-73.93972,30.92,66.3,51.5
+5117279,Fishkill Landing (historical),NY,Dutchess County,41.52093,-73.98292,30.97,66.4,51.6
+5128522,New Brighton,NY,Richmond County,40.64233,-74.09292,31.00,66.4,51.7
+4844519,Turn of River,CT,Western Connecticut Planning Region,41.10315,-73.54818,31.03,66.5,51.7
+5117458,Flower Hill,NY,Nassau County,40.80732,-73.68124,31.02,66.5,51.7
+5118261,Gardnertown,NY,Orange County,41.53509,-74.07014,31.04,66.5,51.7
+5132012,Port Ivory,NY,Richmond County,40.64094,-74.18014,31.04,66.5,51.7
+6332554,Hamilton Park,NY,Richmond County,40.64167,-74.09000,31.06,66.5,51.8
+7258170,Cranford,NJ,Union County,40.65647,-74.30372,31.05,66.5,51.8
+7259058,Succasunna-Kenvil,NJ,Morris County,40.85638,-74.65201,31.01,66.5,51.7
+11838924,Randall Manor,NY,Richmond County,40.64111,-74.10333,31.04,66.5,51.7
+5108220,Beacon Hills,NY,Dutchess County,41.50954,-73.92847,31.11,66.7,51.9
+5124753,Little Neck,NY,Queens County,40.76289,-73.73225,31.15,66.7,51.9
+6332555,Edwin Markham Gardens,NY,Richmond County,40.63944,-74.11667,31.11,66.7,51.9
+8449483,Ocean Hill,NY,Kings County,40.67417,-73.91167,31.14,66.7,51.9
+5099720,Ironia,NJ,Morris County,40.82288,-74.62572,31.16,66.8,51.9
+5106064,Washington Corner,NJ,Morris County,40.76816,-74.56294,31.16,66.8,51.9
+11838919,Brighton Heights,NY,Richmond County,40.64100,-74.08000,31.15,66.8,51.9
+5102408,Park Village,NJ,Union County,40.65149,-74.29070,31.21,66.9,52.0
+5110219,Broadway Junction,NY,Kings County,40.67677,-73.90014,31.22,66.9,52.0
+5113960,Crafts,NY,Putnam County,41.39232,-73.69763,31.24,66.9,52.1
+5129919,Orange Lake,NY,Orange County,41.53982,-74.09820,31.22,66.9,52.0
+5138466,Smith Corners,NY,Orange County,41.36982,-74.61488,31.22,66.9,52.0
+5142078,Utopia,NY,Queens County,40.72732,-73.78652,31.20,66.9,52.0
+4832945,Dolphin Cove,CT,Western Connecticut Planning Region,41.02593,-73.54929,31.28,67.0,52.1
+5119548,Groveville,NY,Dutchess County,41.51537,-73.93958,31.29,67.0,52.1
+5126013,Mariners Harbor,NY,Richmond County,40.63677,-74.15875,31.28,67.0,52.1
+5095470,Bayway,NJ,Union County,40.63899,-74.21237,31.32,67.1,52.2
+5123853,Lake Success,NY,Nassau County,40.77066,-73.71763,31.30,67.1,52.2
+5124049,Lattingtown,NY,Nassau County,40.89538,-73.60096,31.32,67.1,52.2
+4839785,Northfield,CT,Western Connecticut Planning Region,41.06260,-73.54235,31.38,67.2,52.3
+5110312,Brooklyn Manor,NY,Queens County,40.69483,-73.84764,31.34,67.2,52.2
+5141165,Tompkinsville,NY,Richmond County,40.63812,-74.07795,31.36,67.2,52.3
+6640032,Briarwood,NY,Queens County,40.70935,-73.81529,31.36,67.2,52.3
+8436513,Windsor Terrace,NY,Kings County,40.65391,-73.97575,31.34,67.2,52.2
+11838930,Wingate,NY,Kings County,40.66000,-73.95000,31.34,67.2,52.2
+5104833,South Netcong,NJ,Morris County,40.89315,-74.68711,31.41,67.3,52.3
+5114418,Cypress Hills,NY,Kings County,40.67705,-73.89125,31.39,67.3,52.3
+5144975,Woodhaven,NY,Queens County,40.68927,-73.85791,31.42,67.3,52.4
+8436486,Sunset Park,NY,Kings County,40.64548,-74.01241,31.42,67.3,52.4
+8436492,Prospect Lefferts Gardens,NY,Kings County,40.65898,-73.95049,31.40,67.3,52.3
+4839745,North Stamford,CT,Western Connecticut Planning Region,41.13815,-73.54346,31.43,67.4,52.4
+5106152,Wawayanda,NJ,Sussex County,41.01149,-74.73822,31.44,67.4,52.4
+5127722,Mount Hope,NY,Orange County,41.44454,-74.52183,31.43,67.4,52.4
+5128156,Munsey Park,NY,Nassau County,40.79871,-73.67985,31.46,67.4,52.4
+5133825,Richmond Hill,NY,Queens County,40.69983,-73.83125,31.47,67.4,52.5
+5143939,West New Brighton,NY,Richmond County,40.63455,-74.11209,31.46,67.4,52.4
+5095576,Benders Corner,NJ,Union County,40.68038,-74.41126,31.52,67.5,52.5
+5098757,Halsey,NJ,Sussex County,41.09704,-74.74850,31.49,67.5,52.5
+5107821,Balmville,NY,Orange County,41.53482,-74.01486,31.50,67.5,52.5
+5132028,Port Richmond,NY,Richmond County,40.63316,-74.13653,31.52,67.5,52.5
+6332461,Rutland Plaza,NY,Kings County,40.66333,-73.92806,31.52,67.5,52.5
+7176902,Orange Lake Mobile Home Park,NY,Orange County,41.54528,-74.12806,31.52,67.5,52.5
+5112738,City Line,NY,Kings County,40.67621,-73.88708,31.54,67.6,52.6
+4843564,Stamford,CT,Western Connecticut Planning Region,41.05343,-73.53873,31.62,67.7,52.7
+5106331,Westfield,NJ,Union County,40.65899,-74.34737,31.58,67.7,52.6
+5107338,Arlington,NY,Richmond County,40.63233,-74.16514,31.59,67.7,52.7
+5098358,Garwood,NJ,Union County,40.65177,-74.32293,31.65,67.8,52.7
+5106127,Washingtonville,NJ,Sussex County,41.09787,-74.75100,31.62,67.8,52.7
+5116464,Elm Park,NY,Richmond County,40.63149,-74.14875,31.63,67.8,52.7
+5137451,Scotts Corners,NY,Westchester County,41.18926,-73.55068,31.63,67.8,52.7
+7315292,Byram Center,NJ,Sussex County,40.93989,-74.71707,31.62,67.8,52.7
+11838912,Jamaica Hills,NY,Queens County,40.71278,-73.79917,31.63,67.8,52.7
+5110234,Brockway,NY,Dutchess County,41.53065,-73.97764,31.69,67.9,52.8
+5121432,Howells,NY,Orange County,41.47954,-74.46516,31.71,67.9,52.8
+11838928,Ward Hill,NY,Richmond County,40.63333,-74.08250,31.67,67.9,52.8
+5106496,Winfield,NJ,Union County,40.64260,-74.28543,31.74,68.0,52.9
+5117378,Flatbush,NY,Kings County,40.65205,-73.95903,31.72,68.0,52.9
+5143010,Waccabuc,NY,Westchester County,41.29065,-73.59540,31.73,68.0,52.9
+4843278,South End,CT,Western Connecticut Planning Region,41.03982,-73.53707,31.79,68.1,53.0
+5101848,Newton,NJ,Sussex County,41.05815,-74.75267,31.79,68.1,53.0
+5129731,Old Place,NY,Richmond County,40.63038,-74.18598,31.79,68.1,53.0
+5138849,South Glenwood Landing,NY,Nassau County,40.82288,-73.64680,31.80,68.1,53.0
+5107656,Baileyville,NY,Orange County,41.47232,-74.48349,31.80,68.2,53.0
+5110446,Brownsville,NY,Kings County,40.66094,-73.92014,31.82,68.2,53.0
+5118729,Glenwood Landing,NY,Nassau County,40.83066,-73.63874,31.84,68.2,53.1
+5099273,Homestead Park,NJ,Morris County,40.69010,-74.45015,31.89,68.3,53.1
+5112727,Circleville,NY,Orange County,41.51426,-74.38349,31.89,68.3,53.1
+5119624,Gulfport,NY,Richmond County,40.62983,-74.19570,31.86,68.3,53.1
+5139974,Strathmore,NY,Nassau County,40.79205,-73.67735,31.85,68.3,53.1
+5142145,Van Burenville,NY,Orange County,41.49870,-74.42766,31.90,68.3,53.2
+6332462,Marcus Garvey Village,NY,Kings County,40.66306,-73.91111,31.86,68.3,53.1
+11838926,Stapleton Heights,NY,Richmond County,40.63014,-74.08444,31.88,68.3,53.1
+4839483,Newfield,CT,Western Connecticut Planning Region,41.10704,-73.53123,31.92,68.4,53.2
+5095912,Branchville,NJ,Sussex County,41.14649,-74.75239,31.92,68.4,53.2
+5100609,Logansville,NJ,Morris County,40.72593,-74.52182,31.94,68.4,53.2
+5118682,Glenham,NY,Dutchess County,41.52176,-73.92653,31.94,68.4,53.2
+5123280,Kensington,NY,Kings County,40.64621,-73.97069,31.92,68.4,53.2
+5095195,Andover,NJ,Sussex County,40.98593,-74.74211,31.99,68.5,53.3
+9669815,Hollis Hills,NY,Queens County,40.73250,-73.75417,31.96,68.5,53.3
+11838940,Prospect Park South,NY,Kings County,40.64611,-73.96722,31.98,68.5,53.3
+5095196,Andover Junction,NJ,Sussex County,40.99704,-74.74572,32.01,68.6,53.3
+5110302,Brooklyn,NY,Kings County,40.65010,-73.94958,32.00,68.6,53.3
+5113291,Collabar,NY,Orange County,41.53426,-74.31682,32.03,68.6,53.4
+5116792,Fair Oaks,NY,Orange County,41.50704,-74.41016,32.00,68.6,53.3
+7176903,Holiday Mobile Home Park,NY,Orange County,41.55250,-74.14222,32.00,68.6,53.3
+5095372,Balesville,NJ,Sussex County,41.10426,-74.75961,32.08,68.7,53.5
+5140675,Terrace Heights,NY,Queens County,40.72149,-73.76930,32.07,68.7,53.4
+5282206,Belltown,CT,Western Connecticut Planning Region,41.07704,-73.52873,32.04,68.7,53.4
+7177188,Surrey Estates,NY,Queens County,40.73444,-73.74806,32.06,68.7,53.4
+7258005,Berkeley Heights,NJ,Union County,40.67642,-74.42442,32.07,68.7,53.5
+5095617,Berkeley Heights,NJ,Union County,40.68343,-74.44265,32.10,68.8,53.5
+5115843,East Flatbush,NY,Kings County,40.65371,-73.93042,32.10,68.8,53.5
+5119049,Graniteville,NY,Richmond County,40.62483,-74.14848,32.09,68.8,53.5
+5125041,Locust Valley,NY,Nassau County,40.87593,-73.59707,32.10,68.8,53.5
+11838911,Jamaica Estates,NY,Queens County,40.71782,-73.77429,32.11,68.8,53.5
+5101701,Netcong,NJ,Morris County,40.89899,-74.70655,32.16,68.9,53.6
+5104986,Stanhope,NJ,Sussex County,40.90288,-74.70905,32.17,68.9,53.6
+5108161,Bay Ridge,NY,Kings County,40.63399,-74.01458,32.18,68.9,53.6
+5139465,Stapleton,NY,Richmond County,40.62649,-74.07764,32.16,68.9,53.6
+11811526,South Richmond Hill,NY,Queens County,40.69066,-73.82538,32.18,68.9,53.6
+4835025,Glenbrook,CT,Western Connecticut Planning Region,41.06482,-73.52623,32.21,69.0,53.7
+5100594,Lockwood,NJ,Sussex County,40.92065,-74.71933,32.19,69.0,53.7
+5101073,Mendham,NJ,Morris County,40.77593,-74.60071,32.21,69.0,53.7
+5106392,Whitehall,NJ,Sussex County,40.96454,-74.73933,32.22,69.0,53.7
+5133788,Richardsville,NY,Putnam County,41.46370,-73.77513,32.18,69.0,53.6
+7176904,Bel Air Mobile Home Park,NY,Orange County,41.55556,-74.14417,32.22,69.0,53.7
+4843508,Springdale,CT,Western Connecticut Planning Region,41.08787,-73.52429,32.26,69.1,53.8
+5096286,Carey,NJ,Morris County,40.85565,-74.67849,32.23,69.1,53.7
+5105771,Van Dorans Mills,NJ,Somerset County,40.73149,-74.54071,32.26,69.1,53.8
+5115985,East New York,NY,Kings County,40.66677,-73.88236,32.23,69.1,53.7
+5117111,Finchville,NY,Orange County,41.42787,-74.57127,32.25,69.1,53.8
+7176886,Hudson Valley Mobile Home Park,NY,Orange County,41.54528,-74.00972,32.26,69.1,53.8
+5109840,Boutonville,NY,Westchester County,41.25704,-73.56457,32.28,69.2,53.8
+5114135,Cronomer Valley,NY,Orange County,41.55287,-74.06320,32.30,69.2,53.8
+5118642,Glen Head,NY,Nassau County,40.83538,-73.62374,32.31,69.2,53.9
+5120824,Hillside,NY,Queens County,40.70788,-73.78680,32.28,69.2,53.8
+11838951,Beverly Square East,NY,Kings County,40.64167,-73.96500,32.31,69.2,53.8
+11838952,Beverly Square West,NY,Kings County,40.64167,-73.96500,32.31,69.2,53.8
+5144070,Westerleigh,NY,Richmond County,40.62121,-74.13181,32.35,69.3,53.9
+5109790,Borough Park,NY,Kings County,40.63399,-73.99681,32.38,69.4,54.0
+5123286,Kent Cliffs,NY,Putnam County,41.45509,-73.75402,32.38,69.4,54.0
+5129093,North Hills,NY,Nassau County,40.78093,-73.67652,32.39,69.4,54.0
+4842799,Sellecks Corners,CT,Western Connecticut Planning Region,41.18537,-73.53401,32.42,69.5,54.0
+5101138,Meyersville,NJ,Morris County,40.68982,-74.47043,32.45,69.5,54.1
+5102237,Osborn Mills,NJ,Morris County,40.72177,-74.53071,32.45,69.5,54.1
+5116098,East Walden,NY,Orange County,41.55870,-74.15765,32.44,69.5,54.1
+5127543,Morris Park,NY,Queens County,40.69038,-73.81597,32.45,69.5,54.1
+5133273,Queens,NY,Queens County,40.68149,-73.83652,32.43,69.5,54.0
+5134417,Roslyn Estates,NY,Nassau County,40.79427,-73.66041,32.44,69.5,54.1
+5117746,Fostertown,NY,Orange County,41.55343,-74.04542,32.47,69.6,54.1
+5134419,Roslyn Harbor,NY,Nassau County,40.81649,-73.63707,32.47,69.6,54.1
+5105083,Stony Hill,NJ,Union County,40.67038,-74.42737,32.52,69.7,54.2
+5130334,Ozone Park,NY,Queens County,40.67677,-73.84375,32.53,69.7,54.2
+4840947,Ponus,CT,Western Connecticut Planning Region,41.12676,-73.51985,32.59,69.8,54.3
+4842985,Shippan Point,CT,Western Connecticut Planning Region,41.02787,-73.52373,32.58,69.8,54.3
+5121026,Hollis,NY,Queens County,40.71344,-73.76708,32.58,69.8,54.3
+5134415,Roslyn,NY,Nassau County,40.79982,-73.65096,32.58,69.8,54.3
+11838953,Ditmas Park,NY,Kings County,40.63889,-73.96111,32.55,69.8,54.3
+5101534,Mount Pisgah,NJ,Sussex County,41.15093,-74.76517,32.62,69.9,54.4
+5104473,Scotch Plains,NJ,Union County,40.65538,-74.38987,32.62,69.9,54.4
+5112956,Clifton,NY,Richmond County,40.62010,-74.07709,32.61,69.9,54.3
+5119566,Grymes Hill,NY,Richmond County,40.61872,-74.09348,32.62,69.9,54.4
+5118650,Glen Oaks,NY,Queens County,40.74705,-73.71152,32.69,70.0,54.5
+5122520,Jamaica,NY,Queens County,40.69149,-73.80569,32.67,70.0,54.5
+5130611,Parkville,NY,Kings County,40.63316,-73.97847,32.68,70.0,54.5
+5143066,Walden,NY,Orange County,41.56120,-74.18848,32.69,70.0,54.5
+5100506,Linden,NJ,Union County,40.62205,-74.24459,32.71,70.1,54.5
+5133271,Queens Village,NY,Queens County,40.72677,-73.74152,32.69,70.1,54.5
+5097004,Cranberry Lake,NJ,Sussex County,40.95426,-74.74655,32.78,70.2,54.6
+5102751,Pleasant Plains,NJ,Morris County,40.69760,-74.49710,32.76,70.2,54.6
+5108202,Bayville,NY,Nassau County,40.91065,-73.56207,32.75,70.2,54.6
+5140222,Sunnyside,NY,Richmond County,40.61622,-74.10375,32.75,70.2,54.6
+7258078,Carmel Hamlet,NY,Putnam County,41.41485,-73.68524,32.76,70.2,54.6
+5119060,Grant Corner,NY,Westchester County,41.31898,-73.59096,32.83,70.3,54.7
+5137984,Shin Hollow,NY,Orange County,41.40482,-74.61544,32.80,70.3,54.7
+5111561,Carmel Hills,NY,Putnam County,41.40454,-73.67069,32.84,70.4,54.7
+5136094,Salem Center,NY,Westchester County,41.32926,-73.59818,32.85,70.4,54.8
+11838910,Holliswood,NY,Queens County,40.71119,-73.76249,32.85,70.4,54.7
+5096655,Clark,NJ,Union County,40.63000,-74.31000,32.90,70.5,54.8
+5100769,Madisonville,NJ,Somerset County,40.71955,-74.54043,32.89,70.5,54.8
+5104946,Springdale,NJ,Sussex County,41.02038,-74.76905,32.92,70.5,54.9
+5111744,Castleton Corners,NY,Richmond County,40.61316,-74.12236,32.92,70.5,54.9
+5117814,Fox Hills,NY,Richmond County,40.61510,-74.08459,32.91,70.5,54.9
+11838943,Spring Creek,NY,Kings County,40.65873,-73.87460,32.91,70.5,54.8
+5098561,Grasselli,NJ,Union County,40.61510,-74.20876,32.94,70.6,54.9
+5108677,Bellaire,NY,Queens County,40.71399,-73.75402,32.97,70.6,54.9
+11838923,Meiers Corners,NY,Richmond County,40.61250,-74.13028,32.95,70.6,54.9
+4840728,Pinneys Corners,CT,Western Connecticut Planning Region,41.18648,-73.52262,33.01,70.7,55.0
+5109554,Bloomfield,NY,Richmond County,40.61260,-74.17820,32.99,70.7,55.0
+5111760,Castle Point,NY,Dutchess County,41.54620,-73.95958,32.98,70.7,55.0
+5116113,East Woods,NY,Westchester County,41.21121,-73.53096,32.98,70.7,55.0
+6332510,Breukelen Houses,NY,Kings County,40.65056,-73.89417,33.00,70.7,55.0
+4845548,Westcott (historical),CT,Western Connecticut Planning Region,41.04899,-73.51151,33.05,70.8,55.1
+5104773,Somersetin,NJ,Somerset County,40.74010,-74.57627,33.05,70.8,55.1
+5117663,Fort Hamilton,NY,Kings County,40.61872,-74.03320,33.02,70.8,55.0
+5126226,Matinecock,NY,Nassau County,40.87621,-73.57651,33.05,70.8,55.1
+11523615,Lindenwood,NY,Queens County,40.66479,-73.85302,33.03,70.8,55.1
+5095965,Brighton,NJ,Sussex County,40.98510,-74.76350,33.09,70.9,55.1
+5114657,Deans Corner,NY,Putnam County,41.37648,-73.63457,33.07,70.9,55.1
+5115614,Dyker Heights,NY,Kings County,40.62149,-74.00958,33.08,70.9,55.1
+5119398,Greenvale,NY,Nassau County,40.81066,-73.62846,33.07,70.9,55.1
+5134391,Rosebank,NY,Richmond County,40.61399,-74.06625,33.09,70.9,55.2
+11838902,Tudor Village,NY,Queens County,40.67020,-73.83832,33.06,70.9,55.1
+11838933,Farragut,NY,Kings County,40.63690,-73.93570,33.10,70.9,55.2
+4845838,Willisville (historical),CT,Western Connecticut Planning Region,41.05454,-73.50957,33.12,71.0,55.2
+7176907,Old Orchard Trailer Park,NY,Orange County,41.56750,-74.19611,33.15,71.0,55.3
+5111937,Cedar Manor,NY,Queens County,40.69066,-73.79041,33.16,71.1,55.3
+5134881,Saint Andrew,NY,Orange County,41.56926,-74.14542,33.16,71.1,55.3
+5141732,Twin Lakes Village,NY,Westchester County,41.29926,-73.56985,33.18,71.1,55.3
+11838934,Fiske Terrace,NY,Kings County,40.62917,-73.96111,33.19,71.1,55.3
+5105489,Tremley,NJ,Union County,40.61316,-74.22987,33.20,71.2,55.3
+5134420,Roslyn Heights,NY,Nassau County,40.78871,-73.64735,33.21,71.2,55.3
+5138981,South Salem,NY,Westchester County,41.27232,-73.55290,33.23,71.2,55.4
+5141510,Truesdale Lake,NY,Westchester County,41.28371,-73.55957,33.22,71.2,55.4
+7176894,Chadwick Estates,NY,Orange County,41.56611,-74.06389,33.20,71.2,55.3
+5098412,Gillette,NJ,Morris County,40.67399,-74.46599,33.27,71.3,55.4
+5125768,Manhasset Hills,NY,Nassau County,40.75927,-73.67985,33.27,71.3,55.4
+5129665,Old Brookville,NY,Nassau County,40.83204,-73.60485,33.27,71.3,55.4
+5098055,Flanders,NJ,Morris County,40.84565,-74.69488,33.32,71.4,55.5
+5110718,Bulls Head,NY,Richmond County,40.60705,-74.16209,33.33,71.4,55.6
+5111412,Canarsie,NY,Kings County,40.64372,-73.90069,33.30,71.4,55.5
+5116570,Emerson Hill,NY,Richmond County,40.60872,-74.09598,33.30,71.4,55.5
+5119670,Guymard,NY,Orange County,41.42898,-74.59877,33.31,71.4,55.5
+5126780,Middle Hope,NY,Orange County,41.56009,-74.00320,33.34,71.4,55.6
+5103075,Ralston,NJ,Morris County,40.77121,-74.62516,33.38,71.5,55.6
+5112386,Chelsea,NY,Dutchess County,41.55370,-73.96681,33.38,71.5,55.6
+5113460,Concord,NY,Richmond County,40.60816,-74.08431,33.39,71.5,55.6
+5117274,Fishkill,NY,Dutchess County,41.53565,-73.89903,33.35,71.5,55.6
+5097830,Fanwood,NJ,Union County,40.64094,-74.38348,33.41,71.6,55.7
+5105699,Union Village,NJ,Union County,40.66677,-74.45543,33.43,71.6,55.7
+5107015,Allen Corners,NY,Putnam County,41.47065,-73.74874,33.39,71.6,55.7
+5110720,Bullville,NY,Orange County,41.54426,-74.36154,33.40,71.6,55.7
+5125838,Maple Glen,NY,Orange County,41.50843,-74.46544,33.43,71.6,55.7
+7187708,Spring Creek Towers,NY,Kings County,40.64833,-73.88028,33.44,71.6,55.7
+4838752,Millville (historical),CT,Western Connecticut Planning Region,41.11843,-73.50207,33.47,71.7,55.8
+5095767,Blaziers Corner,NJ,Somerset County,40.72038,-74.55849,33.45,71.7,55.7
+5134411,Roseton,NY,Orange County,41.55843,-73.98403,33.46,71.7,55.8
+5097370,Duttonville,NJ,Sussex County,41.35148,-74.68600,33.50,71.8,55.8
+5098270,Free Acres,NJ,Union County,40.66066,-74.44376,33.51,71.8,55.8
+5126505,Meads Corners,NY,Putnam County,41.48370,-73.76847,33.50,71.8,55.8
+5137517,Searingtown,NY,Nassau County,40.77482,-73.65568,33.49,71.8,55.8
+5108693,Bellerose Terrace,NY,Nassau County,40.72066,-73.72596,33.54,71.9,55.9
+5128573,New Vernon,NY,Orange County,41.50176,-74.48433,33.54,71.9,55.9
+5129147,North New Hyde Park,NY,Nassau County,40.74316,-73.69319,33.55,71.9,55.9
+5130102,Otisville,NY,Orange County,41.47343,-74.53849,33.53,71.9,55.9
+5138950,South Ozone Park,NY,Queens County,40.67010,-73.81902,33.57,71.9,55.9
+5121353,Hortontown,NY,Putnam County,41.49870,-73.79513,33.58,72.0,56.0
+5124258,Leptondale,NY,Orange County,41.57454,-74.09514,33.62,72.0,56.0
+5134861,Saint Albans,NY,Queens County,40.69844,-73.76069,33.61,72.0,56.0
+5144658,Willowbrook,NY,Richmond County,40.60316,-74.13848,33.59,72.0,56.0
+7258122,Clark,NJ,Union County,40.62021,-74.31370,33.61,72.0,56.0
+8436487,Mapleton,NY,Kings County,40.61868,-73.98013,33.62,72.0,56.0
+11838914,Old Howard Beach,NY,Queens County,40.65960,-73.84340,33.58,72.0,56.0
+11838955,Howard Park,NY,Queens County,40.65960,-73.84340,33.58,72.0,56.0
+4843994,Talmadge Hill,CT,Western Connecticut Planning Region,41.11871,-73.49901,33.63,72.1,56.1
+5101649,Myrtle Grove,NJ,Sussex County,41.10732,-74.78933,33.63,72.1,56.1
+5119086,Grasmere,NY,Richmond County,40.60427,-74.08709,33.64,72.1,56.1
+5141423,Tristates,NY,Orange County,41.36065,-74.68183,33.66,72.1,56.1
+6332493,Cedar Manor Houses,NY,Queens County,40.68500,-73.78472,33.65,72.1,56.1
+5111576,Carmel,NY,Putnam County,41.43009,-73.68013,33.68,72.2,56.1
+5115312,Drewville Heights,NY,Putnam County,41.39204,-73.63596,33.67,72.2,56.1
+11838916,South Jamaica,NY,Queens County,40.68085,-73.79188,33.68,72.2,56.1
+11838922,Manor Heights,NY,Richmond County,40.60167,-74.12056,33.71,72.2,56.2
+5108692,Bellerose,NY,Nassau County,40.72427,-73.71513,33.72,72.3,56.2
+5126968,Mill Neck,NY,Nassau County,40.88704,-73.55512,33.73,72.3,56.2
+7258952,Scotch Plains,NJ,Union County,40.63284,-74.37389,33.75,72.3,56.3
+5099388,Huntsville,NJ,Sussex County,40.98038,-74.77544,33.77,72.4,56.3
+5128571,New Utrecht,NY,Kings County,40.61316,-73.99597,33.79,72.4,56.3
+8436488,Midwood,NY,Kings County,40.61901,-73.96539,33.81,72.4,56.3
+5105491,Tremley Point,NJ,Union County,40.60177,-74.20487,33.84,72.5,56.4
+5115904,East Hills,NY,Nassau County,40.79371,-73.62707,33.83,72.5,56.4
+5125037,Locust Manor,NY,Queens County,40.68427,-73.77930,33.85,72.5,56.4
+5137528,Searsville,NY,Orange County,41.56370,-74.30710,33.86,72.5,56.4
+5095409,Basking Ridge,NJ,Somerset County,40.70621,-74.54932,33.90,72.6,56.5
+5095626,Bernardsville,NJ,Somerset County,40.71871,-74.56932,33.90,72.6,56.5
+5112387,Chelsea,NY,Richmond County,40.60066,-74.19487,33.87,72.6,56.4
+5121407,Howard Beach,NY,Queens County,40.65788,-73.83625,33.86,72.6,56.4
+5123827,Lake Osiris Colony,NY,Orange County,41.57954,-74.16820,33.90,72.6,56.5
+5142379,Vista,NY,Westchester County,41.20232,-73.51012,33.88,72.6,56.5
+5120595,Herricks,NY,Nassau County,40.75538,-73.66680,33.95,72.7,56.6
+5124302,Lewisboro,NY,Westchester County,41.23815,-73.52262,33.91,72.7,56.5
+4839610,Noroton Heights,CT,Western Connecticut Planning Region,41.07510,-73.49179,33.97,72.8,56.6
+5103055,Rahway,NJ,Union County,40.60816,-74.27765,33.97,72.8,56.6
+5120853,Hillside Manor,NY,Nassau County,40.75038,-73.67291,33.95,72.8,56.6
+7184842,Keshaechquereren (historical),NY,Kings County,40.62278,-73.93722,33.99,72.8,56.7
+4839319,New Canaan,CT,Western Connecticut Planning Region,41.14676,-73.49484,34.01,72.9,56.7
+5106143,Waterloo,NJ,Sussex County,40.91510,-74.75433,34.03,72.9,56.7
+5117714,Fort Wadsworth,NY,Richmond County,40.60113,-74.05738,34.03,72.9,56.7
+5121548,Huguenot,NY,Orange County,41.41787,-74.63099,34.00,72.9,56.7
+7176869,Highridge Estates Mobile Home Park,NY,Orange County,41.40833,-74.64250,34.02,72.9,56.7
+11839034,Ramblersville,NY,Queens County,40.65713,-73.83136,34.03,72.9,56.7
+5106857,Albertson,NY,Nassau County,40.77343,-73.64318,34.05,73.0,56.7
+5130364,Paerdegat,NY,Kings County,40.62972,-73.90667,34.09,73.0,56.8
+7315331,Merritt Park,NY,Dutchess County,41.53848,-73.87238,34.08,73.0,56.8
+5107374,Arrochar,NY,Richmond County,40.59844,-74.07264,34.12,73.1,56.9
+5117388,Flatlands,NY,Kings County,40.62122,-73.93486,34.14,73.1,56.9
+5117438,Floral Park,NY,Nassau County,40.72371,-73.70485,34.11,73.1,56.8
+4839609,Noroton,CT,Western Connecticut Planning Region,41.06454,-73.48873,34.16,73.2,56.9
+5100760,Madison Hill,NJ,Union County,40.61121,-74.30876,34.14,73.2,56.9
+5105044,Stirling,NJ,Morris County,40.67205,-74.49488,34.17,73.2,56.9
+5128514,New Hyde Park,NY,Nassau County,40.73510,-73.68791,34.14,73.2,56.9
+4841465,Richards Corner,CT,Western Connecticut Planning Region,41.17065,-73.49512,34.22,73.3,57.0
+5097096,Culvers Inlet,NJ,Sussex County,41.16871,-74.79211,34.18,73.3,57.0
+5129768,Old Town Station,NY,Richmond County,40.59594,-74.08709,34.22,73.3,57.0
+5141013,Tilly Foster,NY,Putnam County,41.41648,-73.64930,34.22,73.3,57.0
+5128249,Myers Grove,NY,Orange County,41.44648,-74.60155,34.27,73.4,57.1
+5128566,New Springville,NY,Richmond County,40.59344,-74.16320,34.28,73.4,57.1
+5129201,North Salem,NY,Westchester County,41.33482,-73.57124,34.26,73.4,57.1
+6332457,Bay View Houses,NY,Kings County,40.63361,-73.88611,34.24,73.4,57.1
+7176870,Lakewood Estates Mobile Home Park,NY,Orange County,41.40667,-74.65000,34.24,73.4,57.1
+5096057,Budd Lake,NJ,Morris County,40.87121,-74.73405,34.28,73.5,57.1
+5098485,Goodmans Crossing,NJ,Union County,40.61538,-74.33959,34.31,73.5,57.2
+5108111,Bath Beach,NY,Kings County,40.60455,-74.00431,34.28,73.5,57.1
+5102720,Plainfield,NJ,Union County,40.63371,-74.40737,34.36,73.6,57.3
+5136370,Savilton,NY,Orange County,41.58315,-74.06848,34.35,73.6,57.2
+5141320,Travis,NY,Richmond County,40.59316,-74.18792,34.36,73.6,57.3
+7310139,Georgetown,NY,Kings County,40.62400,-73.91350,34.33,73.6,57.2
+5110094,Brewster Heights,NY,Putnam County,41.40621,-73.63263,34.42,73.8,57.4
+5119843,Hamilton Beach,NY,Queens County,40.65233,-73.82736,34.42,73.8,57.4
+5124496,Linden-Park,NY,Richmond County,40.59233,-74.09125,34.45,73.8,57.4
+5144829,Winterton,NY,Sullivan County,41.52287,-74.47044,34.42,73.8,57.4
+6332499,Rochdale Village,NY,Queens County,40.67639,-73.77389,34.46,73.8,57.4
+5135101,Saint Elmo,NY,Ulster County,41.58870,-74.14153,34.51,73.9,57.5
+5140868,Thompson Ridge,NY,Orange County,41.56815,-74.32988,34.47,73.9,57.4
+5101230,Millington,NJ,Morris County,40.67732,-74.51766,34.52,74.0,57.5
+5105175,Sutton Park,NJ,Morris County,40.82510,-74.70516,34.51,74.0,57.5
+5106992,Allard Corners,NY,Orange County,41.58565,-74.22126,34.53,74.0,57.5
+5110176,Brinckerhoff,NY,Dutchess County,41.54398,-73.86819,34.52,74.0,57.5
+5111141,Cambria Heights,NY,Queens County,40.69455,-73.73847,34.53,74.0,57.5
+8500245,Fosters Corners,NY,Putnam County,41.43250,-73.66056,34.53,74.0,57.5
+5106241,West Carteret,NJ,Middlesex County,40.59455,-74.24626,34.60,74.1,57.7
+5108815,Bensonhurst,NY,Kings County,40.60177,-73.99403,34.58,74.1,57.6
+7176889,Candlestick Mobile Home Park,NY,Orange County,41.57861,-74.00583,34.56,74.1,57.6
+5097144,Davis Bridge,NJ,Morris County,40.68038,-74.52682,34.62,74.2,57.7
+5102745,Pleasant Hill,NJ,Morris County,40.81093,-74.69572,34.63,74.2,57.7
+6332557,Heartland Village,NY,Richmond County,40.58833,-74.15778,34.62,74.2,57.7
+6332735,Glendinning Homes,NJ,Union County,40.59788,-74.27459,34.64,74.2,57.7
+7176884,Dogwood Hills,NY,Orange County,41.58167,-74.02000,34.62,74.2,57.7
+5101704,Netherwood,NJ,Union County,40.63066,-74.41210,34.65,74.3,57.8
+5102772,Pleasant Valley,NJ,Morris County,40.74871,-74.63127,34.66,74.3,57.8
+5104723,Smalleytown,NJ,Somerset County,40.65594,-74.47821,34.67,74.3,57.8
+5108844,Bergen Beach,NY,Kings County,40.62038,-73.90680,34.69,74.3,57.8
+5110092,Brewster,NY,Putnam County,41.39732,-73.61707,34.67,74.3,57.8
+5115204,Dongan Hills,NY,Richmond County,40.58844,-74.09625,34.70,74.3,57.8
+5118752,Godeffroy,NY,Orange County,41.44676,-74.61238,34.67,74.3,57.8
+5132016,Port Jervis,NY,Orange County,41.37509,-74.69266,34.69,74.3,57.8
+5144449,Wiccopee,NY,Dutchess County,41.53898,-73.84625,34.70,74.3,57.8
+5102584,Perth Amboy Junction,NJ,Union County,40.59816,-74.28542,34.73,74.4,57.9
+7199901,Cooper Road Mobile Home Park,NY,Dutchess County,41.55722,-73.90000,34.72,74.4,57.9
+5138840,South Floral Park,NY,Nassau County,40.71427,-73.70013,34.76,74.5,57.9
+5144606,Williston Park,NY,Nassau County,40.75649,-73.64485,34.75,74.5,57.9
+5200123,Matamoras,PA,Pike County,41.36870,-74.70016,34.76,74.5,57.9
+8436489,Marine Park,NY,Kings County,40.61196,-73.93309,34.77,74.5,58.0
+5098268,Fredon,NJ,Sussex County,41.03926,-74.80878,34.81,74.6,58.0
+5118228,Garden City Park,NY,Nassau County,40.74093,-73.66263,34.79,74.6,58.0
+5141980,Upper Brookville,NY,Nassau County,40.83871,-73.56513,34.80,74.6,58.0
+7706378,Duchess Park Mobile Home Park,NY,Dutchess County,41.56143,-73.91039,34.80,74.6,58.0
+5101517,Mount Olive,NJ,Morris County,40.85149,-74.73294,34.85,74.7,58.1
+5144181,Wheatley,NY,Nassau County,40.80566,-73.59124,34.87,74.7,58.1
+5101870,Normanook,NJ,Sussex County,41.18676,-74.80239,34.93,74.8,58.2
+5109776,Borden Estate,NY,Ulster County,41.59398,-74.17126,34.90,74.8,58.2
+5139698,Stewart Manor,NY,Nassau County,40.71927,-73.68846,34.92,74.8,58.2
+7176865,Oak Ridge Park,NY,Orange County,41.46944,-74.58639,34.90,74.8,58.2
+5100715,Lyons,NJ,Somerset County,40.68538,-74.54710,34.97,74.9,58.3
+5134410,Roses Point,NY,Orange County,41.45787,-74.60433,34.93,74.9,58.2
+5134448,Rossville,NY,Orange County,41.59204,-74.06903,34.95,74.9,58.3
+5098165,Four Corners,NJ,Sussex County,41.28815,-74.76267,34.99,75.0,58.3
+5101938,North Plainfield,NJ,Somerset County,40.63010,-74.42737,35.02,75.0,58.4
+5111563,Carmel Park Estates,NY,Putnam County,41.49204,-73.73485,35.00,75.0,58.3
+5116508,Elmont,NY,Nassau County,40.70094,-73.71291,35.02,75.0,58.4
+5112169,Centre Island,NY,Nassau County,40.90177,-73.51985,35.02,75.1,58.4
+5114344,Cuddebackville,NY,Orange County,41.46732,-74.59377,35.04,75.1,58.4
+5116107,East Williston,NY,Nassau County,40.75843,-73.63485,35.05,75.1,58.4
+5116926,Farmers Mills,NY,Putnam County,41.49565,-73.73930,35.06,75.1,58.4
+7199898,Birchwood Park,NY,Dutchess County,41.56306,-73.90250,35.05,75.1,58.4
+7248539,Dingle,NY,Westchester County,41.35361,-73.56861,35.03,75.1,58.4
+5105584,Tuttles Corner,NJ,Sussex County,41.19815,-74.80267,35.10,75.2,58.5
+5106129,Watchung,NJ,Somerset County,40.63788,-74.45099,35.08,75.2,58.5
+5119059,Grant City,NY,Richmond County,40.58205,-74.10486,35.11,75.2,58.5
+4832425,Darien,CT,Western Connecticut Planning Region,41.07871,-73.46929,35.14,75.3,58.6
+5095015,Abertown,NJ,Sussex County,41.25093,-74.78461,35.15,75.3,58.6
+5130748,Peach Lake,NY,Putnam County,41.36759,-73.57790,35.14,75.3,58.6
+5138744,South Beach,NY,Richmond County,40.58329,-74.07609,35.14,75.3,58.6
+7176864,Pine Grove,NY,Orange County,41.47417,-74.58667,35.16,75.3,58.6
+5095405,Bartley,NJ,Morris County,40.82260,-74.71822,35.18,75.4,58.6
+5129770,Old Westbury,NY,Nassau County,40.78871,-73.59957,35.19,75.4,58.6
+5106880,Alden Manor,NY,Nassau County,40.69427,-73.71763,35.22,75.5,58.7
+5119167,Gravesend,NY,Kings County,40.59760,-73.96514,35.23,75.5,58.7
+5127134,Mineola,NY,Nassau County,40.74927,-73.64068,35.24,75.5,58.7
+8436491,Mill Basin,NY,Kings County,40.61008,-73.91109,35.27,75.6,58.8
+11838937,Homecrest,NY,Kings County,40.60000,-73.95000,35.29,75.6,58.8
+4844268,Tokeneke,CT,Western Connecticut Planning Region,41.06676,-73.46623,35.32,75.7,58.9
+11838920,Egbertville,NY,Richmond County,40.57806,-74.12528,35.34,75.7,58.9
+11838921,Lighthouse Hill,NY,Richmond County,40.57806,-74.13500,35.33,75.7,58.9
+4832409,Daniels Mill,CT,Western Connecticut Planning Region,41.16954,-73.47290,35.35,75.8,58.9
+5118455,Germantown,NY,Orange County,41.38065,-74.70489,35.43,75.9,59.0
+5132026,Port Orange,NY,Orange County,41.48676,-74.57516,35.44,75.9,59.1
+6332144,Marlboro Houses,NY,Kings County,40.59167,-73.97972,35.44,75.9,59.1
+5098928,Hazelton,NJ,Middlesex County,40.58844,-74.29070,35.45,76.0,59.1
+5102502,Paulins Kill,NJ,Sussex County,41.05815,-74.82322,35.45,76.0,59.1
+5106126,Washingtonville,NJ,Somerset County,40.63482,-74.45988,35.48,76.0,59.1
+5130327,Oyster Bay,NY,Nassau County,40.86565,-73.53207,35.45,76.0,59.1
+4845456,West Norwalk,CT,Western Connecticut Planning Region,41.10843,-73.46234,35.51,76.1,59.2
+5137905,Shenandoah,NY,Dutchess County,41.52870,-73.78930,35.50,76.1,59.2
+5102674,Pill Hill,NJ,Somerset County,40.70066,-74.59071,35.58,76.2,59.3
+5123777,Lake Carmel,NY,Putnam County,41.46148,-73.67096,35.55,76.2,59.3
+5139287,Springfield Gardens,NY,Queens County,40.66312,-73.76221,35.56,76.2,59.3
+5144038,Westbrookville,NY,Orange County,41.49870,-74.55849,35.55,76.2,59.2
+5105186,Swartswood,NJ,Sussex County,41.08704,-74.82711,35.58,76.3,59.3
+5109562,Bloomingburg,NY,Sullivan County,41.55426,-74.43960,35.60,76.3,59.3
+5110358,Brookville,NY,Nassau County,40.81316,-73.56735,35.62,76.3,59.4
+5124078,Laurelton,NY,Queens County,40.67019,-73.74659,35.63,76.3,59.4
+5133803,Richmond,NY,Richmond County,40.57399,-74.13042,35.61,76.3,59.4
+5096316,Carteret,NJ,Middlesex County,40.57733,-74.22820,35.65,76.4,59.4
+5096582,Chrome,NJ,Middlesex County,40.57649,-74.21626,35.63,76.4,59.4
+5104586,Shaytown,NJ,Sussex County,41.25843,-74.79128,35.64,76.4,59.4
+5111935,Cedar Cliff,NY,Orange County,41.58648,-73.95958,35.66,76.4,59.4
+5128490,New Dorp,NY,Richmond County,40.57399,-74.11598,35.63,76.4,59.4
+5142173,Van Keuren,NY,Orange County,41.59037,-74.30960,35.67,76.4,59.5
+5096523,Chester,NJ,Morris County,40.78427,-74.69683,35.74,76.6,59.6
+5126855,Midland Beach,NY,Richmond County,40.57316,-74.09459,35.75,76.6,59.6
+5143116,Wallkill,NY,Ulster County,41.60565,-74.18404,35.74,76.6,59.6
+5104627,Shore View,NJ,Middlesex County,40.59038,-74.32793,35.79,76.7,59.7
+5121546,Hughsonville,NY,Dutchess County,41.58093,-73.92708,35.78,76.7,59.6
+5105480,Tranquility,NJ,Sussex County,40.95621,-74.80850,35.85,76.8,59.7
+5117065,Field Corners,NY,Putnam County,41.44787,-73.64457,35.86,76.8,59.8
+5115990,East Norwich,NY,Nassau County,40.84677,-73.53512,35.91,76.9,59.8
+11838945,White Sands,NY,Kings County,40.58333,-73.98750,35.90,76.9,59.8
+5095325,Avenel,NJ,Middlesex County,40.58038,-74.28515,35.93,77.0,59.9
+5095625,Township of Bernards,NJ,Somerset County,40.68343,-74.57460,35.96,77.0,59.9
+5101914,North Edison,NJ,Middlesex County,40.60010,-74.37737,35.94,77.0,59.9
+5137849,Sheepshead Bay,NY,Kings County,40.59122,-73.94458,35.96,77.0,59.9
+5138649,Sodom,NY,Putnam County,41.40204,-73.59124,35.93,77.0,59.9
+5100714,Lynn Woodoaks,NJ,Middlesex County,40.58899,-74.33320,35.96,77.1,59.9
+5117891,Franklin Square,NY,Nassau County,40.70732,-73.67596,35.97,77.1,59.9
+5128499,New Hamburg,NY,Dutchess County,41.58843,-73.94514,35.99,77.1,60.0
+11838925,Richmondtown,NY,Richmond County,40.56889,-74.13389,35.96,77.1,59.9
+5098741,Hainesville,NJ,Sussex County,41.25204,-74.80294,36.08,77.3,60.1
+5102882,Potters,NJ,Middlesex County,40.59371,-74.36126,36.08,77.3,60.1
+11838941,Sea Gate,NY,Kings County,40.57719,-74.00803,36.09,77.3,60.1
+4841463,Ridgefield,CT,Western Connecticut Planning Region,41.28148,-73.49818,36.10,77.4,60.2
+4844251,Titicus,CT,Western Connecticut Planning Region,41.29232,-73.50346,36.13,77.4,60.2
+5125062,Lomala,NY,Dutchess County,41.55982,-73.84125,36.10,77.4,60.2
+5128241,Muttontown,NY,Nassau County,40.82399,-73.54763,36.11,77.4,60.2
+5098638,Greendell,NJ,Sussex County,40.97399,-74.82100,36.18,77.5,60.3
+5118463,Gerritsen,NY,Kings County,40.59288,-73.92569,36.14,77.5,60.2
+5137499,Seagate,NY,Kings County,40.57594,-74.00931,36.16,77.5,60.3
+5140328,Swartoutville,NY,Dutchess County,41.56343,-73.84902,36.15,77.5,60.3
+7199910,Moorgate Mobile Home Park,NY,Dutchess County,41.54778,-73.80667,36.19,77.5,60.3
+5113481,Coney Island,NY,Kings County,40.57788,-73.99403,36.19,77.6,60.3
+5113879,Cove Neck,NY,Nassau County,40.88232,-73.50596,36.21,77.6,60.4
+5115612,Dykemans,NY,Putnam County,41.43426,-73.61846,36.23,77.6,60.4
+5120736,High View,NY,Sullivan County,41.55759,-74.45766,36.22,77.6,60.4
+5129248,North Valley Stream,NY,Nassau County,40.68510,-73.70180,36.24,77.6,60.4
+5132295,Prospect Hill,NY,Orange County,41.45870,-74.63849,36.21,77.6,60.4
+7706820,Whispering Pines Mobile Home Park,NY,Sullivan County,41.56855,-74.42731,36.23,77.6,60.4
+4839767,North Wilton,CT,Western Connecticut Planning Region,41.21232,-73.46623,36.26,77.7,60.4
+5108861,Berkshire Terrace,NY,Putnam County,41.49593,-73.70207,36.27,77.7,60.4
+5118229,Garden City South,NY,Nassau County,40.71232,-73.66096,36.25,77.7,60.4
+5128492,New Dorp Beach,NY,Richmond County,40.56538,-74.10292,36.26,77.7,60.4
+5129585,Oakwood Heights Station,NY,Richmond County,40.56483,-74.12709,36.25,77.7,60.4
+5097014,Crandon Lakes,NJ,Sussex County,41.12426,-74.83989,36.32,77.8,60.5
+5111533,Carle Place,NY,Nassau County,40.75260,-73.61041,36.29,77.8,60.5
+5123287,Kent Corners,NY,Putnam County,41.46843,-73.66013,36.29,77.8,60.5
+5129572,Oakwood,NY,Richmond County,40.56399,-74.11598,36.32,77.8,60.5
+5130328,Oyster Bay Cove,NY,Nassau County,40.87093,-73.51096,36.29,77.8,60.5
+5101731,New Dover,NJ,Middlesex County,40.58510,-74.34320,36.36,77.9,60.6
+5110096,Brewster Hill,NY,Putnam County,41.42398,-73.60429,36.33,77.9,60.6
+5118003,Fresh Kills,NY,Richmond County,40.56427,-74.18626,36.34,77.9,60.6
+5283515,Casagmo,CT,Western Connecticut Planning Region,41.28843,-73.49679,36.35,77.9,60.6
+5100360,Layton,NJ,Sussex County,41.21621,-74.82295,36.40,78.0,60.7
+5106538,Woodbridge Oaks,NJ,Middlesex County,40.58260,-74.33348,36.39,78.0,60.6
+5139568,Staten Island,NY,Richmond County,40.56233,-74.13986,36.41,78.0,60.7
+5134395,Rosedale,NY,Queens County,40.66205,-73.73541,36.42,78.1,60.7
+6690894,Shellbank Creek,NY,,40.58789,-73.92597,36.47,78.1,60.8
+5096798,Colonia,NJ,Middlesex County,40.57455,-74.30209,36.52,78.2,60.9
+5101249,Millville,NJ,Sussex County,41.31315,-74.77989,36.51,78.2,60.8
+5119389,Greenridge,NY,Richmond County,40.56122,-74.16987,36.51,78.2,60.9
+6331904,West Brighton,NY,Kings County,40.57750,-73.97250,36.48,78.2,60.8
+7706817,River Edge Mobile Home Park,NY,Sullivan County,41.58540,-74.38583,36.50,78.2,60.8
+5101262,Mine Brook,NJ,Somerset County,40.69316,-74.60710,36.53,78.3,60.9
+5118226,Garden City,NY,Nassau County,40.72677,-73.63430,36.54,78.3,60.9
+11838917,Meadowmere,NY,Queens County,40.65839,-73.73894,36.52,78.3,60.9
+8436490,Gerritsen Beach,NY,Kings County,40.58694,-73.92279,36.58,78.4,61.0
+4843060,Silvermine,CT,Western Connecticut Planning Region,41.15149,-73.44512,36.62,78.5,61.0
+5095115,Allamuchy,NJ,Warren County,40.92177,-74.81017,36.62,78.5,61.0
+5110161,Brighton Beach,NY,Kings County,40.57788,-73.95958,36.62,78.5,61.0
+7706816,New Twin Lakes Mobile Home Park,NY,Sullivan County,41.57513,-74.42699,36.64,78.5,61.1
+5097509,Edgar,NJ,Middlesex County,40.56760,-74.27570,36.70,78.6,61.2
+5104396,Saxton Falls,NJ,Warren County,40.88982,-74.79600,36.70,78.6,61.2
+5131671,Plattekill,NY,Ulster County,41.61759,-74.07598,36.67,78.6,61.1
+5099387,Huntsburg,NJ,Sussex County,40.99732,-74.83767,36.71,78.7,61.2
+5099738,Iselin,NJ,Middlesex County,40.57538,-74.32237,36.72,78.7,61.2
+5101462,Mount Bethel,NJ,Somerset County,40.63760,-74.51460,36.74,78.7,61.2
+5102863,Port Reading,NJ,Middlesex County,40.56538,-74.26042,36.71,78.7,61.2
+5110787,Burlingham,NY,Sullivan County,41.59009,-74.38210,36.74,78.7,61.2
+5131321,Pine Bush,NY,Orange County,41.60815,-74.29904,36.74,78.7,61.2
+5095333,Avon Park,NJ,Middlesex County,40.59316,-74.39960,36.80,78.8,61.3
+5126055,Marlboro,NY,Ulster County,41.60565,-73.97153,36.78,78.8,61.3
+5115841,East Fishkill,NY,Dutchess County,41.55343,-73.79569,36.81,78.9,61.3
+5123290,Kent Hills,NY,Putnam County,41.49454,-73.68319,36.82,78.9,61.4
+5125772,Manhattan Beach,NY,Kings County,40.57733,-73.94708,36.84,78.9,61.4
+7706985,Church Street Mobile Home Park,NY,Ulster County,41.62054,-74.08265,36.84,78.9,61.4
+11838939,Plumb Beach,NY,Kings County,40.58371,-73.92098,36.82,78.9,61.4
+4841759,Rowayton,CT,Western Connecticut Planning Region,41.06399,-73.43651,36.88,79.0,61.5
+5101329,Montague,NJ,Sussex County,41.30315,-74.79350,36.87,79.0,61.4
+5101245,Milltown,NJ,Morris County,40.77982,-74.72044,36.92,79.1,61.5
+5105839,Villa Madonna,NJ,Warren County,40.91454,-74.81239,36.89,79.1,61.5
+5120233,Haven,NY,Sullivan County,41.54093,-74.52405,36.92,79.1,61.5
+6332556,Bay Terrace,NY,Richmond County,40.55528,-74.13417,36.90,79.1,61.5
+5119211,Great Kills,NY,Richmond County,40.55427,-74.15153,36.97,79.2,61.6
+5139102,Sparrow Bush,NY,Orange County,41.40009,-74.72322,36.98,79.2,61.6
+7199900,Charlotte Grove Mobile Court,NY,Dutchess County,41.56694,-73.82333,36.95,79.2,61.6
+5143832,West Hempstead,NY,Nassau County,40.70482,-73.65013,37.02,79.3,61.7
+11838918,Arden Heights,NY,Richmond County,40.55472,-74.18000,36.98,79.3,61.6
+5100419,Liberty Corner,NJ,Somerset County,40.66482,-74.57738,37.06,79.4,61.8
+5143211,Wappingers Falls,NY,Dutchess County,41.59648,-73.91097,37.07,79.4,61.8
+5144040,Westbury,NY,Nassau County,40.75566,-73.58763,37.07,79.4,61.8
+5129574,Oakwood Beach,NY,Richmond County,40.55261,-74.11431,37.11,79.5,61.9
+4834962,Gilbert Corners,CT,Western Connecticut Planning Region,41.17565,-73.43957,37.13,79.6,61.9
+5102515,Peapack,NJ,Somerset County,40.71677,-74.65655,37.14,79.6,61.9
+5119259,Green Acres,NY,Nassau County,40.65871,-73.71735,37.17,79.6,61.9
+5142109,Valley Stream,NY,Nassau County,40.66427,-73.70846,37.14,79.6,61.9
+5097839,Borough of Far Hills,NJ,Somerset County,40.69038,-74.62155,37.18,79.7,62.0
+5098051,Five Points,NJ,Sussex County,41.08621,-74.85767,37.18,79.7,62.0
+5098418,Gladstone,NJ,Somerset County,40.72260,-74.66544,37.20,79.7,62.0
+5121442,Howland,NY,Dutchess County,41.60537,-73.93958,37.20,79.7,62.0
+4841459,Ridgebury,CT,Western Connecticut Planning Region,41.36065,-73.52429,37.26,79.8,62.1
+5101667,Naughright,NJ,Morris County,40.79677,-74.74572,37.36,80.0,62.3
+5125477,Ludingtonville,NY,Putnam County,41.50898,-73.69124,37.32,80.0,62.2
+5139015,South Valley Stream,NY,Nassau County,40.65594,-73.71763,37.31,80.0,62.2
+5141790,Ulsterville,NY,Ulster County,41.61009,-74.33571,37.33,80.0,62.2
+5097327,Drakestown,NJ,Morris County,40.84371,-74.78239,37.39,80.1,62.3
+5102106,Oak Tree,NJ,Middlesex County,40.57788,-74.37654,37.37,80.1,62.3
+5098732,Hacklebarney,NJ,Morris County,40.76704,-74.72044,37.44,80.2,62.4
+5129269,North Woodmere,NY,Nassau County,40.65010,-73.72402,37.44,80.2,62.4
+4834718,Fox Hill,CT,Western Connecticut Planning Region,41.29843,-73.47873,37.48,80.3,62.5
+4845871,Wilton,CT,Western Connecticut Planning Region,41.19537,-73.43790,37.45,80.3,62.4
+5106529,Woodbridge,NJ,Middlesex County,40.55760,-74.28459,37.47,80.3,62.4
+5125734,Malverne,NY,Nassau County,40.67899,-73.67402,37.50,80.3,62.5
+5134449,Rossville,NY,Richmond County,40.54929,-74.21019,37.47,80.3,62.5
+7706995,Hideaway Mobile Home Park,NY,Ulster County,41.63054,-74.09731,37.47,80.3,62.5
+5095689,Bevans,NJ,Sussex County,41.19648,-74.85072,37.52,80.4,62.5
+5101175,Middleville,NJ,Sussex County,41.05593,-74.86295,37.53,80.4,62.6
+5106054,Warrenville,NJ,Somerset County,40.61510,-74.49599,37.58,80.5,62.6
+5140387,Sylva,NY,Ulster County,41.63232,-74.10514,37.57,80.5,62.6
+5101080,Menlo Park,NJ,Middlesex County,40.56510,-74.33737,37.61,80.6,62.7
+5104552,Sewaren,NJ,Middlesex County,40.55205,-74.25876,37.60,80.6,62.7
+5106197,Weirtown,NJ,Warren County,40.90482,-74.82211,37.60,80.6,62.7
+5110201,Broad Channel,NY,Queens County,40.60316,-73.82041,37.60,80.6,62.7
+5116546,Eltingville,NY,Richmond County,40.54538,-74.16570,37.60,80.6,62.7
+5120481,Hempstead Gardens,NY,Nassau County,40.69649,-73.64513,37.62,80.6,62.7
+5122638,Jericho,NY,Nassau County,40.79204,-73.53985,37.62,80.6,62.7
+5137521,Sears Corners,NY,Putnam County,41.42871,-73.57735,37.62,80.6,62.7
+5107219,Annadale,NY,Richmond County,40.54455,-74.17653,37.68,80.7,62.8
+5127088,Milltown,NY,Putnam County,41.41259,-73.56013,37.66,80.7,62.8
+5128478,New Cassel,NY,Nassau County,40.75899,-73.56957,37.68,80.7,62.8
+5126500,Meadowmere Park,NY,Nassau County,40.63622,-73.74152,37.71,80.8,62.8
+5130819,Pecksville,NY,Dutchess County,41.51926,-73.69569,37.73,80.8,62.9
+7706988,Depew Mobile Home Park,NY,Ulster County,41.63408,-74.09409,37.73,80.8,62.9
+4843313,South Norwalk,CT,Western Connecticut Planning Region,41.09371,-73.41873,37.76,80.9,62.9
+5115854,East Garden City,NY,Nassau County,40.73083,-73.59806,37.76,80.9,62.9
+4845948,Winnipauk,CT,Western Connecticut Planning Region,41.14649,-73.42179,37.79,81.0,63.0
+5117419,Flint,NY,Ulster County,41.63732,-74.13653,37.87,81.1,63.1
+5133574,Red Mills,NY,Ulster County,41.62815,-74.27237,37.82,81.1,63.0
+5139612,Steinbeck Corners,NY,Putnam County,41.45565,-73.60207,37.84,81.1,63.1
+5201117,Milford,PA,Pike County,41.32232,-74.80239,37.83,81.1,63.1
+6332559,Woods of Arden,NY,Richmond County,40.54139,-74.16250,37.87,81.1,63.1
+7257923,Allamuchy-Panther Valley,NJ,Warren County,40.91226,-74.83021,37.83,81.1,63.0
+5095874,Boynton Beach,NJ,Middlesex County,40.54733,-74.25459,37.89,81.2,63.2
+5118186,Galeville,NY,Ulster County,41.63648,-74.19098,37.89,81.2,63.1
+5124946,Lloyd Harbor,NY,Suffolk County,40.90343,-73.45984,37.91,81.2,63.2
+7728054,Gayville,NY,Putnam County,41.44056,-73.58361,37.89,81.2,63.1
+4845952,Winnipauk Village,CT,Western Connecticut Planning Region,41.12954,-73.41706,37.94,81.3,63.2
+5096928,Coontown,NJ,Somerset County,40.61871,-74.51821,37.95,81.3,63.2
+5104844,South Plainfield,NJ,Middlesex County,40.57927,-74.41154,37.92,81.3,63.2
+5128513,New Hurley,NY,Ulster County,41.63815,-74.14376,37.92,81.3,63.2
+5145034,Woodrow,NY,Richmond County,40.54150,-74.19106,37.93,81.3,63.2
+11695859,Green Brook Township,NJ,Somerset County,40.60431,-74.48417,37.94,81.3,63.2
+5097836,Far Hills,NJ,Somerset County,40.68427,-74.63571,37.99,81.4,63.3
+5134321,Roosa Gap,NY,Sullivan County,41.59787,-74.42182,37.98,81.4,63.3
+5123908,Lakeview,NY,Nassau County,40.68200,-73.65400,38.03,81.5,63.4
+7706371,Little Falls Mobile Home Park,NY,Dutchess County,41.61146,-73.91066,38.05,81.5,63.4
+5140402,Syosset,NY,Nassau County,40.82621,-73.50207,38.10,81.6,63.5
+5145131,Wurtsboro,NY,Sullivan County,41.57676,-74.48710,38.10,81.6,63.5
+7180799,Syosset Mobile Home Park,NY,Nassau County,40.80694,-73.51667,38.10,81.6,63.5
+4845185,Wataba Lake,CT,Western Connecticut Planning Region,41.34065,-73.49096,38.12,81.7,63.5
+5100617,Long Bridge,NJ,Warren County,40.92010,-74.84017,38.15,81.7,63.6
+5104346,Samptown,NJ,Middlesex County,40.58149,-74.43015,38.15,81.7,63.6
+5120478,Hempstead,NY,Nassau County,40.70621,-73.61874,38.11,81.7,63.5
+5129128,North Lynbrook,NY,Nassau County,40.66700,-73.67400,38.13,81.7,63.5
+5139838,Stoneco,NY,Dutchess County,41.62093,-73.94819,38.11,81.7,63.5
+5201437,Millrift,PA,Pike County,41.40926,-74.74322,38.19,81.8,63.6
+9669945,Wappingers Falls Mobile Home Park,NY,Dutchess County,41.59540,-73.84937,38.16,81.8,63.6
+5121549,Huguenot,NY,Richmond County,40.53733,-74.19459,38.23,81.9,63.7
+7199916,Roberts Mobile Home Park,NY,Dutchess County,41.59611,-73.84750,38.24,81.9,63.7
+4835752,Harborview,CT,Western Connecticut Planning Region,41.08204,-73.40873,38.28,82.0,63.8
+4843423,South Wilton,CT,Western Connecticut Planning Region,41.16815,-73.41623,38.26,82.0,63.8
+5101084,Menlo Park Terrace,NJ,Middlesex County,40.55260,-74.32348,38.25,82.0,63.8
+5103016,Pumptown,NJ,Middlesex County,40.56316,-74.37321,38.28,82.0,63.8
+5144043,Westbury South,NY,Nassau County,40.75232,-73.56179,38.28,82.0,63.8
+5130495,Paradise,NY,Orange County,41.49676,-74.64461,38.32,82.1,63.9
+6332558,Seaside,NY,Richmond County,40.53528,-74.17889,38.32,82.1,63.9
+4839822,Norwalk,CT,Western Connecticut Planning Region,41.11760,-73.40790,38.36,82.2,63.9
+5121253,Hopewell Junction,NY,Dutchess County,41.58398,-73.80874,38.35,82.2,63.9
+5122279,Inwood,NY,Nassau County,40.62205,-73.74680,38.38,82.2,64.0
+5128238,Myers Corner,NY,Dutchess County,41.60620,-73.87291,38.38,82.2,64.0
+5194833,Indian Point,PA,Pike County,41.28565,-74.83433,38.38,82.2,64.0
+8480045,Watchtower,NY,Ulster County,41.63776,-74.26027,38.37,82.2,64.0
+5104945,Springdale,NJ,Somerset County,40.60705,-74.50877,38.39,82.3,64.0
+5283431,Cannondale,CT,Western Connecticut Planning Region,41.21648,-73.42540,38.39,82.3,64.0
+5105041,Stillwater,NJ,Sussex County,41.03593,-74.87823,38.44,82.4,64.1
+5134172,Rockaway Point,NY,Queens County,40.56066,-73.91514,38.43,82.4,64.1
+5134575,Roxbury,NY,Queens County,40.56649,-73.89069,38.47,82.4,64.1
+5095528,Bedminster,NJ,Somerset County,40.68066,-74.64544,38.52,82.5,64.2
+5112277,Charleston,NY,Richmond County,40.53677,-74.23737,38.49,82.5,64.1
+6332491,Bayswater,NY,Queens County,40.61028,-73.76722,38.51,82.5,64.2
+5097349,Dunellen,NJ,Middlesex County,40.58927,-74.47182,38.57,82.6,64.3
+5110073,Breezy Point,NY,Queens County,40.55649,-73.92625,38.53,82.6,64.2
+5282732,Branchville,CT,Western Connecticut Planning Region,41.26760,-73.44179,38.53,82.6,64.2
+8299577,Warren Township,NJ,Somerset County,40.60822,-74.51803,38.57,82.6,64.3
+5127222,Modena Gardens,NY,Ulster County,41.64759,-74.12126,38.59,82.7,64.3
+9669955,Modena Country Club Mobile Home Park,NY,Ulster County,41.64749,-74.12563,38.58,82.7,64.3
+4834938,Georgetown,CT,Western Connecticut Planning Region,41.25565,-73.43484,38.62,82.8,64.4
+5103529,Round Top,NJ,Somerset County,40.61982,-74.54488,38.62,82.8,64.4
+5105988,Wallpack Center,NJ,Sussex County,41.15898,-74.88017,38.63,82.8,64.4
+5111054,Cahoonzie,NY,Orange County,41.45009,-74.71211,38.63,82.8,64.4
+5125032,Locust Grove,NY,Nassau County,40.81010,-73.50207,38.65,82.8,64.4
+5136107,Salisbury,NY,Nassau County,40.74566,-73.56013,38.63,82.8,64.4
+6332500,Somerville,NY,Queens County,40.59556,-73.79750,38.62,82.8,64.4
+5108683,Belle Harbor,NY,Queens County,40.57594,-73.84819,38.69,82.9,64.5
+5120598,Hewlett,NY,Nassau County,40.64316,-73.69569,38.71,82.9,64.5
+5121005,Holland,NY,Queens County,40.58649,-73.81791,38.69,82.9,64.5
+5124069,Laurel Hollow,NY,Nassau County,40.85677,-73.46957,38.67,82.9,64.4
+5128428,Neponsit,NY,Queens County,40.57177,-73.86152,38.68,82.9,64.5
+5134170,Rockaway Park,NY,Queens County,40.58011,-73.83625,38.68,82.9,64.5
+5137529,Seaside,NY,Queens County,40.58316,-73.82819,38.67,82.9,64.4
+5141260,Towners,NY,Putnam County,41.47982,-73.61013,38.68,82.9,64.5
+5100966,Maurer,NJ,Middlesex County,40.53705,-74.26903,38.72,83.0,64.5
+5124203,Lefferts Mill,NY,Suffolk County,40.90010,-73.44484,38.72,83.0,64.5
+6332495,Hammel Houses,NY,Queens County,40.58889,-73.80917,38.75,83.0,64.6
+5119875,Hammel,NY,Queens County,40.58788,-73.81013,38.79,83.1,64.6
+5185095,Conashaugh,PA,Pike County,41.27121,-74.84906,38.77,83.1,64.6
+4833505,East Norwalk,CT,Western Connecticut Planning Region,41.10565,-73.39845,38.83,83.2,64.7
+4844303,Topstone,CT,Western Connecticut Planning Region,41.29593,-73.44901,38.84,83.2,64.7
+5114353,Culvertown,NY,Sullivan County,41.55759,-74.55683,38.81,83.2,64.7
+5125523,Lynbrook,NY,Nassau County,40.65483,-73.67180,38.85,83.2,64.7
+5132259,Princes Bay,NY,Richmond County,40.52899,-74.19764,38.82,83.2,64.7
+5145028,Woodmere,NY,Nassau County,40.63205,-73.71263,38.80,83.2,64.7
+11838915,Rockaway Beach,NY,Queens County,40.58671,-73.81147,38.83,83.2,64.7
+4838696,Mill Plain,CT,Western Connecticut Planning Region,41.39509,-73.51568,38.88,83.3,64.8
+5107935,Barnegat,NY,Dutchess County,41.63204,-73.94680,38.87,83.3,64.8
+5113223,Cold Spring Harbor,NY,Suffolk County,40.87149,-73.45679,38.87,83.3,64.8
+6332494,Edgemere Houses,NY,Queens County,40.59639,-73.78472,38.89,83.3,64.8
+5107394,Arverne,NY,Queens County,40.59122,-73.79597,38.92,83.4,64.9
+5186990,Dingmans Ferry,PA,Pike County,41.22009,-74.87128,38.91,83.4,64.8
+4841731,Round Beach,CT,Western Connecticut Planning Region,41.07899,-73.39595,38.95,83.5,64.9
+5111974,Cedarhurst,NY,Nassau County,40.62288,-73.72430,38.98,83.5,65.0
+5129601,Ocean Point,NY,Nassau County,40.62260,-73.72569,38.95,83.5,64.9
+5099879,John J Delaney Homes,NJ,Middlesex County,40.53399,-74.28126,39.04,83.6,65.1
+5124050,Lattintown,NY,Ulster County,41.64426,-74.00347,39.03,83.6,65.0
+5129558,Oakland Valley,NY,Sullivan County,41.50704,-74.64905,39.00,83.6,65.0
+7706374,Sheafe Manor Mobile Home Park,NY,Dutchess County,41.62948,-73.92423,39.02,83.6,65.0
+8500250,Elm Tree Corner,NY,Putnam County,41.46583,-73.58444,38.99,83.6,65.0
+5095382,Barber,NJ,Middlesex County,40.53066,-74.25792,39.06,83.7,65.1
+5101764,New Market,NJ,Middlesex County,40.57427,-74.45237,39.07,83.7,65.1
+5123584,Knapps Corner,NY,Dutchess County,41.62815,-73.91625,39.06,83.7,65.1
+5116917,Far Rockaway,NY,Queens County,40.60538,-73.75513,39.12,83.8,65.2
+7199904,Harmony Park,NY,Putnam County,41.50028,-73.62639,39.09,83.8,65.1
+4832055,Cranbury,CT,Western Connecticut Planning Region,41.14732,-73.39512,39.18,83.9,65.3
+5115603,Dwaarkill,NY,Ulster County,41.64870,-74.26376,39.15,83.9,65.2
+5120656,Hicksville,NY,Nassau County,40.76843,-73.52513,39.17,83.9,65.3
+5139948,Stormville,NY,Dutchess County,41.57037,-73.74541,39.14,83.9,65.2
+5101502,Mount Horeb,NJ,Somerset County,40.61844,-74.56155,39.18,84.0,65.3
+7706375,Camelot Village Mobile Home Park,NY,Dutchess County,41.63157,-73.92158,39.20,84.0,65.3
+5099901,Johnsonburg,NJ,Warren County,40.96454,-74.87850,39.25,84.1,65.4
+5106440,William Dunlap Homes,NJ,Middlesex County,40.52983,-74.27598,39.27,84.1,65.4
+5124087,Lawrence,NY,Nassau County,40.61566,-73.72958,39.24,84.1,65.4
+5131715,Pleasant Plains,NY,Richmond County,40.52399,-74.21570,39.24,84.1,65.4
+5143434,Wave Crest,NY,Queens County,40.59955,-73.76374,39.24,84.1,65.4
+5098745,Hackettstown,NJ,Warren County,40.85399,-74.82906,39.27,84.2,65.5
+5100640,Long Valley,NJ,Morris County,40.78593,-74.78016,39.28,84.2,65.5
+5103382,Robinvale,NJ,Middlesex County,40.54316,-74.35182,39.27,84.2,65.5
+5117280,Fishkill Plains,NY,Dutchess County,41.60704,-73.83041,39.29,84.2,65.5
+5120600,Hewlett Bay Park,NY,Nassau County,40.63316,-73.69541,39.27,84.2,65.5
+4838794,Miry Brook,CT,Western Connecticut Planning Region,41.36648,-73.48235,39.35,84.3,65.6
+4842999,Shorehaven,CT,Western Connecticut Planning Region,41.09176,-73.38845,39.33,84.3,65.6
+5116225,Edgemere,NY,Queens County,40.59622,-73.76763,39.34,84.3,65.6
+5102409,Parker,NJ,Morris County,40.75843,-74.75822,39.39,84.4,65.6
+5141927,Uniondale,NY,Nassau County,40.70038,-73.59291,39.37,84.4,65.6
+5145064,Woodsburgh,NY,Nassau County,40.62399,-73.70846,39.39,84.4,65.6
+8500249,Couch Corners,NY,Putnam County,41.48833,-73.60194,39.39,84.4,65.6
+9671296,Seasons of East Meadow,NY,Nassau County,40.71417,-73.57639,39.37,84.4,65.6
+5101125,Metuchen,NJ,Middlesex County,40.54316,-74.36320,39.44,84.5,65.7
+5119721,Haines Corners,NY,Putnam County,41.47371,-73.58207,39.45,84.5,65.7
+5143952,West Patterson,NY,Putnam County,41.51009,-73.63068,39.43,84.5,65.7
+5145132,Wurtsboro Hills,NY,Sullivan County,41.59120,-74.50571,39.43,84.5,65.7
+5212278,Silver Spring,PA,Pike County,41.29954,-74.84878,39.43,84.5,65.7
+5103128,Raritan Manor,NJ,Middlesex County,40.53649,-74.33654,39.50,84.6,65.8
+5110484,Bruynswick,NY,Ulster County,41.65759,-74.22626,39.50,84.6,65.8
+5114783,Deforest Corners,NY,Putnam County,41.44537,-73.54957,39.47,84.6,65.8
+5128497,New Hackensack,NY,Dutchess County,41.62287,-73.87069,39.49,84.6,65.8
+5138869,South Hempstead,NY,Nassau County,40.68094,-73.61541,39.47,84.6,65.8
+7706813,Blue Sky Manor Mobile Home Park,NY,Sullivan County,41.61152,-74.45337,39.49,84.6,65.8
+5120601,Hewlett Harbor,NY,Nassau County,40.63621,-73.68152,39.54,84.7,65.9
+5143097,Walker Valley,NY,Ulster County,41.63370,-74.37793,39.53,84.7,65.9
+5104958,Springtown,NJ,Morris County,40.79260,-74.79239,39.57,84.8,66.0
+5121034,Holmes,NY,Dutchess County,41.52343,-73.64679,39.56,84.8,65.9
+5133814,Richmond Valley,NY,Richmond County,40.52011,-74.22931,39.58,84.8,66.0
+5144747,Wincoma,NY,Suffolk County,40.90343,-73.42568,39.59,84.8,66.0
+7706987,Deerhaven Mobile Home Park,NY,Ulster County,41.66112,-74.18441,39.57,84.8,65.9
+5095152,Alphano,NJ,Warren County,40.90232,-74.86156,39.60,84.9,66.0
+5099311,Hopelawn,NJ,Middlesex County,40.52705,-74.29292,39.62,84.9,66.0
+5116049,East Rockaway,NY,Nassau County,40.64205,-73.66957,39.61,84.9,66.0
+5127284,Mongaup,NY,Sullivan County,41.42481,-74.76211,39.61,84.9,66.0
+5096644,Clara Barton,NJ,Middlesex County,40.53427,-74.33932,39.69,85.0,66.1
+5134203,Rockville Centre,NY,Nassau County,40.65871,-73.64124,39.68,85.0,66.1
+5098109,Fords,NJ,Middlesex County,40.52927,-74.31598,39.73,85.1,66.2
+5105750,Valentine,NJ,Middlesex County,40.53094,-74.32543,39.73,85.1,66.2
+5120602,Hewlett Neck,NY,Nassau County,40.62344,-73.69819,39.73,85.1,66.2
+5144947,Woodbury,NY,Nassau County,40.82565,-73.46762,39.71,85.1,66.2
+5207448,Quinns Corner,PA,Pike County,41.31648,-74.84600,39.74,85.1,66.2
+7706991,Fox Run Estates Mobile Home Park,NY,Ulster County,41.66377,-74.10980,39.73,85.1,66.2
+5114252,Crown Heights,NY,Dutchess County,41.64200,-73.92900,39.78,85.2,66.3
+5102886,Pottersville,NJ,Hunterdon County,40.71371,-74.72183,39.81,85.3,66.3
+5107980,Barnum Corners,NY,Putnam County,41.45898,-73.55568,39.81,85.3,66.4
+5142176,Van Keurens,NY,Dutchess County,41.64537,-73.94375,39.80,85.3,66.3
+5115040,Diddell,NY,Dutchess County,41.62343,-73.85208,39.89,85.5,66.5
+5200260,McCartys Corner,PA,Pike County,41.29176,-74.86295,39.92,85.5,66.5
+5102605,Petersburg,NJ,Warren County,40.87954,-74.85767,39.96,85.6,66.6
+5145178,Yankee Lake,NY,Sullivan County,41.58343,-74.54433,39.97,85.6,66.6
+5098796,Haneys Mill,NJ,Sussex County,41.12898,-74.91045,40.01,85.7,66.7
+5102618,Phoenix,NJ,Middlesex County,40.52983,-74.34098,40.01,85.7,66.7
+5104358,Sand Hills,NJ,Middlesex County,40.52510,-74.31931,40.05,85.8,66.7
+6332489,Roy Reuther Houses,NY,Queens County,40.59556,-73.74222,40.05,85.8,66.8
+5100924,Martinsville,NJ,Somerset County,40.60121,-74.55905,40.10,85.9,66.8
+5101159,Middlesex,NJ,Middlesex County,40.57260,-74.49265,40.09,85.9,66.8
+5108155,Bay Park,NY,Nassau County,40.63316,-73.67041,40.07,85.9,66.8
+5115960,East Meadow,NY,Nassau County,40.71399,-73.55902,40.06,85.9,66.8
+5125748,Malverne Park Oaks,NY,Nassau County,40.63260,-73.67013,40.10,85.9,66.8
+5127220,Modena,NY,Ulster County,41.66843,-74.10264,40.07,85.9,66.8
+5140183,Summitville,NY,Sullivan County,41.62148,-74.45071,40.07,85.9,66.8
+5101735,New Durham,NJ,Middlesex County,40.54372,-74.40598,40.11,86.0,66.9
+5102778,Pluckemin,NJ,Somerset County,40.64566,-74.63905,40.12,86.0,66.9
+5134592,Rudco,NY,Dutchess County,41.65009,-73.94125,40.15,86.0,66.9
+5186673,Delaware,PA,Pike County,41.16093,-74.90934,40.15,86.0,66.9
+5127809,Mount Prosper,NY,Sullivan County,41.59093,-74.53544,40.18,86.1,67.0
+5099821,Jefferson Park,NJ,Middlesex County,40.53233,-74.36793,40.23,86.2,67.0
+5116169,Eatons Neck,NY,Suffolk County,40.93065,-73.40151,40.22,86.2,67.0
+5121638,Huntington Bay,NY,Suffolk County,40.89982,-73.41484,40.21,86.2,67.0
+4842608,Saugatuck Shores,CT,Western Connecticut Planning Region,41.09732,-73.37067,40.26,86.3,67.1
+5114065,Crawford,NY,Ulster County,41.65565,-74.32821,40.28,86.3,67.1
+5104460,Schooleys Mountain,NJ,Morris County,40.79927,-74.81378,40.30,86.4,67.2
+5133171,Putnam Lake,NY,Putnam County,41.46204,-73.54624,40.32,86.4,67.2
+4842602,Saugatuck,CT,Western Connecticut Planning Region,41.12260,-73.37012,40.34,86.5,67.2
+4845463,West Redding,CT,Western Connecticut Planning Region,41.32648,-73.43429,40.36,86.5,67.3
+5098588,Greater Cross Roads,NJ,Somerset County,40.66899,-74.67988,40.34,86.5,67.2
+5120244,Haviland Hollow,NY,Putnam County,41.48454,-73.57068,40.39,86.5,67.3
+5100884,Marksboro,NJ,Warren County,40.98843,-74.90739,40.40,86.6,67.3
+5141236,Tottenville,NY,Richmond County,40.50858,-74.23724,40.42,86.6,67.4
+5141538,Tuckers Corner,NY,Ulster County,41.66759,-74.02903,40.40,86.6,67.3
+4845578,Weston,CT,Western Connecticut Planning Region,41.20093,-73.38067,40.45,86.7,67.4
+5099977,Keasbey,NJ,Middlesex County,40.51677,-74.30515,40.45,86.7,67.4
+5119742,Halesite,NY,Suffolk County,40.88843,-73.41540,40.45,86.7,67.4
+5121636,Huntington,NY,Suffolk County,40.86815,-73.42568,40.46,86.7,67.4
+5122295,Ireland Corners,NY,Ulster County,41.67482,-74.13264,40.46,86.7,67.4
+5130689,Patterson,NY,Putnam County,41.51370,-73.60624,40.48,86.7,67.5
+5282639,Boston,CT,Western Connecticut Planning Region,41.27815,-73.40734,40.46,86.7,67.4
+7707009,Walnut Lane Mobile Home Park,NY,Ulster County,41.66016,-73.97146,40.44,86.7,67.4
+5104870,Southtown,NJ,Warren County,40.93788,-74.89461,40.52,86.8,67.5
+5120851,Hillside Lake,NY,Dutchess County,41.61482,-73.79819,40.49,86.8,67.5
+4844042,Taylor Corners,CT,Western Connecticut Planning Region,41.44676,-73.52485,40.54,86.9,67.6
+5134323,Roosevelt,NY,Nassau County,40.67871,-73.58902,40.55,86.9,67.6
+5134679,Rutsonville,NY,Ulster County,41.67065,-74.25126,40.55,86.9,67.6
+5098811,Harbor Terrace,NJ,Middlesex County,40.50844,-74.26265,40.61,87.0,67.7
+5123601,Knights Eddy,NY,Sullivan County,41.42509,-74.78544,40.61,87.0,67.7
+5127099,Milton,NY,Ulster County,41.65982,-73.95708,40.59,87.0,67.7
+11838927,Tottenville Beach,NY,Richmond County,40.50642,-74.24303,40.61,87.0,67.7
+5095819,Bonhamtown,NJ,Middlesex County,40.52344,-74.35765,40.67,87.1,67.8
+5101843,Newtown,NJ,Middlesex County,40.55205,-74.46043,40.65,87.1,67.7
+5097787,Fairmount,NJ,Morris County,40.74177,-74.77266,40.68,87.2,67.8
+5107310,Ardonia,NY,Ulster County,41.67593,-74.07264,40.70,87.2,67.8
+5280921,Beckettville,CT,Western Connecticut Planning Region,41.39315,-73.47262,40.70,87.2,67.8
+5102578,Perth Amboy,NJ,Middlesex County,40.50677,-74.26542,40.75,87.3,67.9
+4835054,Godfrey Corner,CT,Western Connecticut Planning Region,41.23565,-73.38429,40.78,87.4,68.0
+4840229,Owenoke,CT,Western Connecticut Planning Region,41.10676,-73.36040,40.81,87.4,68.0
+5107481,Atlantic Beach,NY,Nassau County,40.58899,-73.72902,40.81,87.4,68.0
+5107582,Awosting,NY,Ulster County,41.66926,-74.29126,40.79,87.4,68.0
+5118235,Gardiner,NY,Ulster County,41.67982,-74.15042,40.80,87.4,68.0
+5129603,Oceanside,NY,Nassau County,40.63871,-73.64013,40.77,87.4,67.9
+5101952,North Stelton,NJ,Middlesex County,40.53705,-74.42098,40.82,87.5,68.0
+5119280,Green Haven,NY,Dutchess County,41.58732,-73.71791,40.89,87.6,68.2
+5107760,Baldwin,NY,Nassau County,40.65649,-73.60930,40.92,87.7,68.2
+5129141,North Merrick,NY,Nassau County,40.69121,-73.56318,40.94,87.7,68.2
+5139084,Spackenkill,NY,Dutchess County,41.65593,-73.91347,40.93,87.7,68.2
+5281843,Ball Pond,CT,Western Connecticut Planning Region,41.45565,-73.52262,41.00,87.9,68.3
+4845585,Westport,CT,Western Connecticut Planning Region,41.14149,-73.35790,41.07,88.0,68.4
+5105858,Vliettown,NJ,Somerset County,40.68232,-74.71683,41.07,88.0,68.4
+5106824,Akins Corners,NY,Putnam County,41.51482,-73.59124,41.07,88.0,68.5
+5142007,Upper Mongaup,NY,Sullivan County,41.45759,-74.76489,41.08,88.0,68.5
+5098817,Hardwick,NJ,Warren County,41.05454,-74.93212,41.13,88.1,68.6
+5117672,Fort Hill,NY,Suffolk County,40.87926,-73.40651,41.10,88.1,68.5
+5131120,Phillipsport,NY,Sullivan County,41.63926,-74.44571,41.10,88.1,68.5
+5284371,Compo,CT,Western Connecticut Planning Region,41.11149,-73.35512,41.09,88.1,68.5
+5095500,Beattystown,NJ,Warren County,40.81315,-74.84294,41.17,88.2,68.6
+5102873,Possumtown,NJ,Middlesex County,40.55455,-74.49154,41.18,88.2,68.6
+7707004,Strawberry Acres Mobile Home Park,NY,Ulster County,41.67085,-73.97066,41.17,88.2,68.6
+7257984,Beatyestown,NJ,Warren County,40.82225,-74.85022,41.22,88.3,68.7
+7706979,Aloha Home Acres Mobile Home Park,NY,Ulster County,41.68393,-74.08525,41.20,88.3,68.7
+5103112,Randolphville,NJ,Middlesex County,40.53955,-74.45182,41.26,88.4,68.8
+5105172,Sutton (historical),NJ,Hunterdon County,40.68232,-74.72211,41.27,88.4,68.8
+5096540,Chimney Rock,NJ,Somerset County,40.57982,-74.55682,41.30,88.5,68.8
+5100475,Lincoln Park,NJ,Middlesex County,40.52010,-74.38543,41.31,88.5,68.8
+4835595,Hale Court,CT,Western Connecticut Planning Region,41.12149,-73.35095,41.34,88.6,68.9
+5124276,Levittown,NY,Nassau County,40.72593,-73.51429,41.36,88.6,68.9
+5141640,Tuthill,NY,Ulster County,41.68759,-74.16237,41.35,88.6,68.9
+5141648,Tuthilltown,NY,Ulster County,41.68704,-74.17542,41.33,88.6,68.9
+6332308,Swedetown Village,NY,Nassau County,40.76278,-73.48028,41.34,88.6,68.9
+5101853,Nixon,NJ,Middlesex County,40.51427,-74.36737,41.42,88.7,69.0
+5131638,Plainview,NY,Nassau County,40.77649,-73.46735,41.40,88.7,69.0
+4842796,Selleck Four Corners (historical),CT,Western Connecticut Planning Region,41.29537,-73.39540,41.43,88.8,69.1
+5097786,Fairmount,NJ,Hunterdon County,40.72704,-74.77628,41.44,88.8,69.1
+5127009,Millburn,NY,Nassau County,40.64732,-73.60791,41.43,88.8,69.1
+6332599,Atlantic Beach Estates,NY,Nassau County,40.58667,-73.71139,41.44,88.8,69.1
+5095860,Bound Brook,NJ,Somerset County,40.56844,-74.53849,41.48,88.9,69.1
+5125735,Mamakating Park,NY,Sullivan County,41.61204,-74.53794,41.50,88.9,69.2
+5121650,Huntington Station,NY,Suffolk County,40.85343,-73.41151,41.53,89.0,69.2
+5133576,Red Oaks Mill,NY,Dutchess County,41.65565,-73.87486,41.54,89.0,69.2
+4832353,Danbury,CT,Western Connecticut Planning Region,41.39482,-73.45401,41.59,89.1,69.3
+5120160,Hartwood Club,NY,Sullivan County,41.50426,-74.72433,41.60,89.1,69.3
+8500251,Valleyville,NY,Putnam County,41.48556,-73.54056,41.60,89.1,69.3
+5140395,Sylvan Lake,NY,Dutchess County,41.60759,-73.73457,41.63,89.2,69.4
+5143857,West Hills,NY,Suffolk County,40.81621,-73.43234,41.65,89.2,69.4
+5100131,Lahiere,NJ,Middlesex County,40.51899,-74.40237,41.66,89.3,69.4
+5213224,Spencer Corner,PA,Pike County,41.27593,-74.90628,41.69,89.3,69.5
+7258667,Great Meadows-Vienna,NJ,Warren County,40.87161,-74.88848,41.65,89.3,69.4
+5098617,Green Knoll,NJ,Somerset County,40.60010,-74.61210,41.73,89.4,69.6
+5104746,Society Hill,NJ,Middlesex County,40.53399,-74.45793,41.74,89.4,69.6
+5105835,Vienna,NJ,Warren County,40.86871,-74.88906,41.76,89.5,69.6
+7257830,Edison,NJ,Middlesex County,40.50447,-74.34704,41.78,89.5,69.6
+5107771,Baldwin Harbor,NY,Nassau County,40.63955,-73.60846,41.81,89.6,69.7
+5117949,Freeport,NY,Nassau County,40.65760,-73.58318,41.80,89.6,69.7
+5121639,Huntington Beach,NY,Suffolk County,40.89788,-73.38345,41.80,89.6,69.7
+5097529,Edison,NJ,Middlesex County,40.51872,-74.41210,41.85,89.7,69.7
+5098545,Grandview,NJ,Somerset County,40.58316,-74.58349,41.85,89.7,69.7
+5104941,Spring Valley,NJ,Warren County,41.00593,-74.93962,41.87,89.7,69.8
+5129408,Noxon,NY,Dutchess County,41.64287,-73.81513,41.87,89.7,69.8
+5180607,Birchwood Lakes,PA,Pike County,41.25454,-74.91850,41.88,89.7,69.8
+5104788,South Amboy Junction,NJ,Middlesex County,40.49177,-74.28320,41.92,89.8,69.9
+5106099,Washington Park,NJ,Middlesex County,40.51399,-74.39821,41.92,89.8,69.9
+5119981,Harbor Isle,NY,Nassau County,40.60344,-73.66457,41.88,89.8,69.8
+5206713,Pocono Mountain Woodland Lakes,PA,Pike County,41.32232,-74.88795,41.90,89.8,69.8
+5097893,Fieldville,NJ,Middlesex County,40.54733,-74.50654,41.98,89.9,70.0
+5107390,Arthursburg,NY,Dutchess County,41.62843,-73.77152,41.96,89.9,69.9
+5108955,Bethpage,NY,Nassau County,40.74427,-73.48207,41.98,89.9,70.0
+5101152,Middle Valley,NJ,Morris County,40.76066,-74.82044,41.99,90.0,70.0
+5105012,Stelton,NJ,Middlesex County,40.51427,-74.40348,41.99,90.0,70.0

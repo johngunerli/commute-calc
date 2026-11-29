@@ -13,22 +13,35 @@ Rank places to live by how well they fit a commute to central Mahwah, NJ and per
 ## Commute estimates
 
 - **Offline (default):** straight-line distance to Mahwah × a road factor (1.3), converted to minutes using a speed model for off-peak and rush-hour periods. The page labels these rows as estimates with no traffic.
-- **Google (optional):** if `GOOGLE_MAPS_API_KEY` is set in `.env`, the app calls the Distance Matrix API for each place inside the 90-minute set, for a weekday rush departure (8:00 AM) and an off-peak departure (1:00 PM). Results are cached on disk. A failed request keeps the offline estimate, and the row is marked estimated.
-- **Snow-day delay:** a model, not a Google value. Extra minutes on a snowy morning = off-peak minutes × a snow factor based on the place's annual snowfall. Longer drives and snowier places get a bigger penalty. This stays a model even when Google supplies drive times.
-
+- **Google (optional):** if `GOOGLE_MAPS_API_KEY` is set in `.env`, the app calls the Distance Matrix API for places inside the current slider only, for a weekday rush departure (8:00 AM) and an off-peak departure (1:00 PM). Results are cached on disk for the day. A failed request keeps the offline estimate, and the row is marked estimated. Places outside the slider keep offline estimates for scoring.
 ## Weather data
 
-- Each place uses NOAA 1991–2020 normals from its nearest station: winter low, summer high, annual snowfall, and summer dew point.
+- Each place blends NOAA 1991–2020 normals from its three nearest stations that have complete data (inverse-distance weighted): winter low, summer high, annual snowfall, and summer rain days.
+- Summer rain days (Jun–Aug days with at least 0.01 in) stand in for humidity. NOAA normals do not include dew point.
+- Blending avoids giving every town the same weather as its closest station. The data has only about 37 stations with complete normals near Mahwah, so the weather signal is coarse.
 - Normals are fetched once by a build script and stored in a checked-in data file. The page does not call a weather API.
 
 ## Scoring
 
-1. Drop places over the slider's rush-hour minutes.
-2. Score the remaining places from 0 to 100 against the full 90-minute set, so moving the slider does not reshuffle weather scores.
-3. Lower is better for rush minutes, off-peak minutes, snowfall, summer dew point, and snow-day delay. Higher winter low is better. Lower summer high is better.
-4. Default weights (editable on the page): rush 30, off-peak 10, snow-day delay 15, mild winter 15, cool summer 15, low snow 10, low humidity 5.
+Weather is set by hand. No weather effect is modeled or invented by the app.
 
-The page shows rank, place, county, rush, off-peak, snow-day delay, winter low, summer high, snowfall, dew point, and total score.
+1. The user sets a preferred range per weather factor: winter low (°F), summer high (°F), annual snowfall (in), summer rain days. Either side can be left empty (for example, snow max 30 and no minimum). A factor with no range is ignored.
+2. Drop places over the slider's rush-hour minutes. Places over 90 minutes never appear.
+3. Commute: rush and off-peak minutes are scored 0–100 against the full 90-minute set (shorter is better).
+4. Weather: a value inside its range scores 100. Outside it, the score falls linearly with the distance to the range, measured against how much that metric varies across the 90-minute set (a miss equal to the full spread scores 0).
+5. Total score is the weighted average of the commute scores and the weather factors that have a range. Weights are importance sliders (defaults: rush 30, off-peak 10, winter low 20, summer high 20, snow 20, rain days 10).
+6. State filter: checkboxes for NJ, NY, PA, and CT. Unchecked states are hidden. Scores are not affected, the same as the slider.
+7. Strict switch (off by default): hide any place that falls outside any range the user set.
+8. Scores use the full 90-minute set, so moving the slider or state filter does not reshuffle them.
+
+The page shows a map and a ranked table. Each place is a dot on the map, colored by total score, with the Mahwah workplace marked. The table shows rank, place, county, rush, off-peak, winter low, summer high, snowfall, summer rain days, and total score. Values outside a set range are highlighted.
+
+## Train access
+
+- Stations: commuter rail and Amtrak stations from OpenStreetMap (NJ Transit, Metro-North, LIRR, Amtrak, Shore Line East). Built by `scripts/build_rail.py` into `data/rail_stations.csv` (407 stations).
+- Per place: straight-line miles to the nearest of those stations, in any state (`data/rail.csv`).
+- It is one range factor, like the weather ranges: set a max distance by hand, leave it empty for no limit, and use strict to hide places outside it.
+- Limits: distance is straight-line, not walking or driving. PATH and subway are not included.
 
 ## Components
 
@@ -41,7 +54,7 @@ The page shows rank, place, county, rush, off-peak, snow-day delay, winter low, 
 ## Failure behavior
 
 - No Google key: every drive time is the offline estimate, with a banner that says traffic is not included.
-- Google request fails: that place keeps the offline estimate and the row is marked estimated.
+- Google request fails: that place keeps the offline estimate and the row is marked estimated. The first failed batch stops further Google requests, and Google is not tried again for 5 minutes, so a bad key does not slow every slider move. Results already cached for the day are still used.
 - Place has no climate station in range: left out and counted in the "skipped" note.
 - Slider cuts out every place: the table is empty and the page says to raise the max commute.
 - Place data file missing: the page shows an error and no scores.
